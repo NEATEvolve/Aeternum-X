@@ -1,0 +1,72 @@
+{
+  "audit_utc": "2026-12-06T20:22:05Z",
+  "document_id": "1bPOiOtBF1lrZr5570UOKRvy3fn6n8svYB46zPEFbK44",
+  "public_edit_url": "https://docs.google.com/document/d/1bPOiOtBF1lrZr5570UOKRvy3fn6n8svYB46zPEFbK44/edit?usp=sharing",
+  "txt_export_url": "https://docs.google.com/document/d/1bPOiOtBF1lrZr5570UOKRvy3fn6n8svYB46zPEFbK44/export?format=txt",
+  "html_export_url": "https://docs.google.com/document/d/1bPOiOtBF1lrZr5570UOKRvy3fn6n8svYB46zPEFbK44/export?format=html",
+  "txt_export": {
+    "http_status": 200,
+    "content_type": "text/plain; charset=utf-8",
+    "bytes": 5758,
+    "has_utf8_bom": true,
+    "chars_raw_including_bom_and_crlf": 5752,
+    "chars_without_bom_with_crlf": 5751,
+    "chars_without_bom_lf_normalized": 5677,
+    "line_count": 75,
+    "raw_local_path_gitignored": "ignored/swarm-osint/google_doc_raw.txt",
+    "raw_sha256": "22c55bf893480c091a424f1dcd2edb1235b0b05abbf7cff0a098c94a3ecda8d5"
+  },
+  "html_export": {
+    "http_status": 200,
+    "bytes": 19416,
+    "hyperlink_count": 0,
+    "embedded_image_count": 0,
+    "comment_anchor_count": 0,
+    "raw_local_path_gitignored": "ignored/swarm-osint/google_doc_raw.html",
+    "raw_sha256": "baad00e7709c3ed340baed16bf5ab86602ef8690bf4b66b39d4e05cfb5497c7f"
+  },
+  "baseline_comparison": {
+    "prior_baseline_label": "as of Dec 4",
+    "prior_baseline_chars": 5752,
+    "current_title_line": "Arcana Aeternum / \"Accept or Regret\" TikTok mystery: what we know so far (as of Dec 4)",
+    "current_chars_raw": 5752,
+    "char_delta": 0,
+    "status": "UNCHANGED_FROM_DEC_4_BASELINE",
+    "new_dec5_or_dec6_additions_detected": false
+  },
+  "section_headings_verified": [
+    "Arcana Aeternum / \"Accept or Regret\" TikTok mystery: what we know so far (as of Dec 4)",
+    "The accounts (\"Invitation Gates\")",
+    "The video format",
+    "Hidden layer 1: the masked figure (black envelope videos only)",
+    "Hidden layer 2: the transmissions (black envelope videos only)",
+    "Hidden layer 3: the bullet video",
+    "Captions so far (in order)",
+    "The Telegram channel (Dec 4)",
+    "Imagery",
+    "Open questions",
+    "Stay safe"
+  ],
+  "keyword_hit_counts": {
+    "7A-14": 1,
+    "7A-15": 2,
+    "7A-16": 2,
+    "7A-17": 1,
+    "Dec 5 / Dec 6": 0,
+    "10 December / Dec 10": 0,
+    "Representative / Dec 15-20": 0,
+    "HEAR THE WIND / We Hear You": 0,
+    "spectrogram": 0,
+    "aras4rt / Secrets of Giza": 0,
+    "DM reply (veil/trail)": 0,
+    "spiral mask": 2,
+    "bullet-clip numbers (10325023 / 10325011)": 3,
+    "t.me/aeternumsecret": 1,
+    "http/https URLs": 0,
+    "white envelope": 0
+  },
+  "notes": [
+    "7A-15 (2 hits) and 7A-16 (2 hits) appear strictly in negative-evidence / open-question lines ('7A-15 and 7A-16 have not been found...' and 'Where are 7A-15 and 7A-16?').",
+    "Zero external hyperlinks (href=0), zero embedded images (img=0), and zero Google Docs comments (cmnt=0) in HTML export."
+  ]
+}

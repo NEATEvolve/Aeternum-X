@@ -1,0 +1,477 @@
+{
+  "audit_utc": "2026-12-06T20:28:59Z to 2026-12-06T20:31:30Z",
+  "privacy_note": "All individual Reddit contributor usernames are anonymized to contrib_1..contrib_N (same ID maps to same author within this snapshot; no private usernames committed).",
+  "direct_reddit_access_status": {
+    "new_json_url": "https://www.reddit.com/r/ArcanaAeternum/new.json?limit=25",
+    "new_json_http_status": 403,
+    "new_json_checked_utc": "2026-12-06T20:22:07Z",
+    "rss_url": "https://www.reddit.com/r/ArcanaAeternum/.rss",
+    "rss_http_status": 404,
+    "rss_checked_utc": "2026-12-06T20:22:07Z",
+    "note": "No bypass attempted; relied exclusively on public web search indexes and documented third-party public archive API (Arctic Shift)."
+  },
+  "wayback_machine_cdx_status": {
+    "checked_utc": "2026-12-06T20:25:35Z",
+    "targets_checked": [
+      "reddit.com/r/ArcanaAeternum/*",
+      "reddit.com/r/ARG/comments/1yd1od6/*",
+      "t.me/aeternumsecret*",
+      "t.me/s/aeternumsecret*",
+      "docs.google.com/document/d/1bPOiOtBF1lrZr5570UOKRvy3fn6n8svYB46zPEFbK44*",
+      "tiktok.com/@arcana.aeternum*"
+    ],
+    "total_captured_rows": 0
+  },
+  "arctic_shift_source": {
+    "base_api": "https://arctic-shift.photon-reddit.com/api/",
+    "raw_files_gitignored": {
+      "arctic_sub_search_aet.json": "3be08dc814eac0e5db576784890125bc8232d8de0a6e3b8bef9c30bca7b3a716",
+      "arctic_all_aet_cmts.json": "ae769532dad5bb5cbaa7774b9783428058d9974aa3769e1ff2a527cc1143341b",
+      "arctic_posts_ids.json": "666aaea12127f9c49dfa0d8ffe9373357cc117e2c0860d3efab06fb0899900ab",
+      "arctic_comments_1yd1od6.json": "9deadc062ac67603de79b25adb20537674dcf02102f8cfacc2ff3fe1b4ae51a2",
+      "arctic_rarg_recent.json": "b8bebe3a156eb56edbffd0059116cf4d4aa5f75090945076cb36fe5edde560d0"
+    },
+    "r_ArcanaAeternum_total_posts": 7,
+    "r_ArcanaAeternum_total_comments": 13,
+    "latest_post_utc": "2026-12-06T16:22:04Z",
+    "latest_comment_utc": "2026-12-06T17:18:42Z",
+    "r_ARG_recent_window_checked": 25,
+    "r_ARG_matching_posts": [
+      {
+        "id": "1ycyyok",
+        "subreddit": "ARG",
+        "created_utc": "2026-12-04T20:47:19Z",
+        "author_anonymized": "contrib_2",
+        "title": "A new ARG beginning? The Society / Arcana Aeternum / \"Accept or Regret\" TikTok mystery: what we know so far (as of Dec 4)",
+        "permalink": "https://www.reddit.com/r/ARG/comments/1ycyyok/a_new_arg_beginning_the_society_arcana_aeternum/",
+        "num_comments_at_retrieval": 0,
+        "removed_by_category": "reddit"
+      },
+      {
+        "id": "1yd1od6",
+        "subreddit": "ARG",
+        "created_utc": "2026-12-04T22:44:17Z",
+        "author_anonymized": "contrib_2",
+        "title": "A new ARG beginning? The Society / Arcana Aeternum / \"Accept or Regret\" TikTok mystery: what we know so far (as of Dec 4)",
+        "permalink": "https://www.reddit.com/r/ARG/comments/1yd1od6/a_new_arg_beginning_the_society_arcana_aeternum/",
+        "num_comments_at_retrieval": 4,
+        "removed_by_category": null
+      }
+    ],
+    "r_ARG_1yd1od6_comments_archived": 3,
+    "r_ARG_1yd1od6_note": "Post metadata reports num_comments=4 while Arctic Shift holds 3 comments (1 comment likely removed/AutoMod or unindexed)."
+  },
+  "dm_reply_primary_source_verdict": {
+    "comment_id": "19ton7bzvrurl",
+    "thread_id": "1yd1fa5",
+    "permalink": "https://www.reddit.com/r/ArcanaAeternum/comments/1yd1fa5/i_keep_trying_to_post_but_reddit_filters_keep/19ton7bzvrurl/",
+    "created_utc": "2026-12-05T22:12:38Z",
+    "author_anonymized": "contrib_2",
+    "same_author_as_google_doc_tracker": true,
+    "has_screenshot_or_image": false,
+    "comment_existence_status": "VERIFIED",
+    "underlying_tiktok_dm_claim_status": "UNVERIFIED",
+    "reason": "Comment is text-only with no attached screenshot, screen recording, or sender verification — despite the same author attaching an inline image (qmn5qldmet5i1.jpeg) 88 seconds earlier in comment 19ton4z1j3ds2."
+  },
+  "keyword_scan_matrix": {
+    "7A-14": {
+      "hit_count": 1,
+      "matching_ids": [
+        "post:1y8qq4n"
+      ]
+    },
+    "7A-15": {
+      "hit_count": 0,
+      "matching_ids": []
+    },
+    "7A-16": {
+      "hit_count": 0,
+      "matching_ids": []
+    },
+    "7A-17": {
+      "hit_count": 0,
+      "matching_ids": []
+    },
+    "10 December / Dec 10 / 12-10": {
+      "hit_count": 0,
+      "matching_ids": []
+    },
+    "white envelope": {
+      "hit_count": 0,
+      "matching_ids": []
+    },
+    "copycat / fake / imposter": {
+      "hit_count": 0,
+      "matching_ids": []
+    },
+    "Representative / Dec 15-20": {
+      "hit_count": 0,
+      "matching_ids": []
+    },
+    "veil (DM quote)": {
+      "hit_count": 1,
+      "matching_ids": [
+        "cmt:19ton7bzvrurl"
+      ]
+    },
+    "aras4rt": {
+      "hit_count": 1,
+      "matching_ids": [
+        "post:1yd01ql"
+      ]
+    },
+    "bullet / 10325023 / 10325011": {
+      "hit_count": 0,
+      "matching_ids": []
+    },
+    "spiral": {
+      "hit_count": 0,
+      "matching_ids": []
+    },
+    "spectrogram": {
+      "hit_count": 4,
+      "matching_ids": [
+        "post:1yedxam",
+        "post:1yeds6s",
+        "cmt:19tokshg73gxt",
+        "cmt:19tq2bkhqmef9"
+      ]
+    },
+    "xiii.sol / Sol Thirteen": {
+      "hit_count": 1,
+      "matching_ids": [
+        "rarg_cmt:19tn6fvc5c1ya"
+      ]
+    }
+  },
+  "r_ArcanaAeternum_posts": [
+    {
+      "id": "1y8qq4n",
+      "subreddit": "ArcanaAeternum",
+      "created_utc": "2026-11-29T21:59:29Z",
+      "retrieved_on_utc": "2026-11-29T21:59:48Z",
+      "author_anonymized": "contrib_1",
+      "title": "What is known so far",
+      "permalink": "https://www.reddit.com/r/ArcanaAeternum/comments/1y8qq4n/what_is_known_so_far/",
+      "is_self": true,
+      "link_url": "https://www.reddit.com/r/ArcanaAeternum/comments/1y8qq4n/what_is_known_so_far/",
+      "num_comments_at_retrieval": 0,
+      "removed_by_category": null,
+      "has_media_metadata": false,
+      "selftext_char_len": 491,
+      "extracted_urls": []
+    },
+    {
+      "id": "1ycyvvc",
+      "subreddit": "ArcanaAeternum",
+      "created_utc": "2026-12-04T20:43:55Z",
+      "retrieved_on_utc": "2026-12-04T20:44:08Z",
+      "author_anonymized": "contrib_2",
+      "title": "What I know as of 12-4-26",
+      "permalink": "https://www.reddit.com/r/ArcanaAeternum/comments/1ycyvvc/what_i_know_as_of_12426/",
+      "is_self": false,
+      "link_url": "https://www.reddit.com/gallery/1ycyvvc",
+      "num_comments_at_retrieval": 0,
+      "removed_by_category": "reddit",
+      "has_media_metadata": false,
+      "selftext_char_len": 9,
+      "extracted_urls": []
+    },
+    {
+      "id": "1yd01ql",
+      "subreddit": "ArcanaAeternum",
+      "created_utc": "2026-12-04T21:32:51Z",
+      "retrieved_on_utc": "2026-12-04T21:33:06Z",
+      "author_anonymized": "contrib_3",
+      "title": "Latest image",
+      "permalink": "https://www.reddit.com/r/ArcanaAeternum/comments/1yd01ql/latest_image/",
+      "is_self": false,
+      "link_url": "https://i.redd.it/8r3amoiv2m5i1.png",
+      "num_comments_at_retrieval": 6,
+      "removed_by_category": null,
+      "has_media_metadata": false,
+      "selftext_char_len": 254,
+      "extracted_urls": []
+    },
+    {
+      "id": "1yd1co2",
+      "subreddit": "ArcanaAeternum",
+      "created_utc": "2026-12-04T22:29:16Z",
+      "retrieved_on_utc": "2026-12-04T22:29:23Z",
+      "author_anonymized": "contrib_2",
+      "title": "What I know so far",
+      "permalink": "https://www.reddit.com/r/ArcanaAeternum/comments/1yd1co2/what_i_know_so_far/",
+      "is_self": true,
+      "link_url": "https://www.reddit.com/r/ArcanaAeternum/comments/1yd1co2/what_i_know_so_far/",
+      "num_comments_at_retrieval": 0,
+      "removed_by_category": "reddit",
+      "has_media_metadata": false,
+      "selftext_char_len": 9,
+      "extracted_urls": []
+    },
+    {
+      "id": "1yd1fa5",
+      "subreddit": "ArcanaAeternum",
+      "created_utc": "2026-12-04T22:32:30Z",
+      "retrieved_on_utc": "2026-12-04T22:32:37Z",
+      "author_anonymized": "contrib_2",
+      "title": "I keep trying to post but reddit filters keep deleting my stuff",
+      "permalink": "https://www.reddit.com/r/ArcanaAeternum/comments/1yd1fa5/i_keep_trying_to_post_but_reddit_filters_keep/",
+      "is_self": true,
+      "link_url": "https://www.reddit.com/r/ArcanaAeternum/comments/1yd1fa5/i_keep_trying_to_post_but_reddit_filters_keep/",
+      "num_comments_at_retrieval": 6,
+      "removed_by_category": null,
+      "has_media_metadata": false,
+      "selftext_char_len": 240,
+      "extracted_urls": [
+        "https://docs.google.com/document/d/1bPOiOtBF1lrZr5570UOKRvy3fn6n8svYB46zPEFbK44/edit?usp=sharing",
+        "https://docs.google.com/document/d/1bPOiOtBF1lrZr5570UOKRvy3fn6n8svYB46zPEFbK44/edit?usp=sharing"
+      ]
+    },
+    {
+      "id": "1yeds6s",
+      "subreddit": "ArcanaAeternum",
+      "created_utc": "2026-12-06T16:16:08Z",
+      "retrieved_on_utc": "2026-12-06T16:16:17Z",
+      "author_anonymized": "contrib_4",
+      "title": "Latest Spectrogram",
+      "permalink": "https://www.reddit.com/r/ArcanaAeternum/comments/1yeds6s/latest_spectrogram/",
+      "is_self": false,
+      "link_url": "https://i.redd.it/py6xt547sy5i1.png",
+      "num_comments_at_retrieval": 0,
+      "removed_by_category": null,
+      "has_media_metadata": false,
+      "selftext_char_len": 115,
+      "extracted_urls": []
+    },
+    {
+      "id": "1yedxam",
+      "subreddit": "ArcanaAeternum",
+      "created_utc": "2026-12-06T16:22:04Z",
+      "retrieved_on_utc": "2026-12-06T16:22:17Z",
+      "author_anonymized": "contrib_4",
+      "title": "2nd Spectrogram",
+      "permalink": "https://www.reddit.com/r/ArcanaAeternum/comments/1yedxam/2nd_spectrogram/",
+      "is_self": false,
+      "link_url": "https://i.redd.it/yx54lfb9ty5i1.png",
+      "num_comments_at_retrieval": 1,
+      "removed_by_category": null,
+      "has_media_metadata": false,
+      "selftext_char_len": 193,
+      "extracted_urls": [
+        "[redacted third-party Google Drive link]"
+      ]
+    }
+  ],
+  "r_ArcanaAeternum_comments": [
+    {
+      "id": "19tmw6rw5euec",
+      "link_id": "t3_1yd01ql",
+      "parent_id": "t3_1yd01ql",
+      "created_utc": "2026-12-04T22:39:49Z",
+      "retrieved_on_utc": "2026-12-05T00:03:26Z",
+      "author_anonymized": "contrib_2",
+      "edited": false,
+      "has_media_metadata": true,
+      "permalink": "https://www.reddit.com/r/ArcanaAeternum/comments/1yd01ql/latest_image/19tmw6rw5euec/",
+      "body_char_len": 120,
+      "extracted_urls": [
+        "https://i.redd.it/xt0ixektem5i1.png"
+      ],
+      "note": "Links 2nd TikTok Highlight image containing Telegram QR code"
+    },
+    {
+      "id": "19tmwdat256jl",
+      "link_id": "t3_1yd01ql",
+      "parent_id": "t1_19tmw6rw5euec",
+      "created_utc": "2026-12-04T22:43:53Z",
+      "retrieved_on_utc": "2026-12-05T00:03:26Z",
+      "author_anonymized": "contrib_3",
+      "edited": false,
+      "has_media_metadata": false,
+      "permalink": "https://www.reddit.com/r/ArcanaAeternum/comments/1yd01ql/latest_image/19tmwdat256jl/",
+      "body_char_len": 128,
+      "extracted_urls": []
+    },
+    {
+      "id": "19tmwu6qu002p",
+      "link_id": "t3_1yd01ql",
+      "parent_id": "t3_1yd01ql",
+      "created_utc": "2026-12-04T22:54:24Z",
+      "retrieved_on_utc": "2026-12-05T00:03:26Z",
+      "author_anonymized": "contrib_2",
+      "edited": false,
+      "has_media_metadata": false,
+      "permalink": "https://www.reddit.com/r/ArcanaAeternum/comments/1yd01ql/latest_image/19tmwu6qu002p/",
+      "body_char_len": 64,
+      "extracted_urls": []
+    },
+    {
+      "id": "19tmwx9x1t8ps",
+      "link_id": "t3_1yd01ql",
+      "parent_id": "t1_19tmwu6qu002p",
+      "created_utc": "2026-12-04T22:56:19Z",
+      "retrieved_on_utc": "2026-12-05T00:03:26Z",
+      "author_anonymized": "contrib_3",
+      "edited": false,
+      "has_media_metadata": false,
+      "permalink": "https://www.reddit.com/r/ArcanaAeternum/comments/1yd01ql/latest_image/19tmwx9x1t8ps/",
+      "body_char_len": 106,
+      "extracted_urls": []
+    },
+    {
+      "id": "19tmx4hb5h275",
+      "link_id": "t3_1yd01ql",
+      "parent_id": "t1_19tmwx9x1t8ps",
+      "created_utc": "2026-12-04T23:00:48Z",
+      "retrieved_on_utc": "2026-12-05T00:03:26Z",
+      "author_anonymized": "contrib_2",
+      "edited": false,
+      "has_media_metadata": false,
+      "permalink": "https://www.reddit.com/r/ArcanaAeternum/comments/1yd01ql/latest_image/19tmx4hb5h275/",
+      "body_char_len": 72,
+      "extracted_urls": []
+    },
+    {
+      "id": "19tmx685a9pb9",
+      "link_id": "t3_1yd01ql",
+      "parent_id": "t1_19tmx4hb5h275",
+      "created_utc": "2026-12-04T23:01:54Z",
+      "retrieved_on_utc": "2026-12-05T00:03:26Z",
+      "author_anonymized": "contrib_3",
+      "edited": false,
+      "has_media_metadata": false,
+      "permalink": "https://www.reddit.com/r/ArcanaAeternum/comments/1yd01ql/latest_image/19tmx685a9pb9/",
+      "body_char_len": 192,
+      "extracted_urls": []
+    },
+    {
+      "id": "19toewp5n2qv6",
+      "link_id": "t3_1yd1fa5",
+      "parent_id": "t3_1yd1fa5",
+      "created_utc": "2026-12-05T19:06:39Z",
+      "retrieved_on_utc": "2026-12-05T22:33:03Z",
+      "author_anonymized": "contrib_4",
+      "edited": false,
+      "has_media_metadata": false,
+      "permalink": "https://www.reddit.com/r/ArcanaAeternum/comments/1yd1fa5/i_keep_trying_to_post_but_reddit_filters_keep/19toewp5n2qv6/",
+      "body_char_len": 398,
+      "extracted_urls": []
+    },
+    {
+      "id": "19toj4rsncryb",
+      "link_id": "t3_1yd1fa5",
+      "parent_id": "t1_19toewp5n2qv6",
+      "created_utc": "2026-12-05T20:41:21Z",
+      "retrieved_on_utc": "2026-12-05T22:33:03Z",
+      "author_anonymized": "contrib_2",
+      "edited": false,
+      "has_media_metadata": false,
+      "permalink": "https://www.reddit.com/r/ArcanaAeternum/comments/1yd1fa5/i_keep_trying_to_post_but_reddit_filters_keep/19toj4rsncryb/",
+      "body_char_len": 96,
+      "extracted_urls": []
+    },
+    {
+      "id": "19tokshg73gxt",
+      "link_id": "t3_1yd1fa5",
+      "parent_id": "t1_19toj4rsncryb",
+      "created_utc": "2026-12-05T21:18:33Z",
+      "retrieved_on_utc": "2026-12-05T22:33:03Z",
+      "author_anonymized": "contrib_4",
+      "edited": true,
+      "has_media_metadata": false,
+      "permalink": "https://www.reddit.com/r/ArcanaAeternum/comments/1yd1fa5/i_keep_trying_to_post_but_reddit_filters_keep/19tokshg73gxt/",
+      "body_char_len": 271,
+      "extracted_urls": []
+    },
+    {
+      "id": "19tomcvswo51g",
+      "link_id": "t3_1yd1fa5",
+      "parent_id": "t1_19tokshg73gxt",
+      "created_utc": "2026-12-05T21:53:40Z",
+      "retrieved_on_utc": "2026-12-05T22:33:03Z",
+      "author_anonymized": "contrib_4",
+      "edited": false,
+      "has_media_metadata": true,
+      "permalink": "https://www.reddit.com/r/ArcanaAeternum/comments/1yd1fa5/i_keep_trying_to_post_but_reddit_filters_keep/19tomcvswo51g/",
+      "body_char_len": 36,
+      "extracted_urls": [
+        "https://i.redd.it/2w02on8ibt5i1.jpeg"
+      ]
+    },
+    {
+      "id": "19ton4z1j3ds2",
+      "link_id": "t3_1yd1fa5",
+      "parent_id": "t1_19tomcvswo51g",
+      "created_utc": "2026-12-05T22:11:10Z",
+      "retrieved_on_utc": "2026-12-05T22:33:03Z",
+      "author_anonymized": "contrib_2",
+      "edited": false,
+      "has_media_metadata": true,
+      "permalink": "https://www.reddit.com/r/ArcanaAeternum/comments/1yd1fa5/i_keep_trying_to_post_but_reddit_filters_keep/19ton4z1j3ds2/",
+      "body_char_len": 45,
+      "extracted_urls": [
+        "https://i.redd.it/qmn5qldmet5i1.jpeg"
+      ],
+      "note": "Same author successfully attached inline image 88 seconds prior to DM reply comment 19ton7bzvrurl"
+    },
+    {
+      "id": "19ton7bzvrurl",
+      "link_id": "t3_1yd1fa5",
+      "parent_id": "t3_1yd1fa5",
+      "created_utc": "2026-12-05T22:12:38Z",
+      "retrieved_on_utc": "2026-12-05T22:33:03Z",
+      "author_anonymized": "contrib_2",
+      "edited": false,
+      "has_media_metadata": false,
+      "permalink": "https://www.reddit.com/r/ArcanaAeternum/comments/1yd1fa5/i_keep_trying_to_post_but_reddit_filters_keep/19ton7bzvrurl/",
+      "body_char_len": 192,
+      "extracted_urls": [],
+      "note": "PRIMARY SOURCE OF ALLEGED TIKTOK DM REPLY — TEXT-ONLY (has_media_metadata=false, no image/screenshot URL)",
+      "verbatim_body_for_audit": "I messaged the arcana account on TikTok and they responded! \n\n“For what you see is the veil.  \nWhat lies beneath is the trail.  \nThe obvious is the noise.  \nWhat remains hidden is the choice.”"
+    },
+    {
+      "id": "19tq2bkhqmef9",
+      "link_id": "t3_1yedxam",
+      "parent_id": "t3_1yedxam",
+      "created_utc": "2026-12-06T17:18:42Z",
+      "retrieved_on_utc": "2026-12-06T18:55:36Z",
+      "author_anonymized": "contrib_3",
+      "edited": false,
+      "has_media_metadata": false,
+      "permalink": "https://www.reddit.com/r/ArcanaAeternum/comments/1yedxam/2nd_spectrogram/19tq2bkhqmef9/",
+      "body_char_len": 348,
+      "extracted_urls": []
+    }
+  ],
+  "youtube_extra_phrase_search": {
+    "ytsearch5:\"accept or regret\" tiktok": [
+      "l49m0JpHtqM | Tariq Mateen | 🔴Justice for Raza Mir | Report from the sit in | Tariq Mateen",
+      "jR0ITsvavN0 | ADV REHAN ALI KHAN | Why People Get Stopped at Airport Immigration | Top 5 Answer Mistakes",
+      "D6DovOESsTI | Paras Jahanzaib | Big news: Offer made to Khan: 28th Amendment coming | Paras Jahanzaib",
+      "sVSqkNwQbLc | BOL News | Independence Day Celebrations | Bol News 4 PM Headlines | Mir Raza Case Updates",
+      "KEfYiuV0Lqs | Imdad Soomro | Why Has the Army Arrived in Rawalpindi? What Major Event Is About to Happen? | Imdad Soomro"
+    ],
+    "ytsearch5:\"arcana aeternum\" ARG": [
+      "HzAeq6tkOP8 | Pavel Kuznetsov | Arcana Aeternum",
+      "3lGm-0UrAfs | Toyolvski | 1-200 Engineering Quick Guide | New World",
+      "WUs819IteHE | DARK LIGHT - LIVE EVENTS | TENEBRA ARCANA - FUNERALE",
+      "qp8_3ee9ReI | friendly | The Issues Plaguing New World are getting Worse. Where is the Communication?",
+      "5rj-9MpPhvk | benio店長 / ASMR屋さん | ENG SUB✔️) ASMR Zelda: Ocarina of Time Gameplay for Sleep 🎮🌙 (Whispering)"
+    ],
+    "ytsearch5:\"few are called to seek\" tiktok": [
+      "qgBHLInPri4 | Spiritual Society | This message will find you a few days before it happens...",
+      "Vnc_ChDRkJU | vafidagaymer | The Most TikTok Mod Ever",
+      "Dm2TSMerGPQ | Ella Langley | Ella Langley (feat. Riley Green) - you look like you love me (Official Video)",
+      "k6v2FoxyeII | Pulso Automóvel | TikTok Beggars Are Calling YOU Broke While Asking YOU for Cash",
+      "JAjE8q2CIkI | HISTORY | Why Do Grey Aliens Look Like Humans? | Ancient Aliens"
+    ],
+    "ytsearch5:\"aeternum\" \"december 10\" tiktok": [
+      "CGWzL3MRye4 | Lutfi “Lutfinator82496” Barakat | New World Aeternum Gameplay Walkthrough Part 1 | PS5 | 4K HDR | RANDOM GAME OF THE DAY 642",
+      "nohCuP_T9xg | Lutfi “Lutfinator82496” Barakat | New World Aeternum Gameplay Walkthrough Part 2 | PS5 | 4K HDR | Attack of the Part 2s",
+      "r0yyAW6sANM | EvilestSpartan | Amazons New World TV Show - SECRET LEVEL",
+      "SvY9Uq7I30Y | Prime Video | Secret Level - Official Trailer | Prime Video",
+      "qJ0EUdxiMYk | FilmIsNow Trailer Italia | SECRET LEVEL Trailer (2024) Video Game Animated Series"
+    ]
+  }
+}

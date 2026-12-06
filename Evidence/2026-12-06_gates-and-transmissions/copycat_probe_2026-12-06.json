@@ -1,0 +1,220 @@
+{
+  "probe_utc": "2026-12-06T20:25:00Z",
+  "method": "Single passive unauthenticated HTTP GET to https://www.tiktok.com/@<handle> parsing __UNIVERSAL_DATA_FOR_REHYDRATION__ webapp.user-detail (0 CAPTCHAs, 0 bypasses)",
+  "total_probed": 51,
+  "existing_count": 12,
+  "nov_dec_2026_matches": 0,
+  "not_found_or_unavailable": [
+    "@aeternum.secret",
+    "@aeternumsecret",
+    "@aeternum.society",
+    "@aeternumsociety",
+    "@aeternum.initiation",
+    "@aeternum.order",
+    "@the.aeternum",
+    "@arcana_aeternum",
+    "@arcanaaeternum",
+    "@arcana.aeternum_",
+    "@arcana.aeternum1",
+    "@arcana.aeternum.official",
+    "@arcana.aeternum2",
+    "@arcana.aeternum.secret",
+    "@initium_aeternum",
+    "@initiumaeternum",
+    "@codex_aeternum",
+    "@veritas.aeternum",
+    "@ordo.aeternum",
+    "@umbra.aeternum",
+    "@novus.aeternum",
+    "@signum.aeternum",
+    "@oculus.aeternum",
+    "@society.aeternum",
+    "@secret.aeternum",
+    "@imperium.aeternum",
+    "@lex.aeternum",
+    "@fatum.aeternum",
+    "@vita.aeternum",
+    "@mors.aeternum",
+    "@lumen.aeternum",
+    "@aeternum.10",
+    "@aeternum.gate",
+    "@aeternum.gates",
+    "@aeternum.council",
+    "@sol.aeternum",
+    "@porta.aeternum",
+    "@clavis.aeternum",
+    "@sigillum.aeternum"
+  ],
+  "existing_pre_campaign_accounts": [
+    {
+      "handle": "@aeternum.official",
+      "create_date_utc": "2023-03-04",
+      "followers": 213,
+      "following": 24,
+      "videos": 69,
+      "private": false,
+      "classification": "pre_campaign_unrelated",
+      "note": "Pre-campaign Ecuador account (bio phone number redacted)"
+    },
+    {
+      "handle": "@codexaeternum",
+      "create_date_utc": "2026-02-23",
+      "followers": 2,
+      "following": 1,
+      "videos": 0,
+      "private": false,
+      "classification": "pre_campaign_unrelated",
+      "note": "Pre-campaign empty personal account (0 videos)"
+    },
+    {
+      "handle": "@lux.aeternum",
+      "create_date_utc": "2025-03-13",
+      "followers": 188,
+      "following": 4,
+      "videos": 62,
+      "private": false,
+      "classification": "pre_campaign_unrelated",
+      "note": "Pre-campaign account (empty bio)"
+    },
+    {
+      "handle": "@ignis.aeternum",
+      "create_date_utc": "2025-04-01",
+      "followers": 6,
+      "following": 10,
+      "videos": 4,
+      "private": false,
+      "classification": "pre_campaign_unrelated",
+      "note": "Pre-campaign spirituality/enlightenment account"
+    },
+    {
+      "handle": "@sanctum.aeternum",
+      "create_date_utc": "2026-10-08",
+      "followers": 5,
+      "following": 25,
+      "videos": 0,
+      "private": false,
+      "classification": "pre_campaign_unrelated",
+      "note": "Pre-campaign empty account (0 videos)"
+    },
+    {
+      "handle": "@vox.aeternum",
+      "create_date_utc": "2026-03-19",
+      "followers": 9,
+      "following": 19,
+      "videos": 16,
+      "private": false,
+      "classification": "pre_campaign_unrelated",
+      "note": "Pre-campaign storytelling account"
+    },
+    {
+      "handle": "@tempus.aeternum",
+      "create_date_utc": "2026-03-02",
+      "followers": 74,
+      "following": 317,
+      "videos": 66,
+      "private": false,
+      "classification": "pre_campaign_unrelated",
+      "note": "Pre-campaign horology/watches account"
+    },
+    {
+      "handle": "@aeternum.arcana",
+      "create_date_utc": "2025-10-28",
+      "followers": 182,
+      "following": 0,
+      "videos": 34,
+      "private": false,
+      "classification": "pre_campaign_unrelated",
+      "note": "Pre-campaign Spanish-language tarot/esoteric account"
+    },
+    {
+      "handle": "@nexus.aeternum",
+      "create_date_utc": "2021-09-18",
+      "followers": 12,
+      "following": 22,
+      "videos": 1,
+      "private": false,
+      "classification": "pre_campaign_unrelated",
+      "note": "Pre-campaign Spanish-language roleplay account"
+    },
+    {
+      "handle": "@regnum.aeternum",
+      "create_date_utc": "2025-07-21",
+      "followers": 0,
+      "following": 0,
+      "videos": 4,
+      "private": false,
+      "classification": "pre_campaign_unrelated",
+      "note": "Pre-campaign Christian ministry account"
+    },
+    {
+      "handle": "@silentium.aeternum",
+      "create_date_utc": "2021-03-12",
+      "followers": 3384,
+      "following": 154,
+      "videos": 140,
+      "private": false,
+      "classification": "pre_campaign_unrelated",
+      "note": "Pre-campaign Romanian funeral services business"
+    },
+    {
+      "handle": "@noctis.aeternum",
+      "create_date_utc": "2024-02-02",
+      "followers": 0,
+      "following": 0,
+      "videos": 0,
+      "private": false,
+      "classification": "pre_campaign_unrelated",
+      "note": "Pre-campaign empty personal account (0 videos)"
+    }
+  ],
+  "anonymized_public_comment_leads": [
+    {
+      "status": "COMMUNITY-REPORTED",
+      "account": "@initium.aeternum",
+      "video_id": "7716279711319477543",
+      "video_upload_utc": "2026-12-06T19:46:18Z",
+      "type": "comment",
+      "text": "so december 10 or january 1st??"
+    },
+    {
+      "status": "COMMUNITY-REPORTED",
+      "account": "@initium.aeternum",
+      "video_id": "7715181053534604583",
+      "video_upload_utc": "2026-12-03T20:42:55Z",
+      "type": "comment",
+      "text": "I know of 4 pages posting stuff like this and 2 of them say jan 1st at 8pm, 1 says jan 1st at 6pm and another says dec 10th no time. what is going on and one page led me to a telegram group"
+    },
+    {
+      "status": "COMMUNITY-REPORTED",
+      "account": "@initium.aeternum",
+      "video_id": "7715181053534604583",
+      "video_upload_utc": "2026-12-03T20:42:55Z",
+      "type": "reply",
+      "text": "there's another page on here with a December 10th date and if you scroll the page it leads to a QR code for a telegram group that just has the date posted. about 400 members"
+    },
+    {
+      "status": "COMMUNITY-REPORTED",
+      "account": "@codex.aeternum",
+      "video_id": "7716144980326124822",
+      "video_upload_utc": "2026-12-06T11:03:31Z",
+      "type": "comment",
+      "text": "4 golds, 1 red, 4 blacks, lnockoff white, 2 dec 10 invites"
+    },
+    {
+      "status": "COMMUNITY-REPORTED",
+      "account": "@codex.aeternum",
+      "video_id": "7715543613190442262",
+      "video_upload_utc": "2026-12-04T20:09:50Z",
+      "type": "comment",
+      "text": "ive unlocked 7/27 gold. 8/44 black. 1/x red. 1 knockoff white. 2 dec 10."
+    },
+    {
+      "status": "COMMUNITY-REPORTED",
+      "account": "@arcana.aeternum",
+      "video_id": "7715439498275982622",
+      "video_upload_utc": "2026-12-04T13:25:58Z",
+      "type": "comment",
+      "text": "heres the one I follow.. 😎 been. getting copycats"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+checked_at_utc=2026-12-06 20:21:12Z
+
+=== DNS RESOLUTION (228 candidate domains) ===
+  LIVE: codexaeternum.com              -> 46.202.146.46
+  LIVE: codexaeternum.io               -> 13.248.243.5, 76.223.105.230
+  LIVE: aeternumsociety.com            -> 172.66.0.70
+  LIVE: aeternum-society.com           -> 172.66.0.70
+total_live_dns=4
+
+=== TLS CERTIFICATES ON LIVE DOMAINS (4) ===
+  codexaeternum.com          | notBefore=Sep  9 20:27:07 2026 GMT | notAfter=Dec  8 20:27:06 2026 GMT | issuer=Let's Encrypt | sans=['codexaeternum.com']
+  codexaeternum.io           | notBefore=Sep  6 20:04:55 2026 GMT | notAfter=Mar 23 20:04:55 2027 GMT | issuer=GoDaddy.com | sans=['codexaeternum.io', 'www.codexaeternum.io']
+  aeternumsociety.com        | notBefore=Nov 15 05:10:00 2026 GMT | notAfter=Feb 13 06:09:48 2027 GMT | issuer=Google Trust Services | sans=['aeternumsociety.com']
+  aeternum-society.com       | notBefore=Nov  8 21:17:41 2026 GMT | notAfter=Feb  6 22:17:38 2027 GMT | issuer=Google Trust Services | sans=['aeternum-society.com', '*.aeternum-society.com']
+
+=== AUTHORITATIVE RDAP CHECK (80 domains, reporting registered/errors) ===
+  REGISTERED: aeternum-society.com       | created=2024-06-04T11:21:59Z | changed=2026-05-10T21:48:12Z | reg=NameCheap, Inc. | ns=['DNS1.REGISTRAR-SERVERS.COM', 'DNS2.REGISTRAR-SERVERS.COM']
+  REGISTERED: aeternumsociety.com        | created=2025-03-21T09:06:28Z | changed=2026-03-22T08:11:35Z | reg=RegistryGate GmbH | ns=['NS5.KASSERVER.COM', 'NS6.KASSERVER.COM']
+  REGISTERED: codexaeternum.com          | created=2025-02-13T17:11:37Z | changed=2026-01-17T17:14:34Z | reg=HOSTINGER operations, UAB | ns=['NS1.DNS-PARKING.COM', 'NS2.DNS-PARKING.COM']
+  REGISTERED: codexaeternum.io           | created=2025-09-09T00:26:25.955Z | changed=2026-10-24T00:26:45.354Z | reg=GoDaddy.com, LLC | ns=['ns67.domaincontrol.com', 'ns68.domaincontrol.com']
+unregistered_404_count=76
+
+=== CERTIFICATE TRANSPARENCY (crt.sh, timeout=20s) ===
+  %aeternumsecret%       -> ERR: HTTP Error 502: Bad Gateway
+  %arcanaaeternum%       -> raw=0 unique=0
+  %arcana-aeternum%      -> ERR: HTTP Error 502: Bad Gateway
+  %initiumaeternum%      -> ERR: The read operation timed out
+  %aeternumchannel%      -> ERR: The read operation timed out
+  %aeternumsociety%      -> raw=0 unique=0
+  %acceptorregret%       -> raw=0 unique=0
+
+=== DEXSCREENER MULTI-CHAIN SEARCH ===
+  q='aeternumsecret': pairs=0
+  q='arcana.aeternum': pairs=0
+  q='initium.aeternum': pairs=0
+  q='codex.aeternum': pairs=0
+  q='arcana aeternum': pairs=3
+    - [bsc] Farcana (FAR) addr=0xC44F9f08E524669E5DEeEBC9EB142c81edfAd178 liq=$46281.66 created=2025-12-13
+    - [ethereum] Arcana (ARCN) addr=0xE3e3fb2f07CFE382D480197a3c8Ea0778cF51110 liq=$35175.73 created=2026-06-03
+    - [ethereum] Arcana (ARCN) addr=0xE3e3fb2f07CFE382D480197a3c8Ea0778cF51110 liq=$16.73 created=2026-06-02
+  q='accept or regret': pairs=30
+    - [solana] Regret (Regret) addr=DP4omjjY94NRJrECHBZyUQSpGrjtukoDyUbqb9Zzpump liq=$9413.48 created=2025-09-10
+    - [elysium] No Regrets (NOREGRET) addr=0xAc905a139f61BaB6c7800c032120d7bFdEf7076f liq=$None created=2026-12-06
+    - [solana] Blip (Blip) addr=2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump liq=$64529.29 created=2026-12-06
+
+=== JUPITER LITE API (Solana, highlighting ('2026-11', '2026-12', '2027-')) ===
+  q='arcana.aeternum': total=1 recent=1
+    - EQZnKtDjDEjPDm98W7cW11mTojv2tiaW21hY35Ktmoon | Arcana.Aeternum (ARCANA) | lp=moonshot | holders=6 | liq=$31.490435144603936 | created=2026-11-29T00:46:24Z
+  q='initium.aeternum': total=0 recent=0
+  q='codex.aeternum': total=0 recent=0
+  q='aeternumsecret': total=0 recent=0
+  q='aeternum secret': total=0 recent=0
+  q='aeternum channel': total=0 recent=0
+  q='aeternum society': total=0 recent=0
+  q='accept or regret': total=0 recent=0
+  q='7A-14': total=0 recent=0
+  q='7A-17': total=0 recent=0

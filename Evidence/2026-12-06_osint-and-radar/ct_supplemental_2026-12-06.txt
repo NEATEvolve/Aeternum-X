@@ -1,0 +1,39 @@
+# Supplemental Certificate Transparency Check (2026-12-06 UTC)
+# Purpose: (a) retry the 4 crt.sh patterns that returned HTTP 502 / timeout during
+# tools/infra_radar.py --crtsh, (b) verify positive control behavior on crt.sh
+# (demonstrating that %keyword% without dots yields false-negative 0 rows on crt.sh
+# while exact aeternumsociety.com returns 80 rows), and (c) cross-check exact core
+# campaign domains via CertSpotter public CT API (api.certspotter.com/v1/issuances).
+
+checked_at_utc=2026-12-06 20:26:11Z
+
+=== CRT.SH RETRY (timeout=45s, 4s pacing) ===
+  %aeternumsecret%         -> ERR: HTTP 502 Bad Gateway
+  %arcana-aeternum%        -> ERR: HTTP 502 Bad Gateway
+  %initiumaeternum%        -> ERR: HTTP 502 Bad Gateway
+  %aeternumchannel%        -> ERR: TimeoutError: The read operation timed out
+  %codexaeternum%          -> HTTP 200 raw=0 unique=0
+  aeternumsociety.com      -> HTTP 200 raw=80 unique=3
+    [2026-09-17T04:02:05] www.aeternumsociety.com
+    [2026-09-17T02:19:18] aeternumsociety.com
+    [2023-06-18T17:22:40] *.aeternumsociety.com, aeternumsociety.com
+  aeternum-society.com     -> ERR: HTTP 502 Bad Gateway
+  aeternumsecret.com       -> ERR: HTTP 502 Bad Gateway
+
+=== CERTSPOTTER PUBLIC CT API (exact domain checks, 1.5s pacing) ===
+  aeternumsecret.com       -> HTTP 200 issuances=0
+  aeternumsecret.xyz       -> HTTP 200 issuances=0
+  aeternumsecret.io        -> HTTP 200 issuances=0
+  arcanaaeternum.com       -> HTTP 200 issuances=0
+  arcana-aeternum.com      -> HTTP 200 issuances=0
+  initiumaeternum.com      -> HTTP 200 issuances=0
+  aeternumchannel.com      -> HTTP 200 issuances=0
+  acceptorregret.com       -> HTTP 200 issuances=0
+  aeternumsociety.com      -> HTTP 200 issuances=12
+    not_before=2026-09-17T01:02:56Z dns_names=['aeternumsociety.com']
+    not_before=2026-09-17T01:02:46Z dns_names=['aeternumsociety.com']
+    not_before=2026-09-17T02:19:05Z dns_names=['aeternumsociety.com']
+
+=== ADDITIONAL CERTSPOTTER CT CHECKS (2026-12-06 20:31Z, stopped at HTTP 429) ===
+aeternum-secret.com      -> HTTP 200 issuances=0
+  theaeternumchannel.com   -> HTTP 429 Too Many Requests
