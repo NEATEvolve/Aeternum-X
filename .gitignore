@@ -1,0 +1,4 @@
+/ignored/
+.private/
+__pycache__/
+*.pyc
