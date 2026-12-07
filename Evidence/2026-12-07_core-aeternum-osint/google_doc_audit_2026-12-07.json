@@ -1,0 +1,48 @@
+{
+  "audit_utc": "2026-12-07T10:10:53Z",
+  "document_id": "1bPOiOtBF1lrZr5570UOKRvy3fn6n8svYB46zPEFbK44",
+  "public_edit_url": "https://docs.google.com/document/d/1bPOiOtBF1lrZr5570UOKRvy3fn6n8svYB46zPEFbK44/edit?usp=sharing",
+  "txt_export_url": "https://docs.google.com/document/d/1bPOiOtBF1lrZr5570UOKRvy3fn6n8svYB46zPEFbK44/export?format=txt",
+  "html_export_url": "https://docs.google.com/document/d/1bPOiOtBF1lrZr5570UOKRvy3fn6n8svYB46zPEFbK44/export?format=html",
+  "txt_export": {
+    "checked_utc": "2026-12-07T10:10:53Z",
+    "http_status": 200,
+    "content_type": "text/plain; charset=utf-8",
+    "bytes": 5758,
+    "has_utf8_bom": true,
+    "chars_raw_including_bom_and_crlf": 5752,
+    "chars_without_bom_with_crlf": 5751,
+    "chars_without_bom_lf_normalized": 5677,
+    "line_count": 75,
+    "raw_file": "google_doc_raw.txt",
+    "raw_sha256": "22c55bf893480c091a424f1dcd2edb1235b0b05abbf7cff0a098c94a3ecda8d5",
+    "dec6_baseline_sha256": "22c55bf893480c091a424f1dcd2edb1235b0b05abbf7cff0a098c94a3ecda8d5",
+    "byte_for_byte_identical_to_dec6": true
+  },
+  "html_export": {
+    "checked_utc": "2026-12-07T10:10:54Z",
+    "http_status": 200,
+    "bytes": 19435,
+    "dec6_baseline_bytes": 19416,
+    "byte_delta_vs_dec6": 19,
+    "hyperlink_count": 0,
+    "embedded_image_count": 0,
+    "comment_anchor_count": 0,
+    "raw_file": "google_doc_raw.html",
+    "raw_sha256": "27875bfc00a745df3194f75a35c8c5ed9fc3e3ea06a4be6d948ac6fe017d7115",
+    "dec6_baseline_sha256": "baad00e7709c3ed340baed16bf5ab86602ef8690bf4b66b39d4e05cfb5497c7f",
+    "stripped_visible_text_identical_to_dec6": true,
+    "html_diff_explanation": "19-byte difference caused exclusively by Google Docs server-side dynamic CSS class renumbering (e.g., '.c5' -> '.c10'); visible stripped text, hyperlink count (0), image count (0), and comment anchor count (0) are unchanged."
+  },
+  "baseline_comparison": {
+    "prior_baseline_label": "as of Dec 4",
+    "prior_baseline_bytes": 5758,
+    "prior_baseline_chars": 5752,
+    "current_title_line": "Arcana Aeternum / \"Accept or Regret\" TikTok mystery: what we know so far (as of Dec 4)",
+    "current_chars_raw": 5752,
+    "char_delta": 0,
+    "byte_delta": 0,
+    "core_aeternum_hits": 0,
+    "status": "UNCHANGED_FROM_DEC_4_BASELINE"
+  }
+}

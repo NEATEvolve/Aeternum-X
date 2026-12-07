@@ -1,0 +1,690 @@
+{
+  "dns_checked_utc": "2026-12-07T10:09:05Z",
+  "rdap_checked_utc": "2026-12-07T10:09:09Z",
+  "certspotter_checked_utc": "2026-12-07T10:10:19Z",
+  "dexscreener_checked_utc": "2026-12-07T10:10:33Z",
+  "jupiter_checked_utc": "2026-12-07T10:10:37Z",
+  "baseline_228_diff": {
+    "checked_utc": "2026-12-07T10:05:55Z",
+    "tool": "python tools/infra_radar.py",
+    "committed_log": "infra_radar_2026-12-07.txt",
+    "dns_live_count": 4,
+    "dns_total_checked": 228,
+    "dns_changed_vs_dec6": false,
+    "rdap_unregistered_404_count": 76,
+    "rdap_total_checked": 80,
+    "rdap_changed_vs_dec6": false,
+    "tls_changed_vs_dec6": false,
+    "token_delta_detected": true,
+    "token_delta_summary": "Unofficial Nov 29 Moonshot ticker-squat EQZn...moon had 1 sell tx on 2026-12-07T04:18:43Z (-1 holder: 6 -> 5; Jupiter liquidity $31.49 -> $27.04; DexScreener now indexes the Meteora DBC pair)."
+  },
+  "targeted_dns_rdap": {
+    "tlds_12": [
+      "com",
+      "xyz",
+      "org",
+      "net",
+      "io",
+      "gg",
+      "co",
+      "site",
+      "app",
+      "club",
+      "shop",
+      "vip"
+    ],
+    "rdap_tlds_5": [
+      "com",
+      "net",
+      "org",
+      "io",
+      "xyz"
+    ],
+    "core_bases_5": [
+      "coreaeternum",
+      "core-aeternum",
+      "aeternumcore",
+      "aeternum-core",
+      "thecoreaeternum"
+    ],
+    "core_dns_total": 60,
+    "core_dns_live": 4,
+    "core_rdap_total": 25,
+    "core_rdap_registered": 4,
+    "core_rdap_unregistered_404": 21,
+    "core_rdap_unregistered_domains": [
+      "aeternum-core.com",
+      "aeternum-core.io",
+      "aeternum-core.net",
+      "aeternum-core.org",
+      "aeternum-core.xyz",
+      "aeternumcore.net",
+      "aeternumcore.org",
+      "aeternumcore.xyz",
+      "core-aeternum.com",
+      "core-aeternum.io",
+      "core-aeternum.net",
+      "core-aeternum.org",
+      "core-aeternum.xyz",
+      "coreaeternum.io",
+      "coreaeternum.net",
+      "coreaeternum.xyz",
+      "thecoreaeternum.com",
+      "thecoreaeternum.io",
+      "thecoreaeternum.net",
+      "thecoreaeternum.org",
+      "thecoreaeternum.xyz"
+    ],
+    "supplemental_bases_2": [
+      "aeternumcouncil",
+      "aeternum-council"
+    ],
+    "supplemental_dns_total": 24,
+    "supplemental_dns_live": 0,
+    "supplemental_rdap_total": 10,
+    "supplemental_rdap_registered": 0,
+    "supplemental_rdap_unregistered_404": 10,
+    "supplemental_rdap_unregistered_domains": [
+      "aeternum-council.com",
+      "aeternum-council.io",
+      "aeternum-council.net",
+      "aeternum-council.org",
+      "aeternum-council.xyz",
+      "aeternumcouncil.com",
+      "aeternumcouncil.io",
+      "aeternumcouncil.net",
+      "aeternumcouncil.org",
+      "aeternumcouncil.xyz"
+    ],
+    "campaign_related_domains_found": 0,
+    "registered_domains_all_precampaign_false_positives": [
+      {
+        "domain": "aeternumcore.com",
+        "resolved_ips": [
+          "13.248.169.48",
+          "76.223.54.146"
+        ],
+        "rdap_endpoint_host": "rdap.verisign.com",
+        "rdap_created_utc": "2025-08-04T13:01:01Z",
+        "rdap_last_changed_utc": "2026-09-13T14:22:26Z",
+        "rdap_expiration_utc": "2027-08-04T13:01:01Z",
+        "registrar": "Dynadot Inc",
+        "nameservers": [
+          "dns.sharknames.com",
+          "fastdns.sharknames.com",
+          "ns1.alidns.com",
+          "ns2.alidns.com",
+          "ns3.afternic.com",
+          "opendns.sharknames.com"
+        ],
+        "apex_tls": {
+          "domain": "aeternumcore.com",
+          "ok": false,
+          "error": "SSLError: [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1010)"
+        },
+        "www_tls": null,
+        "http_passive": {
+          "url_checked": "http://aeternumcore.com/",
+          "final_url": "http://aeternumcore.com/",
+          "http_status": 200,
+          "server": null,
+          "content_type": "text/html",
+          "title": null,
+          "meta_description": null,
+          "body_bytes": 114
+        },
+        "predates_late_nov_2026_campaign": true,
+        "campaign_match": false,
+        "assessment": "Unrelated — registered 2025-08-04 (~16 months old, Dynadot); parked domain on Afternic/Sharknames nameservers (empty 114-byte HTTP body, no TLS SNI)."
+      },
+      {
+        "domain": "aeternumcore.io",
+        "resolved_ips": [
+          "162.255.119.90"
+        ],
+        "rdap_endpoint_host": "rdap.identitydigital.services",
+        "rdap_created_utc": "2026-09-06T13:07:32.175Z",
+        "rdap_last_changed_utc": "2026-09-11T13:08:16.218Z",
+        "rdap_expiration_utc": "2027-09-06T13:07:32.175Z",
+        "registrar": "NameCheap, Inc.",
+        "nameservers": [
+          "dns1.registrar-servers.com",
+          "dns2.registrar-servers.com"
+        ],
+        "apex_tls": {
+          "domain": "aeternumcore.io",
+          "ok": false,
+          "error": "TimeoutError: timed out"
+        },
+        "www_tls": {
+          "host": "www.aeternumcore.io",
+          "not_before": "Nov 14 18:15:36 2026 GMT",
+          "not_after": "Feb 12 18:15:35 2027 GMT",
+          "issuer_org": "Let's Encrypt",
+          "sans": [
+            "www.aeternumcore.io"
+          ]
+        },
+        "http_passive": {
+          "url_checked": "http://aeternumcore.io/",
+          "final_url": "https://www.aeternumcore.io/",
+          "http_status": 200,
+          "server": "nginx/1.28.3 (Ubuntu)",
+          "content_type": "text/html",
+          "title": "",
+          "meta_description": null,
+          "body_bytes": 2963
+        },
+        "predates_late_nov_2026_campaign": true,
+        "campaign_match": false,
+        "assessment": "Unrelated — registered 2026-09-06 (~3 months old, 77 days before @arcana.aeternum creation, NameCheap); standard Namecheap parking page at https://www.aeternumcore.io/."
+      },
+      {
+        "domain": "coreaeternum.com",
+        "resolved_ips": [
+          "15.197.142.173",
+          "3.33.152.147"
+        ],
+        "rdap_endpoint_host": "rdap.verisign.com",
+        "rdap_created_utc": "2013-08-28T20:25:58Z",
+        "rdap_last_changed_utc": "2025-08-29T18:36:25Z",
+        "rdap_expiration_utc": "2027-08-28T20:25:58Z",
+        "registrar": "GoDaddy.com, LLC",
+        "nameservers": [
+          "ns33.domaincontrol.com",
+          "ns34.domaincontrol.com"
+        ],
+        "apex_tls": {
+          "domain": "coreaeternum.com",
+          "ok": false,
+          "error": "TimeoutError: timed out"
+        },
+        "www_tls": null,
+        "http_passive": {
+          "url_checked": "http://coreaeternum.com/",
+          "final_url": "https://www.coreaeternum.org/",
+          "http_status": 200,
+          "server": "cloudflare",
+          "content_type": "text/html; charset=UTF-8",
+          "title": "Home",
+          "meta_description": null,
+          "body_bytes": 27891
+        },
+        "predates_late_nov_2026_campaign": true,
+        "campaign_match": false,
+        "assessment": "Unrelated — registered 2013-08-28 (>13 years old, GoDaddy); HTTP redirects to https://www.coreaeternum.org/ (interfaith/spiritual 'eternal center' project)."
+      },
+      {
+        "domain": "coreaeternum.org",
+        "resolved_ips": [
+          "199.34.228.59"
+        ],
+        "rdap_endpoint_host": "rdap.publicinterestregistry.org",
+        "rdap_created_utc": "2013-08-28T20:25:47.986Z",
+        "rdap_last_changed_utc": "2026-10-12T20:26:21.656Z",
+        "rdap_expiration_utc": "2028-08-28T20:25:47.986Z",
+        "registrar": "GoDaddy.com, LLC",
+        "nameservers": [
+          "ns77.domaincontrol.com",
+          "ns78.domaincontrol.com"
+        ],
+        "apex_tls": {
+          "domain": "coreaeternum.org",
+          "ok": true,
+          "subject_cn": "coreaeternum.org",
+          "issuer_org": "Google Trust Services",
+          "issuer_cn": "WE1",
+          "not_before": "Oct 31 00:35:49 2026 GMT",
+          "not_after": "Jan 29 01:35:41 2027 GMT",
+          "sans": [
+            "coreaeternum.org"
+          ],
+          "sans_total": 1
+        },
+        "www_tls": {
+          "host": "www.coreaeternum.org",
+          "not_before": "Oct 30 21:56:59 2026 GMT",
+          "not_after": "Jan 28 22:56:50 2027 GMT",
+          "issuer_org": "Google Trust Services",
+          "sans": [
+            "www.coreaeternum.org"
+          ]
+        },
+        "http_passive": {
+          "url_checked": "https://coreaeternum.org/",
+          "final_url": "https://www.coreaeternum.org/",
+          "http_status": 200,
+          "server": "cloudflare",
+          "content_type": "text/html; charset=UTF-8",
+          "title": "Home",
+          "meta_description": null,
+          "body_bytes": 27891
+        },
+        "predates_late_nov_2026_campaign": true,
+        "campaign_match": false,
+        "assessment": "Unrelated — registered 2013-08-28 (>13 years old, GoDaddy/Weebly); interfaith initiative exploring common principles across world religions ('the eternal center'). Also serves as CertSpotter positive control (6 issuances, Oct 30-31, 2026)."
+      }
+    ]
+  },
+  "certspotter_exact_ct": {
+    "api": "https://api.certspotter.com/v1/issuances",
+    "pacing_seconds": 1.5,
+    "total_queried": 9,
+    "requested_7_queried": 7,
+    "supplemental_2_queried": 2,
+    "http_429_encountered": false,
+    "methodology_note": "Exact-domain CertSpotter queries avoid the verified crt.sh dotless %keyword% false-negative defect. coreaeternum.org (6 issuances, Oct 2026) confirms live positive-control behavior.",
+    "results": [
+      {
+        "domain": "coreaeternum.com",
+        "scope": "requested_7",
+        "checked_utc": "2026-12-07T10:10:19Z",
+        "http_status": 200,
+        "issuance_count": 0,
+        "positive_control": false,
+        "issuances": []
+      },
+      {
+        "domain": "coreaeternum.xyz",
+        "scope": "requested_7",
+        "checked_utc": "2026-12-07T10:10:21Z",
+        "http_status": 200,
+        "issuance_count": 0,
+        "positive_control": false,
+        "issuances": []
+      },
+      {
+        "domain": "coreaeternum.org",
+        "scope": "requested_7",
+        "checked_utc": "2026-12-07T10:10:23Z",
+        "http_status": 200,
+        "issuance_count": 6,
+        "positive_control": true,
+        "issuances": [
+          {
+            "id": "18079227193",
+            "not_before": "2026-10-30T21:56:43Z",
+            "not_after": "2027-01-28T22:55:27Z",
+            "issuer": "Google Trust Services",
+            "dns_names": [
+              "www.coreaeternum.org"
+            ]
+          },
+          {
+            "id": "18079229180",
+            "not_before": "2026-10-30T21:56:59Z",
+            "not_after": "2027-01-28T22:56:50Z",
+            "issuer": "Google Trust Services",
+            "dns_names": [
+              "www.coreaeternum.org"
+            ]
+          },
+          {
+            "id": "18080734065",
+            "not_before": "2026-10-30T23:55:11Z",
+            "not_after": "2027-01-29T00:53:52Z",
+            "issuer": "Google Trust Services",
+            "dns_names": [
+              "coreaeternum.org"
+            ]
+          },
+          {
+            "id": "18080735790",
+            "not_before": "2026-10-30T23:55:22Z",
+            "not_after": "2027-01-29T00:55:17Z",
+            "issuer": "Google Trust Services",
+            "dns_names": [
+              "coreaeternum.org"
+            ]
+          },
+          {
+            "id": "18081235282",
+            "not_before": "2026-10-31T00:35:35Z",
+            "not_after": "2027-01-29T01:35:24Z",
+            "issuer": "Google Trust Services",
+            "dns_names": [
+              "coreaeternum.org"
+            ]
+          },
+          {
+            "id": "18081237735",
+            "not_before": "2026-10-31T00:35:49Z",
+            "not_after": "2027-01-29T01:35:41Z",
+            "issuer": "Google Trust Services",
+            "dns_names": [
+              "coreaeternum.org"
+            ]
+          }
+        ]
+      },
+      {
+        "domain": "coreaeternum.io",
+        "scope": "requested_7",
+        "checked_utc": "2026-12-07T10:10:25Z",
+        "http_status": 200,
+        "issuance_count": 0,
+        "positive_control": false,
+        "issuances": []
+      },
+      {
+        "domain": "coreaeternum.net",
+        "scope": "requested_7",
+        "checked_utc": "2026-12-07T10:10:26Z",
+        "http_status": 200,
+        "issuance_count": 0,
+        "positive_control": false,
+        "issuances": []
+      },
+      {
+        "domain": "core-aeternum.com",
+        "scope": "requested_7",
+        "checked_utc": "2026-12-07T10:10:28Z",
+        "http_status": 200,
+        "issuance_count": 0,
+        "positive_control": false,
+        "issuances": []
+      },
+      {
+        "domain": "core-aeternum.xyz",
+        "scope": "requested_7",
+        "checked_utc": "2026-12-07T10:10:30Z",
+        "http_status": 200,
+        "issuance_count": 0,
+        "positive_control": false,
+        "issuances": []
+      },
+      {
+        "domain": "aeternumcore.com",
+        "scope": "supplemental_2",
+        "checked_utc": "2026-12-07T10:10:31Z",
+        "http_status": 200,
+        "issuance_count": 0,
+        "positive_control": false,
+        "issuances": []
+      },
+      {
+        "domain": "aeternum-core.com",
+        "scope": "supplemental_2",
+        "checked_utc": "2026-12-07T10:10:33Z",
+        "http_status": 200,
+        "issuance_count": 0,
+        "positive_control": false,
+        "issuances": []
+      }
+    ]
+  },
+  "dexscreener_targeted": [
+    {
+      "query": "core.aeternum",
+      "http_status": 200,
+      "pair_count": 0,
+      "campaign_or_tracked_matches": 0,
+      "note": "No pairs returned.",
+      "sample_top_pairs": []
+    },
+    {
+      "query": "coreaeternum",
+      "http_status": 200,
+      "pair_count": 0,
+      "campaign_or_tracked_matches": 0,
+      "note": "No pairs returned.",
+      "sample_top_pairs": []
+    },
+    {
+      "query": "core aeternum",
+      "http_status": 200,
+      "pair_count": 30,
+      "campaign_or_tracked_matches": 0,
+      "note": "Unrelated generic 'core' keyword tokens (e.g., WEIRDCORE, INVARA Core, spam-keyword token). Zero campaign matches.",
+      "sample_top_pairs": [
+        {
+          "chain": "solana",
+          "dex": "pumpswap",
+          "name": "WEIRDCORE",
+          "symbol": "WEIRDCORE",
+          "address": "5Bca3oUBDCawrf5WCShW25d2jLJ6hVLXXTn9kpLspump",
+          "liquidity_usd": 29576.29,
+          "volume_h24_usd": 102478.08,
+          "created_utc": "2026-12-01T10:35:36Z"
+        },
+        {
+          "chain": "robinhood",
+          "dex": "uniswap",
+          "name": "Bitcoin Ethereum Tether USDt BNB USDC XRP Solana TRON Hyperli... [truncated spam-keyword name]",
+          "symbol": "BTCETHUSDTBNBUSDCXRPS... [truncated]",
+          "address": "0xAE2Df3c1749daEE721c1BFcbbFDde5D61ae7cb99",
+          "liquidity_usd": 24030.12,
+          "volume_h24_usd": 374.75,
+          "created_utc": "2026-07-19T02:17:28Z"
+        },
+        {
+          "chain": "robinhood",
+          "dex": "uniswap",
+          "name": "INVARA Core",
+          "symbol": "INVR",
+          "address": "0x9A7C661Be578e50927268fb770146D701b3368e7",
+          "liquidity_usd": 4147.71,
+          "volume_h24_usd": 27.41,
+          "created_utc": "2026-10-16T08:35:25Z"
+        }
+      ]
+    },
+    {
+      "query": "aeternum core",
+      "http_status": 200,
+      "pair_count": 30,
+      "campaign_or_tracked_matches": 0,
+      "note": "Unrelated generic 'core' keyword tokens (e.g., WEIRDCORE, INVARA Core, spam-keyword token). Zero campaign matches.",
+      "sample_top_pairs": [
+        {
+          "chain": "solana",
+          "dex": "pumpswap",
+          "name": "WEIRDCORE",
+          "symbol": "WEIRDCORE",
+          "address": "5Bca3oUBDCawrf5WCShW25d2jLJ6hVLXXTn9kpLspump",
+          "liquidity_usd": 29576.29,
+          "volume_h24_usd": 102478.08,
+          "created_utc": "2026-12-01T10:35:36Z"
+        },
+        {
+          "chain": "robinhood",
+          "dex": "uniswap",
+          "name": "Bitcoin Ethereum Tether USDt BNB USDC XRP Solana TRON Hyperli... [truncated spam-keyword name]",
+          "symbol": "BTCETHUSDTBNBUSDCXRPS... [truncated]",
+          "address": "0xAE2Df3c1749daEE721c1BFcbbFDde5D61ae7cb99",
+          "liquidity_usd": 24030.12,
+          "volume_h24_usd": 374.75,
+          "created_utc": "2026-07-19T02:17:28Z"
+        },
+        {
+          "chain": "robinhood",
+          "dex": "uniswap",
+          "name": "INVARA Core",
+          "symbol": "INVR",
+          "address": "0x9A7C661Be578e50927268fb770146D701b3368e7",
+          "liquidity_usd": 4147.71,
+          "volume_h24_usd": 27.41,
+          "created_utc": "2026-10-16T08:35:25Z"
+        }
+      ]
+    },
+    {
+      "query": "arcana.aeternum",
+      "http_status": 200,
+      "pair_count": 1,
+      "campaign_or_tracked_matches": 1,
+      "note": "Matches dormant unofficial Nov 29 Moonshot ticker-squat EQZn...moon (newly indexed in DexScreener after a single $4.45 sell on 2026-12-07T04:18:43Z).",
+      "sample_top_pairs": [
+        {
+          "chain": "solana",
+          "dex": "meteoradbc",
+          "name": "Arcana.Aeternum",
+          "symbol": "ARCANA",
+          "address": "EQZnKtDjDEjPDm98W7cW11mTojv2tiaW21hY35Ktmoon",
+          "liquidity_usd": null,
+          "volume_h24_usd": 4.45,
+          "created_utc": "2026-11-29T00:46:24Z"
+        }
+      ]
+    },
+    {
+      "query": "aeternumcouncil",
+      "http_status": 200,
+      "pair_count": 0,
+      "campaign_or_tracked_matches": 0,
+      "note": "No pairs returned.",
+      "sample_top_pairs": []
+    }
+  ],
+  "jupiter_lite_targeted": [
+    {
+      "query": "core.aeternum",
+      "http_status": 200,
+      "total_count": 0,
+      "items": []
+    },
+    {
+      "query": "coreaeternum",
+      "http_status": 200,
+      "total_count": 0,
+      "items": []
+    },
+    {
+      "query": "core aeternum",
+      "http_status": 200,
+      "total_count": 0,
+      "items": []
+    },
+    {
+      "query": "aeternum core",
+      "http_status": 200,
+      "total_count": 0,
+      "items": []
+    },
+    {
+      "query": "arcana.aeternum",
+      "http_status": 200,
+      "total_count": 1,
+      "items": [
+        {
+          "id": "EQZnKtDjDEjPDm98W7cW11mTojv2tiaW21hY35Ktmoon",
+          "name": "Arcana.Aeternum",
+          "symbol": "ARCANA",
+          "launchpad": "moonshot",
+          "holder_count": 5,
+          "liquidity": 27.037717703481142,
+          "mcap": 5056.831095003953,
+          "usd_price": 5.056831095003953e-06,
+          "created_at": "2026-11-29T00:46:24Z",
+          "stats24h": {
+            "sellVolume": 4.455433810747125,
+            "numSells": 1,
+            "numTraders": 1
+          }
+        }
+      ]
+    },
+    {
+      "query": "EQZnKtDjDEjPDm98W7cW11mTojv2tiaW21hY35Ktmoon",
+      "http_status": 200,
+      "total_count": 1,
+      "items": [
+        {
+          "id": "EQZnKtDjDEjPDm98W7cW11mTojv2tiaW21hY35Ktmoon",
+          "name": "Arcana.Aeternum",
+          "symbol": "ARCANA",
+          "launchpad": "moonshot",
+          "holder_count": 5,
+          "liquidity": 27.037717703481142,
+          "mcap": 5056.831095003953,
+          "usd_price": 5.056831095003953e-06,
+          "created_at": "2026-11-29T00:46:24Z",
+          "stats24h": {
+            "sellVolume": 4.455433810747125,
+            "numSells": 1,
+            "numTraders": 1
+          }
+        }
+      ]
+    },
+    {
+      "query": "aeternumcouncil",
+      "http_status": 200,
+      "total_count": 0,
+      "items": []
+    }
+  ],
+  "eqzn_moon_onchain_delta": {
+    "mint_address": "EQZnKtDjDEjPDm98W7cW11mTojv2tiaW21hY35Ktmoon",
+    "name": "Arcana.Aeternum",
+    "symbol": "ARCANA",
+    "classification": "VERIFIED unofficial third-party Moonshot ticker-squat (created 2026-11-29T00:46:24Z; zero official promotion; single tiny holder exit on Dec 7).",
+    "dexscreener_pair_address": "EMtgGErzCbYxBPedzmGG6KWEa4dG2SetzsrPxEtsveZi",
+    "dexscreener_dex_id": "meteoradbc",
+    "dexscreener_quote_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "prior_state_2026_12_06": {
+      "lifetime_tx_count": 6,
+      "latest_tx_utc": "2026-11-30T05:16:42Z",
+      "holders": 6,
+      "jupiter_liquidity_usd": 31.490435144603936,
+      "dexscreener_search_pairs_for_arcana_dot_aeternum": 0
+    },
+    "current_state_2026_12_07": {
+      "checked_utc": "2026-12-07T10:09:00Z",
+      "lifetime_tx_count": 7,
+      "holders": 5,
+      "holder_delta": -1,
+      "jupiter_liquidity_usd": 27.037717703481142,
+      "jupiter_liquidity_delta_usd": -4.4527,
+      "jupiter_mcap_usd": 5056.831095003953,
+      "jupiter_price_usd": 5.056831095003953e-06,
+      "jupiter_stats24h": {
+        "sellVolume": 4.455433810747125,
+        "numSells": 1,
+        "numTraders": 1
+      },
+      "dexscreener_search_pairs_for_arcana_dot_aeternum": 1,
+      "dexscreener_fdv_usd": 5058.42,
+      "dexscreener_volume_h24_usd": 4.45,
+      "dexscreener_txns_h24": {
+        "buys": 0,
+        "sells": 1
+      }
+    },
+    "new_tx_7": {
+      "signature": "3faLF2yTNVUwY3wrmzpwkt8mTC25jHPEqjLFMBaHBYXAmNdRBSx7AwTSr1gVFhTzVAT8CideETKddJmk2dSf7Kcc",
+      "slot": 478448806,
+      "block_time_utc": "2026-12-07T04:18:43Z",
+      "status": "ok",
+      "lamport_fee": 62232,
+      "arcana_tokens_sold_full_exit": "881072.301416",
+      "arcana_pct_of_1b_supply": 0.0881,
+      "seller_token_account_closed": true,
+      "curve_arcana_vault_pre": "993738637.881267",
+      "curve_arcana_vault_post": "994619710.182683",
+      "curve_usdc_vault_pre": "31.661184",
+      "curve_usdc_vault_post": "27.226631",
+      "curve_usdc_gross_delta": "-4.434553",
+      "seller_net_usdc_received": "3.444554",
+      "protocol_fee_usdc_delta": "0.989999",
+      "dormancy_gap_before_tx7": "6d 23h 02m 01s (since 2026-11-30T05:16:42Z)"
+    },
+    "raw_files": {
+      "dex_eqzn_raw.json": {
+        "bytes": 688,
+        "sha256": "6b9989ce63386f9e2b9d4622a6cb46dd4c36811db0b3ee5f2da115baae9238cd"
+      },
+      "solana_eqzn_sigs.json": {
+        "bytes": 1600,
+        "sha256": "47b7dced96e2badde23e053bb069ad0b7072016c5d207d88df0138c92ed79c54"
+      },
+      "solana_eqzn_tx7.json": {
+        "bytes": 14205,
+        "sha256": "4b2c6e964e95b9e393beae89b24cf883b5d335a8bde66667595f1d74b65dce8d"
+      }
+    }
+  },
+  "raw_file": "targeted_infra_raw.json",
+  "raw_bytes": 107557,
+  "raw_sha256": "87ed85024f7507992cdc50aaf06189997515616826f5da4de495d039f186b0c3"
+}

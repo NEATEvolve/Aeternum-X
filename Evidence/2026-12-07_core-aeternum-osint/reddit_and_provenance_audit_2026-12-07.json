@@ -1,0 +1,751 @@
+{
+  "audit_utc_window": "2026-12-07T10:05:08Z to 2026-12-07T10:16:00Z",
+  "privacy_note": "All r/ArcanaAeternum contributor usernames are anonymized as contrib_1..contrib_7 (7 unique non-deleted authors; contrib_1..contrib_4 preserve the exact mapping from Evidence/2026-12-06_osint-and-radar/reddit_archive_audit_2026-12-06.json). Third-party Google Drive links and third-party Discord invite codes are redacted.",
+  "direct_reddit_access": {
+    "checked_utc": "2026-12-07T10:10:54Z",
+    "new_json_status": 403,
+    "rss_status": 404,
+    "note": "Direct unauthenticated Reddit endpoints remain blocked (HTTP 403 / 404); no bypass attempted."
+  },
+  "arctic_shift_r_ArcanaAeternum": {
+    "api_base": "https://arctic-shift.photon-reddit.com/api/",
+    "baseline_dec6_posts": 7,
+    "current_dec7_posts": 8,
+    "new_posts_count": 1,
+    "baseline_dec6_comments": 13,
+    "current_dec7_comments": 30,
+    "newly_archived_comments_total": 17,
+    "newly_backfilled_pre_dec6_2028z_comments": 12,
+    "new_post_dec6_2028z_comments": 5,
+    "metadata_num_comments_sum": 30,
+    "archive_comment_coverage_pct": 100.0,
+    "unique_contributors_count": 7,
+    "contributor_labels": [
+      "contrib_1",
+      "contrib_2",
+      "contrib_3",
+      "contrib_4",
+      "contrib_5",
+      "contrib_6",
+      "contrib_7"
+    ],
+    "contributor_activity_totals": {
+      "contrib_1": 2,
+      "contrib_2": 13,
+      "contrib_3": 5,
+      "contrib_4": 10,
+      "contrib_5": 1,
+      "contrib_6": 4,
+      "contrib_7": 3
+    },
+    "latest_post_created_utc": "2026-12-06T21:28:57Z",
+    "latest_post_retrieved_on_utc": "2026-12-06T21:29:07Z",
+    "latest_comment_created_utc": "2026-12-06T22:18:47Z",
+    "latest_comment_retrieved_on_utc": "2026-12-06T22:22:26Z",
+    "old_comments_edited_or_missing": 0,
+    "key_delta_highlights": [
+      {
+        "item": "cmt:19tmq5xd9bb1e",
+        "created_utc": "2026-12-04T20:24:46Z",
+        "retrieved_on_utc": "2026-12-06T21:59:55Z",
+        "author": "contrib_6",
+        "category": "newly_backfilled_pre_dec6_2028z",
+        "significance": "Corroborates that a 'fake' Telegram mentioning a 'December 10th' date already existed on 2026-12-04 (alongside t.me/aeternumsecret, created 2026-12-04T06:10:29Z). Independent corroboration ahead of Post 3's Dec 6 notice.",
+        "evidence_tag": "VERIFIED (comment record) / CORROBORATED (existence of a Dec 10 claim across independent public sources)"
+      },
+      {
+        "item": "cmt:19tqf22ln6iyp",
+        "created_utc": "2026-12-06T22:04:15Z",
+        "retrieved_on_utc": "2026-12-06T22:22:26Z",
+        "author": "contrib_2",
+        "category": "new_post_dec6_2028z",
+        "significance": "Independent community recovery of the full 5-row Spectrogram v2 text matching Evidence/2026-12-06_spectrogram-v2-highrate character-for-character ('CURIOSITY LED YOU / BENEATH THE SURFACE. / STRANGE HOW IT / VANISHES WHEN THE / SUBJECT IS AUTHORITY.').",
+        "evidence_tag": "VERIFIED"
+      },
+      {
+        "item": "post:1yel9hd + cmt:19tqdffqyep37 + cmt:19tqdfsmub5gl",
+        "created_utc": "2026-12-06T21:27:44Z to 2026-12-06T21:28:57Z",
+        "author": "contrib_7",
+        "category": "new_post_dec6_2028z",
+        "significance": "Unofficial community-created Discord server invitation posted by new contributor contrib_7 across 2 comment threads and 1 standalone post (invite code redacted; server not joined per passive policy).",
+        "evidence_tag": "VERIFIED (Reddit posts exist; unofficial third-party community server)"
+      },
+      {
+        "item": "cmt:19tms1bbvgo81",
+        "created_utc": "2026-12-04T21:06:44Z",
+        "retrieved_on_utc": "2026-12-06T21:59:55Z",
+        "author": "contrib_6",
+        "category": "newly_backfilled_pre_dec6_2028z",
+        "significance": "References an unlocated alleged YouTube video mentioned by a commenter (inline image https://i.redd.it/wxeqrvz7yl5i1.jpeg); contributor states searches returned no results.",
+        "evidence_tag": "UNVERIFIED (alleged YouTube video)"
+      }
+    ],
+    "keyword_scan_matrix": {
+      "core.aeternum / coreaeternum": {
+        "hit_count": 0,
+        "matching_ids": []
+      },
+      "7704291364914086926 (uid)": {
+        "hit_count": 0,
+        "matching_ids": []
+      },
+      "owned by the Aeternum": {
+        "hit_count": 0,
+        "matching_ids": []
+      },
+      "10 December / December 10 / Dec 10": {
+        "hit_count": 1,
+        "matching_ids": [
+          "cmt:19tmq5xd9bb1e"
+        ]
+      },
+      "knockoff / white envelope": {
+        "hit_count": 0,
+        "matching_ids": []
+      },
+      "fake / fraud / imposter / copycat": {
+        "hit_count": 1,
+        "matching_ids": [
+          "cmt:19tmq5xd9bb1e"
+        ]
+      },
+      "7A-14": {
+        "hit_count": 2,
+        "matching_ids": [
+          "post:1y8qq4n",
+          "cmt:19tmqt2jikcdd"
+        ]
+      },
+      "7A-15": {
+        "hit_count": 0,
+        "matching_ids": []
+      },
+      "7A-16": {
+        "hit_count": 0,
+        "matching_ids": []
+      },
+      "7A-17": {
+        "hit_count": 1,
+        "matching_ids": [
+          "cmt:19tmqt2jikcdd"
+        ]
+      },
+      "CURIOSITY LED YOU (Spectrogram v2)": {
+        "hit_count": 1,
+        "matching_ids": [
+          "cmt:19tqf22ln6iyp"
+        ]
+      },
+      "veil (alleged DM quote)": {
+        "hit_count": 1,
+        "matching_ids": [
+          "cmt:19ton7bzvrurl"
+        ]
+      },
+      "Representative / Dec 15-20": {
+        "hit_count": 0,
+        "matching_ids": []
+      },
+      "council": {
+        "hit_count": 0,
+        "matching_ids": []
+      },
+      "discord": {
+        "hit_count": 3,
+        "matching_ids": [
+          "post:1yel9hd",
+          "cmt:19tqdffqyep37",
+          "cmt:19tqdfsmub5gl"
+        ]
+      },
+      "youtube / yt video": {
+        "hit_count": 2,
+        "matching_ids": [
+          "cmt:19tmq5xd9bb1e",
+          "cmt:19tms1bbvgo81"
+        ]
+      }
+    },
+    "posts_all_8": [
+      {
+        "id": "1y8qq4n",
+        "delta_status": "in_dec6_baseline",
+        "created_utc": "2026-11-29T21:59:29Z",
+        "retrieved_on_utc": "2026-11-29T21:59:48Z",
+        "author_anonymized": "contrib_1",
+        "title": "What is known so far",
+        "selftext": "The TikTok page arcana aeternum started podding videos these Videos start as popular videos fade to an envelope alluding to an event Jan 1\n\nThis is your official invitatin January 1st, Spm GIMT  \nFew are called to seeke.  \nFewer still shall enter\n\nStarting yesterday \n\nHad the following text at the bottom \n\n\\[TRANSMISSION // 7A-14\\]  \nUHJvdG9jb2w6lExVQ0|GRVlgaGFz|GJZW4gaW52b2tIZC4=  \nI/END OF TRANSMISSION\n\nThe main account follows two smaller accounts   \nInitium.Aeternum  \nCodex.Aeternum",
+        "url": "https://www.reddit.com/r/ArcanaAeternum/comments/1y8qq4n/what_is_known_so_far/",
+        "permalink": "https://www.reddit.com/r/ArcanaAeternum/comments/1y8qq4n/what_is_known_so_far/",
+        "num_comments_meta": 12,
+        "score": 2,
+        "removed_by_category": null
+      },
+      {
+        "id": "1ycyvvc",
+        "delta_status": "in_dec6_baseline",
+        "created_utc": "2026-12-04T20:43:55Z",
+        "retrieved_on_utc": "2026-12-04T20:44:08Z",
+        "author_anonymized": "contrib_2",
+        "title": "What I know as of 12-4-26",
+        "selftext": "[removed]",
+        "url": "https://www.reddit.com/gallery/1ycyvvc",
+        "permalink": "https://www.reddit.com/r/ArcanaAeternum/comments/1ycyvvc/what_i_know_as_of_12426/",
+        "num_comments_meta": 0,
+        "score": 1,
+        "removed_by_category": "reddit"
+      },
+      {
+        "id": "1yd01ql",
+        "delta_status": "in_dec6_baseline",
+        "created_utc": "2026-12-04T21:32:51Z",
+        "retrieved_on_utc": "2026-12-04T21:33:06Z",
+        "author_anonymized": "contrib_3",
+        "title": "Latest image",
+        "selftext": "The latest image that they released along with their QR code in the highlights on The tick tock page is from a Instagram account the title of the AI piece is a video called secrets of Giza made with higgsfield AI and the artist name on Instagram aras4rt ",
+        "url": "https://i.redd.it/8r3amoiv2m5i1.png",
+        "permalink": "https://www.reddit.com/r/ArcanaAeternum/comments/1yd01ql/latest_image/",
+        "num_comments_meta": 7,
+        "score": 3,
+        "removed_by_category": null
+      },
+      {
+        "id": "1yd1co2",
+        "delta_status": "in_dec6_baseline",
+        "created_utc": "2026-12-04T22:29:16Z",
+        "retrieved_on_utc": "2026-12-04T22:29:23Z",
+        "author_anonymized": "contrib_2",
+        "title": "What I know so far",
+        "selftext": "[removed]",
+        "url": "https://www.reddit.com/r/ArcanaAeternum/comments/1yd1co2/what_i_know_so_far/",
+        "permalink": "https://www.reddit.com/r/ArcanaAeternum/comments/1yd1co2/what_i_know_so_far/",
+        "num_comments_meta": 0,
+        "score": 1,
+        "removed_by_category": "reddit"
+      },
+      {
+        "id": "1yd1fa5",
+        "delta_status": "in_dec6_baseline",
+        "created_utc": "2026-12-04T22:32:30Z",
+        "retrieved_on_utc": "2026-12-04T22:32:37Z",
+        "author_anonymized": "contrib_2",
+        "title": "I keep trying to post but reddit filters keep deleting my stuff",
+        "selftext": "So I compiled everything into a google doc: [https://docs.google.com/document/d/1bPOiOtBF1lrZr5570UOKRvy3fn6n8svYB46zPEFbK44/edit?usp=sharing](https://docs.google.com/document/d/1bPOiOtBF1lrZr5570UOKRvy3fn6n8svYB46zPEFbK44/edit?usp=sharing)",
+        "url": "https://www.reddit.com/r/ArcanaAeternum/comments/1yd1fa5/i_keep_trying_to_post_but_reddit_filters_keep/",
+        "permalink": "https://www.reddit.com/r/ArcanaAeternum/comments/1yd1fa5/i_keep_trying_to_post_but_reddit_filters_keep/",
+        "num_comments_meta": 6,
+        "score": 3,
+        "removed_by_category": null
+      },
+      {
+        "id": "1yeds6s",
+        "delta_status": "in_dec6_baseline",
+        "created_utc": "2026-12-06T16:16:08Z",
+        "retrieved_on_utc": "2026-12-06T16:16:17Z",
+        "author_anonymized": "contrib_4",
+        "title": "Latest Spectrogram",
+        "selftext": "Maybe someone else can do what I'm too ignorant to accomplish, but here's what I've got so far.\n\nAudio file below. ",
+        "url": "https://i.redd.it/py6xt547sy5i1.png",
+        "permalink": "https://www.reddit.com/r/ArcanaAeternum/comments/1yeds6s/latest_spectrogram/",
+        "num_comments_meta": 0,
+        "score": 1,
+        "removed_by_category": null
+      },
+      {
+        "id": "1yedxam",
+        "delta_status": "in_dec6_baseline",
+        "created_utc": "2026-12-06T16:22:04Z",
+        "retrieved_on_utc": "2026-12-06T16:22:17Z",
+        "author_anonymized": "contrib_4",
+        "title": "2nd Spectrogram",
+        "selftext": "Maybe someone else can do what I'm too ignorant to accomplish, but here's what I've got so far.\n\nAudio file:\n\n[redacted third-party Google Drive link]",
+        "url": "https://i.redd.it/yx54lfb9ty5i1.png",
+        "permalink": "https://www.reddit.com/r/ArcanaAeternum/comments/1yedxam/2nd_spectrogram/",
+        "num_comments_meta": 5,
+        "score": 2,
+        "removed_by_category": null
+      },
+      {
+        "id": "1yel9hd",
+        "delta_status": "new_since_dec6_2028z",
+        "created_utc": "2026-12-06T21:28:57Z",
+        "retrieved_on_utc": "2026-12-06T21:29:07Z",
+        "author_anonymized": "contrib_7",
+        "title": "Discord server: [redacted third-party Discord invite]",
+        "selftext": "We are building a community with all the people interested in the arcana thing, please join so we can discuss what it could be",
+        "url": "https://www.reddit.com/r/ArcanaAeternum/comments/1yel9hd/",
+        "permalink": "https://www.reddit.com/r/ArcanaAeternum/comments/1yel9hd/",
+        "num_comments_meta": 0,
+        "score": 1,
+        "removed_by_category": null
+      }
+    ],
+    "newly_archived_comments_17": [
+      {
+        "id": "19thx264hzfdw",
+        "thread_id": "1y8qq4n",
+        "parent_id": "t3_1y8qq4n",
+        "delta_category": "newly_backfilled_pre_dec6_2028z",
+        "created_utc": "2026-12-02T03:43:44Z",
+        "retrieved_on_utc": "2026-12-06T21:59:55Z",
+        "author_anonymized": "contrib_5",
+        "score": 2,
+        "edited": false,
+        "has_media_metadata": false,
+        "media_ids": [],
+        "body": "\"Payload\"\n\n\"Question everything\""
+      },
+      {
+        "id": "19tmigryc1vhe",
+        "thread_id": "1y8qq4n",
+        "parent_id": "t3_1y8qq4n",
+        "delta_category": "newly_backfilled_pre_dec6_2028z",
+        "created_utc": "2026-12-04T17:32:10Z",
+        "retrieved_on_utc": "2026-12-06T21:59:55Z",
+        "author_anonymized": "contrib_4",
+        "score": 2,
+        "edited": false,
+        "has_media_metadata": false,
+        "media_ids": [],
+        "body": "Thanks for setting this up. I was really curious what that's about. I'll be following as this unfolds."
+      },
+      {
+        "id": "19tmnsqh1lcx0",
+        "thread_id": "1y8qq4n",
+        "parent_id": "t1_19tmigryc1vhe",
+        "delta_category": "newly_backfilled_pre_dec6_2028z",
+        "created_utc": "2026-12-04T19:31:42Z",
+        "retrieved_on_utc": "2026-12-06T21:59:55Z",
+        "author_anonymized": "contrib_4",
+        "score": 2,
+        "edited": false,
+        "has_media_metadata": false,
+        "media_ids": [],
+        "body": "Also, where did you find the transmission? I'm not seeing it anywhere. "
+      },
+      {
+        "id": "19tmq3qq7w6ua",
+        "thread_id": "1y8qq4n",
+        "parent_id": "t1_19tmnsqh1lcx0",
+        "delta_category": "newly_backfilled_pre_dec6_2028z",
+        "created_utc": "2026-12-04T20:23:24Z",
+        "retrieved_on_utc": "2026-12-06T21:59:55Z",
+        "author_anonymized": "contrib_6",
+        "score": 2,
+        "edited": false,
+        "has_media_metadata": false,
+        "media_ids": [],
+        "body": "It's at the bottom of some of the videos sometimes understneath the envelope at the end."
+      },
+      {
+        "id": "19tmq5xd9bb1e",
+        "thread_id": "1y8qq4n",
+        "parent_id": "t3_1y8qq4n",
+        "delta_category": "newly_backfilled_pre_dec6_2028z",
+        "created_utc": "2026-12-04T20:24:46Z",
+        "retrieved_on_utc": "2026-12-06T21:59:55Z",
+        "author_anonymized": "contrib_6",
+        "score": 2,
+        "edited": false,
+        "has_media_metadata": false,
+        "media_ids": [],
+        "body": "I have been led to two telegrams off of this, one fake with a December 10th date an a new one seemingly created after the fake one gained a few followers. There is also a commenter saying they found a YouTube video associated with all this but that has returned no results. "
+      },
+      {
+        "id": "19tmqt2jikcdd",
+        "thread_id": "1y8qq4n",
+        "parent_id": "t3_1y8qq4n",
+        "delta_category": "newly_backfilled_pre_dec6_2028z",
+        "created_utc": "2026-12-04T20:39:11Z",
+        "retrieved_on_utc": "2026-12-06T21:59:55Z",
+        "author_anonymized": "contrib_2",
+        "score": 2,
+        "edited": false,
+        "has_media_metadata": true,
+        "media_ids": [
+          "685tj6g6tl5i1"
+        ],
+        "body": "As of early this morning there is an official telegram channel. Check the TikTok profile of Arcana Aeternum. Also, there are 2 coded messages, 7A-14 and 7A-17.\n\n  \n7a-17 says:\n\nPayload-1: Question everything.\n\nPayload-2: The truth begins where reality ends.\n\nStatus: TRANSMISSION COMPLETE\n\nhttps://i.redd.it/685tj6g6tl5i1.png\n\n"
+      },
+      {
+        "id": "19tmrsni7s2as",
+        "thread_id": "1y8qq4n",
+        "parent_id": "t1_19tmqt2jikcdd",
+        "delta_category": "newly_backfilled_pre_dec6_2028z",
+        "created_utc": "2026-12-04T21:01:20Z",
+        "retrieved_on_utc": "2026-12-06T21:59:55Z",
+        "author_anonymized": "contrib_6",
+        "score": 2,
+        "edited": false,
+        "has_media_metadata": false,
+        "media_ids": [],
+        "body": "This is about as far as I am as well "
+      },
+      {
+        "id": "19tms1bbvgo81",
+        "thread_id": "1y8qq4n",
+        "parent_id": "t3_1y8qq4n",
+        "delta_category": "newly_backfilled_pre_dec6_2028z",
+        "created_utc": "2026-12-04T21:06:44Z",
+        "retrieved_on_utc": "2026-12-06T21:59:55Z",
+        "author_anonymized": "contrib_6",
+        "score": 2,
+        "edited": false,
+        "has_media_metadata": true,
+        "media_ids": [
+          "wxeqrvz7yl5i1"
+        ],
+        "body": "A commenter says they found a yt video relate to this but I have been unable to locate it at all looking up any of the stuff here\n\nhttps://i.redd.it/wxeqrvz7yl5i1.jpeg"
+      },
+      {
+        "id": "19tmsyj2awfq8",
+        "thread_id": "1y8qq4n",
+        "parent_id": "t1_19tmqt2jikcdd",
+        "delta_category": "newly_backfilled_pre_dec6_2028z",
+        "created_utc": "2026-12-04T21:27:25Z",
+        "retrieved_on_utc": "2026-12-06T21:59:55Z",
+        "author_anonymized": "contrib_4",
+        "score": 2,
+        "edited": false,
+        "has_media_metadata": false,
+        "media_ids": [],
+        "body": "Skipping from 14 to 17 seems intentional. When I get off work I'll look through the two smaller accounts videos and see if 15 or 16 don't show up there. "
+      },
+      {
+        "id": "19tmvm8peddwk",
+        "thread_id": "1y8qq4n",
+        "parent_id": "t1_19tmsyj2awfq8",
+        "delta_category": "newly_backfilled_pre_dec6_2028z",
+        "created_utc": "2026-12-04T22:27:02Z",
+        "retrieved_on_utc": "2026-12-06T21:59:55Z",
+        "author_anonymized": "contrib_2",
+        "score": 2,
+        "edited": false,
+        "has_media_metadata": false,
+        "media_ids": [],
+        "body": "I tried looking through most of them. It makes sense that the codes are only on the arcana account as that means \"secrets\"."
+      },
+      {
+        "id": "19tmvszyz4qeb",
+        "thread_id": "1y8qq4n",
+        "parent_id": "t1_19tmvm8peddwk",
+        "delta_category": "newly_backfilled_pre_dec6_2028z",
+        "created_utc": "2026-12-04T22:31:14Z",
+        "retrieved_on_utc": "2026-12-06T21:59:55Z",
+        "author_anonymized": "contrib_4",
+        "score": 2,
+        "edited": false,
+        "has_media_metadata": false,
+        "media_ids": [],
+        "body": "I've been flipping through them when I'm not working and haven't seen anything. I agree it makes sense that they would be on the arcana page, I just wanted to be sure that thr jump from 14 to 17 IS intentional. "
+      },
+      {
+        "id": "19tmyhch15dpe",
+        "thread_id": "1y8qq4n",
+        "parent_id": "t1_19tmigryc1vhe",
+        "delta_category": "newly_backfilled_pre_dec6_2028z",
+        "created_utc": "2026-12-04T23:31:14Z",
+        "retrieved_on_utc": "2026-12-06T21:59:55Z",
+        "author_anonymized": "contrib_1",
+        "score": 1,
+        "edited": false,
+        "has_media_metadata": false,
+        "media_ids": [],
+        "body": "Of course!"
+      },
+      {
+        "id": "19tqdffqyep37",
+        "thread_id": "1yedxam",
+        "parent_id": "t3_1yedxam",
+        "delta_category": "new_post_dec6_2028z",
+        "created_utc": "2026-12-06T21:27:44Z",
+        "retrieved_on_utc": "2026-12-06T22:22:26Z",
+        "author_anonymized": "contrib_7",
+        "score": 2,
+        "edited": false,
+        "has_media_metadata": false,
+        "media_ids": [],
+        "body": "We are creating a discord server for everyone interested in this. [redacted third-party Discord invite]\n\n"
+      },
+      {
+        "id": "19tqdfsmub5gl",
+        "thread_id": "1yd01ql",
+        "parent_id": "t3_1yd01ql",
+        "delta_category": "new_post_dec6_2028z",
+        "created_utc": "2026-12-06T21:27:57Z",
+        "retrieved_on_utc": "2026-12-06T21:40:54Z",
+        "author_anonymized": "contrib_7",
+        "score": 1,
+        "edited": false,
+        "has_media_metadata": false,
+        "media_ids": [],
+        "body": "We are creating a discord server for everyone interested in this. [redacted third-party Discord invite]\n\n"
+      },
+      {
+        "id": "19tqeiy063x4w",
+        "thread_id": "1yedxam",
+        "parent_id": "t3_1yedxam",
+        "delta_category": "new_post_dec6_2028z",
+        "created_utc": "2026-12-06T21:52:20Z",
+        "retrieved_on_utc": "2026-12-06T22:22:26Z",
+        "author_anonymized": "contrib_2",
+        "score": 1,
+        "edited": false,
+        "has_media_metadata": false,
+        "media_ids": [],
+        "body": "I’m stuck on the same blur issue"
+      },
+      {
+        "id": "19tqf22ln6iyp",
+        "thread_id": "1yedxam",
+        "parent_id": "t3_1yedxam",
+        "delta_category": "new_post_dec6_2028z",
+        "created_utc": "2026-12-06T22:04:15Z",
+        "retrieved_on_utc": "2026-12-06T22:22:26Z",
+        "author_anonymized": "contrib_2",
+        "score": 1,
+        "edited": false,
+        "has_media_metadata": false,
+        "media_ids": [],
+        "body": "I got it!!\n\n**CURIOSITY LED YOU**  \n**BENEATH THE SURFACE.**  \n**STRANGE HOW IT**  \n**VANISHES WHEN THE**  \n**SUBJECT IS AUTHORITY.**"
+      },
+      {
+        "id": "19tqfpf6xbszm",
+        "thread_id": "1yedxam",
+        "parent_id": "t1_19tqf22ln6iyp",
+        "delta_category": "new_post_dec6_2028z",
+        "created_utc": "2026-12-06T22:18:47Z",
+        "retrieved_on_utc": "2026-12-06T22:22:26Z",
+        "author_anonymized": "contrib_4",
+        "score": 1,
+        "edited": false,
+        "has_media_metadata": false,
+        "media_ids": [],
+        "body": "How'd you manage that? Nice job by the way."
+      }
+    ],
+    "note_on_prior_13_comments": "All 13 comments from Evidence/2026-12-06_osint-and-radar/reddit_archive_audit_2026-12-06.json remain present and unedited in arctic_aet_comments_retry.json (0 missing, 0 body diffs). Alleged TikTok DM comment t1_19ton7bzvrurl remains text-only with no screenshot attached (underlying DM still UNVERIFIED)."
+  },
+  "arctic_shift_r_ARG_and_limitations": {
+    "post_1yd1od6_num_comments_meta": 4,
+    "post_1yd1od6_unchanged_vs_dec6": true,
+    "r_ARG_comments_since_2026_12_06_2000z": {
+      "http_status": 200,
+      "count": 12,
+      "min_created_utc": "2026-12-06T21:52:26Z",
+      "max_created_utc": "2026-12-07T08:07:57Z",
+      "max_retrieved_on_utc": "2026-12-07T09:19:37Z",
+      "campaign_hits": 0,
+      "freshness_note": "Confirms Arctic Shift ingestion remained active through at least 2026-12-07T09:19:37Z."
+    },
+    "r_ARG_core_aeternum_comment_query": {
+      "http_status": 200,
+      "count": 0
+    },
+    "r_ArcanaAeternum_uid_comment_query": {
+      "http_status": 200,
+      "count": 0
+    },
+    "r_ArcanaAeternum_core_comment_query": {
+      "http_status": 200,
+      "count": 0
+    },
+    "upstream_api_limits_honored": [
+      "Global unscoped query=/body= searches on Arctic Shift return HTTP 400 ('requires one of: author, subreddit').",
+      "Several heavier subreddit scan endpoints (1yd1od6 comment list retry, r/ARG post search, r/InternetMysteries, r/codes, r/mystery, r/RBI, r/TikTok) returned HTTP 422 ('Timeout. Maybe slow down a bit'); retries were limited to one 6-second paced sequential pass and then halted cleanly."
+    ],
+    "retry_summary": {
+      "arctic_aet_comments_retry.json": {
+        "checked_utc": "2026-12-07T10:13:12Z",
+        "status": 200,
+        "bytes": 69832,
+        "sha256": "6a40a025e18cf0c46caf280528bd73c937910819272b5f117322df3dfdc4b895",
+        "count": 30,
+        "url": "https://arctic-shift.photon-reddit.com/api/comments/search?subreddit=ArcanaAeternum&limit=50&sort=desc"
+      },
+      "arctic_1yd1od6_comments_retry.json": {
+        "checked_utc": "2026-12-07T10:13:20Z",
+        "status": 422,
+        "error": "{\"data\":null,\"error\":\"Timeout. Maybe slow down a bit\"}",
+        "url": "https://arctic-shift.photon-reddit.com/api/comments/search?link_id=1yd1od6&limit=25&sort=asc"
+      },
+      "arctic_rarg_recent_retry.json": {
+        "checked_utc": "2026-12-07T10:13:27Z",
+        "status": 422,
+        "error": "{\"data\":null,\"error\":\"Timeout. Maybe slow down a bit\"}",
+        "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=ARG&limit=25&sort=desc"
+      }
+    }
+  },
+  "core_aeternum_provenance_osint": {
+    "target_handle": "@core.aeternum",
+    "target_display_name": "Core.Aeternum",
+    "target_numeric_uid": "7704291364914086926",
+    "account_create_time_utc_ref": "2026-11-04T12:25:33Z (18 days prior to @arcana.aeternum; renamed 2026-12-06T17:49:20Z nickname / 17:49:44Z handle)",
+    "bio_phrase_searched": "The page is officially owned by the Aeternum now.",
+    "wayback_machine_cdx": {
+      "checked_utc_batch1": "2026-12-07T10:09:00Z",
+      "checked_utc_batch2": "2026-12-07T10:11:19Z",
+      "results": {
+        "*7704291364914086926*": {
+          "http_status": 200,
+          "captured_rows": 0
+        },
+        "m.tiktok.com/h5/share/usr/7704291364914086926*": {
+          "http_status": 200,
+          "captured_rows": 0
+        },
+        "tiktok.com/@core.aeternum*": {
+          "http_status": 200,
+          "captured_rows": 0
+        },
+        "t.me/aeternumsecret*": {
+          "http_status": 200,
+          "captured_rows": 0
+        },
+        "reddit.com/r/ArcanaAeternum/*": {
+          "http_status": 200,
+          "captured_rows": 0
+        }
+      }
+    },
+    "common_crawl_cdx": {
+      "checked_utc": "2026-12-07T10:15:45Z",
+      "latest_collection": {
+        "id": "CC-MAIN-2026-47",
+        "name": "November 2026 Index",
+        "cdx_api": "https://index.commoncrawl.org/CC-MAIN-2026-47-index"
+      },
+      "tiktok.com/@core.aeternum*": {
+        "http_status": 404,
+        "note": "404 means no captures in Common Crawl index"
+      },
+      "*7704291364914086926*": {
+        "http_status": 504,
+        "note": "HTTP Error 504: Gateway Time-out"
+      }
+    },
+    "web_search_queries_checked": [
+      {
+        "query": "\"core.aeternum\" OR \"Core.Aeternum\"",
+        "campaign_matches": 0,
+        "notes": "Only unrelated false positives (cybersecurity Aeternum loader/C2 reports, Stellaris mod, Aeternum IT Solutions, coreaeternum.org interfaith project)."
+      },
+      {
+        "query": "\"coreaeternum\" OR \"core-aeternum\" OR \"aeternumcore\"",
+        "campaign_matches": 0,
+        "notes": "Only coreaeternum.org, Stellaris mod, and Aeternum IT Solutions."
+      },
+      {
+        "query": "(\"core.aeternum\" OR \"coreaeternum\" OR \"aeternumsecret\" OR \"aeternumcouncil\") (site:whop.com OR site:linktr.ee OR site:carrd.co OR site:gumroad.com OR site:skool.com OR site:beacons.ai OR site:patreon.com)",
+        "campaign_matches": 0,
+        "notes": "Zero indexed storefront/link-hub pages."
+      },
+      {
+        "query": "\"core.aeternum\" site:tiktok.com",
+        "campaign_matches": 0,
+        "notes": "Not yet indexed in web search under @core.aeternum."
+      },
+      {
+        "query": "\"aeternumsecret\" (site:tgstat.com OR site:telemetr.io OR site:combot.org OR site:tlgrm.eu OR site:lyzem.com)",
+        "campaign_matches": 0,
+        "notes": "Zero Telegram directory listings."
+      },
+      {
+        "query": "\"7704291364914086926\"",
+        "campaign_matches": 0,
+        "notes": "Zero indexed web mentions of the numeric TikTok UID (prior handle remains unrecovered via passive archives)."
+      },
+      {
+        "query": "\"7704291364914086926\" tiktok OR urlebird OR tikwm OR exolyt OR socialblade OR countik OR tokcounter",
+        "campaign_matches": 0,
+        "notes": "Zero indexed third-party TikTok analytics caches."
+      },
+      {
+        "query": "\"The page is officially owned by the Aeternum now\"",
+        "campaign_matches": 0,
+        "notes": "Zero exact matches (only generic New World: Aeternum results)."
+      },
+      {
+        "query": "\"officially owned by the Aeternum\" OR \"owned by the Aeternum now\"",
+        "campaign_matches": 0,
+        "notes": "Zero campaign matches (only New World, Stellaris, Aeterna games, Stoneworks MC)."
+      },
+      {
+        "query": "\"The page is officially owned by\" tiktok",
+        "campaign_matches": 0,
+        "notes": "Zero matching TikTok rebrand listings."
+      },
+      {
+        "query": "\"core.aeternum\" tiktok OR arcana OR telegram OR \"aeternumsecret\"",
+        "campaign_matches": 0,
+        "notes": "Surfaced existing r/ArcanaAeternum/r/ARG summaries from Dec 4-6 only; no new core.aeternum thread."
+      },
+      {
+        "query": "(\"arcana.aeternum\" OR \"initium.aeternum\" OR \"codex.aeternum\" OR \"aeternumsecret\") (\"core\" OR \"fourth\" OR \"council\" OR \"white envelope\" OR \"December 10\")",
+        "campaign_matches": 0,
+        "notes": "Surfaced only existing Dec 4-6 Reddit summaries."
+      },
+      {
+        "query": "\"aeternumcouncil\" OR \"aeternum_council\" OR \"aeternum council\" tiktok OR telegram",
+        "campaign_matches": 0,
+        "notes": "Only existing generic Arcana Aeternum Reddit summaries."
+      },
+      {
+        "query": "\"r/ArcanaAeternum\" \"core.aeternum\" OR \"Core.Aeternum\" OR \"4th\" OR \"fourth\"",
+        "campaign_matches": 0,
+        "notes": "Only existing Dec 4-6 subreddit threads."
+      },
+      {
+        "query": "(\"knockoff white\" OR \"white envelope\") (\"aeternum\" OR \"December 10\" OR \"10 December\") tiktok",
+        "campaign_matches": 0,
+        "notes": "Zero indexed matches."
+      },
+      {
+        "query": "\"coreaeternum.org\"",
+        "campaign_matches": 0,
+        "notes": "Confirmed pre-existing interfaith initiative exploring common ground across world religions."
+      }
+    ],
+    "prior_identity_verdict": "UNVERIFIED — prior TikTok handle before 2026-12-06T17:49:44Z could not be recovered from Wayback CDX, Common Crawl (CC-MAIN-2026-47), Arctic Shift Reddit, or public web indexes. While the account's age (2026-11-04, 18 days older than @arcana.aeternum), high follower count (32,380) with wiped public videos (0), low likes-to-follower ratio (~1.94), and verbatim bio ('The page is officially owned by the Aeternum now.') indicate a renamed/repurposed pre-existing TikTok account, passive public archives cannot currently distinguish whether it was (a) an acquired/purchased aged account, (b) an operator's prior page, (c) a willing creator handoff, or (d) the former '10 December' / 'knockoff white' copycat page.",
+    "disambiguated_false_positives": [
+      "Cybersecurity threat-intel reports referencing an unrelated 'Aeternum' malware loader / C2 (AlienVault / daily.dev).",
+      "Stellaris 'Gigastructural Engineering' mod ('The Aeternum' empire in the galactic core).",
+      "Aeternum IT Solutions ('Core Aeternum' / Aeternum Constitutional AI software architecture).",
+      "coreaeternum.org / coreaeternum.com (registered 2013-08-28, unrelated interfaith/spiritual initiative).",
+      "Amazon Games 'New World: Aeternum' (server shutdown scheduled 2027-01-31).",
+      "Aeternum Game Studios ('Aeterna Noctis' / 'Summum Aeterna' / 'Aeterna Lucis').",
+      "Stoneworks MC Minecraft server lore ('Civium Aeternum')."
+    ]
+  },
+  "raw_files": {
+    "arctic_aet_posts.json": {
+      "bytes": 26100,
+      "sha256": "06d5a770ed56c9394a3b76921e7d9a171eff4a7fb51ee6872f3319a2d9d06ec4"
+    },
+    "arctic_aet_comments_retry.json": {
+      "bytes": 69832,
+      "sha256": "6a40a025e18cf0c46caf280528bd73c937910819272b5f117322df3dfdc4b895"
+    },
+    "arctic_1yd1od6_post.json": {
+      "bytes": 18683,
+      "sha256": "3d3ff1afb22812078fc8832a836402c635ac236ef05712b1e7746ec4d5477357"
+    },
+    "as_rarg_cmts_since_dec6.json": {
+      "bytes": 27955,
+      "sha256": "4edf98e966c2955dee2e9eb67bd50ac27220f53a1d7e3c8e49287a213daa0587"
+    },
+    "as_r_arg_core_cmts.json": {
+      "bytes": 11,
+      "sha256": "8fe32e407a1038ee38753b70e5374b3a46d6ae9d5f16cd5b73c53abaca8f5ed0"
+    },
+    "as_r_aet_uid_cmts.json": {
+      "bytes": 11,
+      "sha256": "8fe32e407a1038ee38753b70e5374b3a46d6ae9d5f16cd5b73c53abaca8f5ed0"
+    },
+    "extra_core_aet_phrase_cmts.json": {
+      "bytes": 11,
+      "sha256": "8fe32e407a1038ee38753b70e5374b3a46d6ae9d5f16cd5b73c53abaca8f5ed0"
+    }
+  }
+}

@@ -1,0 +1,1183 @@
+{
+  "generated_utc": "2026-12-07T10:22:00Z",
+  "capture_window_utc": [
+    "2026-12-07T10:06:17Z",
+    "2026-12-07T10:13:41Z"
+  ],
+  "method": "Passive unauthenticated HTTP GET (profile HTML, public story/repost/comment JSON endpoints) and yt-dlp 2025.10.22. Zero CAPTCHA solves, zero login bypasses, zero DMs/comments/interactions.",
+  "prior_copycat_probe_check": {
+    "source": "Evidence/2026-12-06_gates-and-transmissions/copycat_probe_2026-12-06.json",
+    "total_handles_probed": 51,
+    "core_aeternum_included": false,
+    "note": "Neither @core.aeternum nor any handle containing substring \"core\" was included in the 2026-12-06 51-handle probe (which focused on Latin nouns and arcana/initium/codex/aeternum variants)."
+  },
+  "profiles": {
+    "core.aeternum": {
+      "fetch_utc": "2026-12-07T10:06:17Z",
+      "http_status": 200,
+      "status_code": 0,
+      "unique_id": "core.aeternum",
+      "nickname": "Core.Aeternum",
+      "user_id": "7704291364914086926",
+      "uid_snowflake_epoch": 1793795117,
+      "uid_snowflake_utc": "2026-11-04T12:25:17Z",
+      "create_time_epoch": 1793795133,
+      "create_time_utc": "2026-11-04T12:25:33Z",
+      "unique_id_modify_time_epoch": 1796579384,
+      "unique_id_modify_time_utc": "2026-12-06T17:49:44Z",
+      "nickname_modify_time_epoch": 1796579360,
+      "nickname_modify_time_utc": "2026-12-06T17:49:20Z",
+      "verified": false,
+      "private_account": false,
+      "following_visibility": 2,
+      "following_visibility_note": "private_or_hidden",
+      "user_story_status": 1,
+      "bio_link": null,
+      "signature": "The page is officially owned by the Aeternum now.\n@Arcana.Aeternum \n@Initium.Aeternum \n@Codex.Aeternum",
+      "language": "en",
+      "avatar_cdn_host": "p16-common-sign.tiktokcdn-us.com",
+      "avatar_cdn_bucket": "tos-useast8-avt-0068-tx2",
+      "avatar_local_file": "ignored/swarm-core/core.aeternum_avatar.jpg",
+      "avatar_bytes": 75390,
+      "avatar_sha256": "27996ae04cec40dd8398cd7f54f44a924ef7fc6b26da29b8b962c06725eea242",
+      "profile_html_local_file": "ignored/swarm-core/core.aeternum_profile.html",
+      "profile_html_bytes": 386436,
+      "profile_html_sha256": "04ea0d89630f43ddec40abd4b7fa229fb76f43adcd1d5b3e8e63a54deada1a23",
+      "stats_v2": {
+        "follower_count": 32380,
+        "following_count": 3,
+        "friend_count": 1,
+        "heart_count": 62903,
+        "video_count": 0,
+        "digg_count": 0
+      },
+      "stats_rounded": {
+        "followerCount": 32400,
+        "followingCount": 3,
+        "heart": 62900,
+        "heartCount": 62900,
+        "videoCount": 0,
+        "diggCount": 0,
+        "friendCount": 1
+      },
+      "likes_per_follower_ratio": 1.9426,
+      "baseline_2026_12_06_utc": null,
+      "delta_since_2026_12_06": null
+    },
+    "arcana.aeternum": {
+      "fetch_utc": "2026-12-07T10:06:18Z",
+      "http_status": 200,
+      "status_code": 0,
+      "unique_id": "arcana.aeternum",
+      "nickname": "Arcana.Aeternum",
+      "user_id": "7711064258562081805",
+      "uid_snowflake_epoch": 1795372054,
+      "uid_snowflake_utc": "2026-11-22T18:27:34Z",
+      "create_time_epoch": 1795372065,
+      "create_time_utc": "2026-11-22T18:27:45Z",
+      "unique_id_modify_time_epoch": 0,
+      "unique_id_modify_time_utc": null,
+      "nickname_modify_time_epoch": 1795372098,
+      "nickname_modify_time_utc": "2026-11-22T18:28:18Z",
+      "verified": false,
+      "private_account": false,
+      "following_visibility": 1,
+      "following_visibility_note": "public",
+      "user_story_status": 1,
+      "bio_link": null,
+      "signature": "New Order: 1 January\nNo Crypto. No Course. This is not a GAME.\nThose who remain will do so by choice. Those who enter will do so with intent. \nThe ORDER begins.",
+      "language": "en",
+      "avatar_cdn_host": "p19-common-sign.tiktokcdn-us.com",
+      "avatar_cdn_bucket": "tos-useast8-avt-0068-tx2",
+      "avatar_local_file": "ignored/swarm-core/arcana.aeternum_avatar.jpg",
+      "avatar_bytes": 127155,
+      "avatar_sha256": "e0cb1e455d3dab064f7752a2ac1a3dbbf668d3d47ff426e0d8a506764b9b82ba",
+      "profile_html_local_file": "ignored/swarm-core/arcana.aeternum_profile.html",
+      "profile_html_bytes": 384460,
+      "profile_html_sha256": "f7e283aeef15c788783b531af0550a14949ee3ada2ad5c9b701b395363ed24ed",
+      "stats_v2": {
+        "follower_count": 21255,
+        "following_count": 3,
+        "friend_count": 3,
+        "heart_count": 109109,
+        "video_count": 49,
+        "digg_count": 0
+      },
+      "stats_rounded": {
+        "followerCount": 21300,
+        "followingCount": 3,
+        "heart": 109100,
+        "heartCount": 109100,
+        "videoCount": 49,
+        "diggCount": 0,
+        "friendCount": 3
+      },
+      "likes_per_follower_ratio": 5.1333,
+      "baseline_2026_12_06_utc": "2026-12-06T20:22:21Z",
+      "delta_since_2026_12_06": {
+        "followers": 661,
+        "following": 1,
+        "friend_count": 1,
+        "hearts": 3773,
+        "videos": 3
+      }
+    },
+    "initium.aeternum": {
+      "fetch_utc": "2026-12-07T10:06:20Z",
+      "http_status": 200,
+      "status_code": 0,
+      "unique_id": "initium.aeternum",
+      "nickname": "Initium.Aeternum",
+      "user_id": "7666949009932157985",
+      "uid_snowflake_epoch": 1785100672,
+      "uid_snowflake_utc": "2026-07-26T21:17:52Z",
+      "create_time_epoch": 1795895421,
+      "create_time_utc": "2026-11-28T19:50:21Z",
+      "unique_id_modify_time_epoch": 1795895454,
+      "unique_id_modify_time_utc": "2026-11-28T19:50:54Z",
+      "nickname_modify_time_epoch": 1795895456,
+      "nickname_modify_time_utc": "2026-11-28T19:50:56Z",
+      "verified": false,
+      "private_account": false,
+      "following_visibility": 1,
+      "following_visibility_note": "public",
+      "user_story_status": 1,
+      "bio_link": null,
+      "signature": "",
+      "language": "en",
+      "avatar_cdn_host": "p16-common-sign.tiktokcdn-us.com",
+      "avatar_cdn_bucket": "tos-maliva-avt-0068",
+      "avatar_local_file": "ignored/swarm-core/initium.aeternum_avatar.jpg",
+      "avatar_bytes": 80752,
+      "avatar_sha256": "3e95fadfc3232445932fbfb677c3ecc8354554bc5cfe186317f6b0f0e4150a3e",
+      "profile_html_local_file": "ignored/swarm-core/initium.aeternum_profile.html",
+      "profile_html_bytes": 385718,
+      "profile_html_sha256": "2d4d0e6e236cb732c0048289819e5deaf08e8b4749d0f7493483d92e089694fb",
+      "stats_v2": {
+        "follower_count": 18099,
+        "following_count": 2,
+        "friend_count": 2,
+        "heart_count": 101233,
+        "video_count": 37,
+        "digg_count": 0
+      },
+      "stats_rounded": {
+        "followerCount": 18100,
+        "followingCount": 2,
+        "heart": 101200,
+        "heartCount": 101200,
+        "videoCount": 37,
+        "diggCount": 0,
+        "friendCount": 2
+      },
+      "likes_per_follower_ratio": 5.5933,
+      "baseline_2026_12_06_utc": "2026-12-06T20:22:21Z",
+      "delta_since_2026_12_06": {
+        "followers": 3239,
+        "following": 0,
+        "friend_count": 0,
+        "hearts": 24784,
+        "videos": 1
+      }
+    },
+    "codex.aeternum": {
+      "fetch_utc": "2026-12-07T10:06:22Z",
+      "http_status": 200,
+      "status_code": 0,
+      "unique_id": "codex.aeternum",
+      "nickname": "Codex.Aeternum",
+      "user_id": "7713293957245273090",
+      "uid_snowflake_epoch": 1795891196,
+      "uid_snowflake_utc": "2026-11-28T18:39:56Z",
+      "create_time_epoch": 1795891226,
+      "create_time_utc": "2026-11-28T18:40:26Z",
+      "unique_id_modify_time_epoch": 1795891245,
+      "unique_id_modify_time_utc": "2026-11-28T18:40:45Z",
+      "nickname_modify_time_epoch": 1795891243,
+      "nickname_modify_time_utc": "2026-11-28T18:40:43Z",
+      "verified": false,
+      "private_account": false,
+      "following_visibility": 1,
+      "following_visibility_note": "public",
+      "user_story_status": 0,
+      "bio_link": null,
+      "signature": "",
+      "language": "en",
+      "avatar_cdn_host": "p16-common-sign.tiktokcdn-us.com",
+      "avatar_cdn_bucket": "tos-maliva-avt-0068",
+      "avatar_local_file": "ignored/swarm-core/codex.aeternum_avatar.jpg",
+      "avatar_bytes": 117675,
+      "avatar_sha256": "157b64543ae2d2f8e93cdd85b5dff34df230de157b5cdd416e43238161d28b8f",
+      "profile_html_local_file": "ignored/swarm-core/codex.aeternum_profile.html",
+      "profile_html_bytes": 383040,
+      "profile_html_sha256": "b6ff81656f4ac02db85b357d5f18ef74e30ed3eb438ceed169a64958944ca61c",
+      "stats_v2": {
+        "follower_count": 4495,
+        "following_count": 2,
+        "friend_count": 2,
+        "heart_count": 16160,
+        "video_count": 28,
+        "digg_count": 0
+      },
+      "stats_rounded": {
+        "followerCount": 4495,
+        "followingCount": 2,
+        "heart": 16200,
+        "heartCount": 16200,
+        "videoCount": 28,
+        "diggCount": 0,
+        "friendCount": 2
+      },
+      "likes_per_follower_ratio": 3.5951,
+      "baseline_2026_12_06_utc": "2026-12-06T20:22:21Z",
+      "delta_since_2026_12_06": {
+        "followers": 448,
+        "following": 0,
+        "friend_count": 0,
+        "hearts": 1869,
+        "videos": 0
+      }
+    }
+  },
+  "follow_graph_summary": {
+    "status": "asymmetric_4_account_network",
+    "arcana_to_core": "mutual (verified by following modal screenshot + arcana followingCount 2->3, friendCount 2->3 + core friendCount=1)",
+    "initium_to_core": "not_followed_by_initium (initium followingCount=2, friendCount=2 unchanged)",
+    "codex_to_core": "not_followed_by_codex (codex followingCount=2, friendCount=2 unchanged)",
+    "core_following_list_visibility": "private (followingVisibility=2; followingCount=3, bio tags @Arcana.Aeternum, @Initium.Aeternum, @Codex.Aeternum; friendCount=1)",
+    "arcana_follow_window_utc": [
+      "2026-12-06T20:22:21Z",
+      "2026-12-07T10:03:00Z"
+    ]
+  },
+  "avatar_emblem_comparison": {
+    "core_avatar_dimensions": [
+      1080,
+      1080
+    ],
+    "core_emblem_bbox_xyxy": [
+      193,
+      256,
+      908,
+      884
+    ],
+    "core_vs_tme_aeternumsecret_channel_info": {
+      "label": "core_vs_tme_channel_info",
+      "mode": "gray",
+      "template_ncc": 0.95865,
+      "scale": 0.0975,
+      "matched_size": [
+        70,
+        61
+      ],
+      "loc_in_roi": [
+        109,
+        58
+      ],
+      "rgb_ncc": 0.95813,
+      "gray_ncc": 0.95863,
+      "gold_mask_ncc": 0.88185,
+      "hflip_control_ncc": 0.93894,
+      "mae_rgb": 8.68,
+      "rmse_rgb": 17.22
+    },
+    "core_vs_t17_qr_card_35s_gray": {
+      "label": "core_vs_qr_card_35s",
+      "mode": "gray",
+      "template_ncc": 0.86541,
+      "scale": 0.182,
+      "matched_size": [
+        130,
+        114
+      ],
+      "loc_in_roi": [
+        79,
+        51
+      ],
+      "rgb_ncc": 0.84786,
+      "gray_ncc": 0.86539,
+      "gold_mask_ncc": 0.90518,
+      "hflip_control_ncc": 0.80425,
+      "mae_rgb": 32.07,
+      "rmse_rgb": 37.17
+    },
+    "core_vs_t17_qr_card_35s_chroma_rb": {
+      "label": "core_vs_qr_card_35s",
+      "mode": "chroma_rb",
+      "template_ncc": 0.8124,
+      "scale": 0.182,
+      "matched_size": [
+        130,
+        114
+      ],
+      "loc_in_roi": [
+        79,
+        51
+      ],
+      "rgb_ncc": 0.84786,
+      "gray_ncc": 0.86539,
+      "gold_mask_ncc": 0.90518,
+      "hflip_control_ncc": 0.80425,
+      "mae_rgb": 32.07,
+      "rmse_rgb": 37.17
+    },
+    "core_vs_profile_screenshot_02": {
+      "label": "core_vs_screenshot02_avatar",
+      "mode": "gray",
+      "template_ncc": 0.97426,
+      "scale": 0.19,
+      "matched_size": [
+        136,
+        119
+      ],
+      "loc_in_roi": [
+        170,
+        122
+      ],
+      "rgb_ncc": 0.97559,
+      "gray_ncc": 0.97426,
+      "gold_mask_ncc": 0.9122,
+      "hflip_control_ncc": 0.95567,
+      "mae_rgb": 5.78,
+      "rmse_rgb": 13.9
+    },
+    "negative_control_core_vs_codex_gold_wax_seal_rgb_ncc": 0.33224
+  },
+  "active_stories": [
+    {
+      "account": "core.aeternum",
+      "story_id": "7716250889656405262",
+      "create_time_epoch": 1796579675,
+      "create_time_utc": "2026-12-06T17:54:35Z",
+      "offset_after_unique_id_modify_s": 291,
+      "stats": {
+        "play_count": 782,
+        "like_count": 6,
+        "comment_count": 0,
+        "share_count": 0,
+        "collect_count": 0
+      },
+      "music": {
+        "id": "7709162063511472138",
+        "title": "Mirror Under Still Water",
+        "author": "Nell Rooke",
+        "original": false,
+        "duration_s": 64
+      },
+      "image_dimensions": "1440x2560",
+      "image_exif_sub_ifd": {
+        "ColorSpace": 1,
+        "ExifImageWidth": 1440,
+        "ExifImageHeight": 2560
+      },
+      "qr_decoded_url": "https://t.me/aeternumsecret",
+      "qr_matrix_shape": [
+        33,
+        33
+      ],
+      "qr_matrix_bits_sha256": "3b2611bf4a0be5b55d248eed2c136e91c5d1bc978bda009bda0ae01c076c7316",
+      "image_local_file": "ignored/swarm-core/core.aeternum_story0_img0.jpg",
+      "image_bytes": 383265,
+      "image_sha256": "799e124190b0a13da69de906c80ed9656db72da00d89e0fb9559734cd911701a"
+    },
+    {
+      "account": "arcana.aeternum",
+      "story_id": "7716145612302929166",
+      "create_time_epoch": 1796555220,
+      "create_time_utc": "2026-12-06T11:07:00Z",
+      "stats": {
+        "play_count": 2263,
+        "like_count": 20,
+        "comment_count": 0,
+        "share_count": 1,
+        "collect_count": 0
+      },
+      "music": {
+        "id": "7601169468647393322",
+        "title": "Mystery in the Dark",
+        "author": "Ash Holt",
+        "original": false,
+        "duration_s": 188
+      },
+      "image_dimensions": "1080x1920",
+      "image_exif_sub_ifd": {
+        "ColorSpace": 1,
+        "ExifImageWidth": 1080,
+        "ExifImageHeight": 1920
+      },
+      "card_match_ncc_vs_core": 0.95395,
+      "qr_decoded_url": "https://t.me/aeternumsecret",
+      "qr_matrix_shape": [
+        33,
+        33
+      ],
+      "qr_matrix_bits_sha256": "3b2611bf4a0be5b55d248eed2c136e91c5d1bc978bda009bda0ae01c076c7316",
+      "image_local_file": "ignored/swarm-core/arcana.aeternum_story0_img0.jpg",
+      "image_bytes": 249439,
+      "image_sha256": "db090f60961b831413ef93d8e86c2dd421c33d3a4252c1857bdee5f3591aa6f8"
+    },
+    {
+      "account": "initium.aeternum",
+      "story_id": "7716246970230263073",
+      "create_time_epoch": 1796578754,
+      "create_time_utc": "2026-12-06T17:39:14Z",
+      "stats": {
+        "play_count": 5259,
+        "like_count": 51,
+        "comment_count": 0,
+        "share_count": 7,
+        "collect_count": 0
+      },
+      "music": {
+        "id": "7708834592850315270",
+        "title": "Warm Static",
+        "author": "SYMØ & Øneheart Brasil",
+        "original": false,
+        "duration_s": 99
+      },
+      "image_dimensions": "720x1280",
+      "image_exif_sub_ifd": {},
+      "card_match_ncc_vs_core": 0.978681,
+      "qr_decoded_url": "https://t.me/aeternumsecret",
+      "qr_matrix_shape": [
+        33,
+        33
+      ],
+      "qr_matrix_bits_sha256": "3b2611bf4a0be5b55d248eed2c136e91c5d1bc978bda009bda0ae01c076c7316",
+      "image_local_file": "ignored/swarm-core/initium.aeternum_story0_img0.jpg",
+      "image_bytes": 294384,
+      "image_sha256": "5f9b524a52bed3c719a4ab8d3c73a4809792d52e41a41fc4c1aac1df4386014e"
+    }
+  ],
+  "qr_matrix_parity": {
+    "decoded_url": "https://t.me/aeternumsecret",
+    "matrix_dimensions": [
+      33,
+      33
+    ],
+    "qr_version": 4,
+    "bits_sha256": "3b2611bf4a0be5b55d248eed2c136e91c5d1bc978bda009bda0ae01c076c7316",
+    "identical_across_7_sources": [
+      "03_core_aeternum_story_raw.jpg (user-supplied screenshot)",
+      "03_core_aeternum_story_qr_header.png (committed cropped PNG)",
+      "core.aeternum_story0_img0.jpg (1440x2560 API capture)",
+      "arcana.aeternum_story0_img0.jpg (1080x1920 API capture)",
+      "initium.aeternum_story0_img0.jpg (720x1280 API capture)",
+      "Evidence/2026-12-06_three-video-comparison/t17_qr_card_35s.png (576x1024)",
+      "ignored/swarm-provenance/reddit_1yd01ql_qr_highlight.png (1179x2556 Dec 4 JOIN Highlight)"
+    ],
+    "story_card_ncc_vs_core_api": {
+      "arcana_api": 0.95395,
+      "initium_api": 0.978681,
+      "user_screenshot": 0.976135,
+      "reddit_dec4_join_highlight": 0.958451
+    },
+    "shared_copy_fingerprints": [
+      "Missing Oxford comma after \"announcements\" (\"transmissions, announcements and upcoming events.\")",
+      "Missing trailing period after \"channel\" (\"All official communications originate from this channel\")"
+    ]
+  },
+  "reposts": {
+    "core.aeternum": {
+      "total_returned": 3,
+      "has_more": false,
+      "items": [
+        {
+          "tiktok_id": "7716229799215107350",
+          "author": "codex.aeternum",
+          "upload_utc": "2026-12-06T16:32:36Z",
+          "caption": "Accept or regret."
+        },
+        {
+          "tiktok_id": "7716243478321122599",
+          "author": "initium.aeternum",
+          "upload_utc": "2026-12-06T17:25:41Z",
+          "caption": "Accept or Regret."
+        },
+        {
+          "tiktok_id": "7716235378859969823",
+          "author": "arcana.aeternum",
+          "upload_utc": "2026-12-06T16:54:23Z",
+          "caption": "Accept or Regret the council is formed. Checkout the highlight and join to stay updated."
+        }
+      ]
+    },
+    "arcana.aeternum": {
+      "total_returned": 0,
+      "has_more": false,
+      "items": []
+    },
+    "initium.aeternum": {
+      "total_returned": 0,
+      "has_more": false,
+      "items": []
+    },
+    "codex.aeternum": {
+      "total_returned": 5,
+      "has_more": false,
+      "items": [
+        {
+          "tiktok_id": "7716175877087776039",
+          "author": "initium.aeternum",
+          "upload_utc": "2026-12-06T13:03:28Z",
+          "caption": "Accept or Regret."
+        },
+        {
+          "tiktok_id": "7715814694346362126",
+          "author": "arcana.aeternum",
+          "upload_utc": "2026-12-05T13:42:14Z",
+          "caption": "We Hear You. Follow to accept the invitation check highlight to join."
+        },
+        {
+          "tiktok_id": "7714419640134389023",
+          "author": "arcana.aeternum",
+          "upload_utc": "2026-12-01T19:28:22Z",
+          "caption": "Its now or never."
+        },
+        {
+          "tiktok_id": "7713586831962475809",
+          "author": "initium.aeternum",
+          "upload_utc": "2026-11-29T13:36:30Z",
+          "caption": "Accept or Regret."
+        },
+        {
+          "tiktok_id": "7713641125629709599",
+          "author": "arcana.aeternum",
+          "upload_utc": "2026-11-29T17:07:25Z",
+          "caption": "Accept or Regret the choice is yours."
+        }
+      ]
+    }
+  },
+  "new_videos_since_2026_12_06_202221z": [
+    {
+      "account": "arcana.aeternum",
+      "playlist_index_2026_12_07": 1,
+      "tiktok_id": "7716420027846544671",
+      "url": "https://www.tiktok.com/@arcana.aeternum/video/7716420027846544671",
+      "upload_utc": "2026-12-07T04:50:59Z",
+      "caption": "Accept or Regret the choice is yours.",
+      "stats_at_capture": {
+        "diggCount": "307",
+        "shareCount": "7",
+        "commentCount": "33",
+        "playCount": "6152",
+        "collectCount": "39",
+        "repostCount": "0"
+      },
+      "intro_motif_note": "Wooden block stacking center-of-mass 3D clip (uninvolved third-party source style)",
+      "envelope_color": "black",
+      "card_style": "typewriter_6pm_gmt",
+      "stage_label": "stage_11_7a15_bare_sfx_no_mask",
+      "gold_mask_overlay": false,
+      "gold_mask_template_ncc_avg": 0.0316,
+      "base64_transmission": "7A-15",
+      "base64_ncc_vs_arc_new02": 0.994089,
+      "base64_lowband_max": 52.22,
+      "base64_lowband_mean": 3.6,
+      "qr_outro_url": null,
+      "audio_era": "era1_bare_sfx_reversion",
+      "r_slide_vs_era1_clean_128k": 0.937597,
+      "r_env_vs_arc_new02_128k": 0.940601,
+      "r_qz_vs_era3_v2_128k": 0.16906,
+      "delta_qz_db_vs_era1_clean": -0.15,
+      "vid_tag": "v15044gf0000dcb3m9nog65s8fm8kvk0",
+      "vid_shard_prefix": "v15044gf",
+      "mp4_format": "h264_720p_474482-1",
+      "mp4_resolution": "720x1280",
+      "mp4_fps": 30.0,
+      "mp4_frames": 874,
+      "mp4_duration_s": 29.133,
+      "mp4_local_file": "ignored/swarm-core/arc_new01_7716420027846544671.mp4",
+      "mp4_bytes": 1728302,
+      "mp4_sha256": "822034f7cf2e2deea370a23e360132c75ee7adcbb9edb302423e8dfcfdd482d1",
+      "mp3_local_file": "ignored/swarm-core/arc_new01_7716420027846544671_music.mp3",
+      "mp3_bytes": 464651,
+      "mp3_sha256": "d7cf2d7b70a5cd871d6ac5fb4932a4ce8c4025327d4669c80cdad45a121b7bb6",
+      "mp3_duration_s": 29.022,
+      "mp3_id3_tags": {
+        "TXXX:major_brand": "isom",
+        "TXXX:minor_version": "512",
+        "TXXX:compatible_brands": "isomiso2avc1mp41",
+        "TXXX:aigc_info": "{\"aigc_label_type\":0}",
+        "TXXX:comment": "vid:v15044gf0000dcb3m9nog65s8fm8kvk0",
+        "TXXX:vid_md5": "1bcfbd2eae711e71f37d70503639a9e0",
+        "TSSE": "Lavf58.28.101"
+      },
+      "mp3_sbr_note": "major_brand=isom with vid_md5; ~8.6 kHz SBR shelf consistent with extraction from 64 kb/s HE-AACv2 MP4; 0 spectrogram art across 0-16.5 kHz"
+    },
+    {
+      "account": "arcana.aeternum",
+      "playlist_index_2026_12_07": 2,
+      "tiktok_id": "7716317328329182494",
+      "url": "https://www.tiktok.com/@arcana.aeternum/video/7716317328329182494",
+      "upload_utc": "2026-12-06T22:12:27Z",
+      "caption": "Accept or regret the choice is yours.",
+      "stats_at_capture": {
+        "diggCount": "40",
+        "shareCount": "2",
+        "commentCount": "15",
+        "playCount": "1069",
+        "collectCount": "12",
+        "repostCount": "0"
+      },
+      "intro_motif_note": "Period-costume ocean-liner 3D clip (uninvolved third-party source style)",
+      "envelope_color": "black",
+      "card_style": "typewriter_6pm_gmt",
+      "stage_label": "stage_11_7a15_bare_sfx_no_mask",
+      "gold_mask_overlay": false,
+      "gold_mask_template_ncc_avg": 0.115,
+      "base64_transmission": "7A-15",
+      "base64_ncc_vs_arc_new02": 1.0,
+      "base64_lowband_max": 52.19,
+      "base64_lowband_mean": 3.61,
+      "qr_outro_url": null,
+      "audio_era": "era1_bare_sfx_reversion",
+      "r_slide_vs_era1_clean_128k": 0.966646,
+      "r_qz_vs_era3_v2_128k": 0.224013,
+      "delta_qz_db_vs_era1_clean": 0.17,
+      "vid_tag": "v15044gf0000dcatqtnog65vsl9n18hg",
+      "vid_shard_prefix": "v15044gf",
+      "mp4_format": "h264_720p_1563410-1",
+      "mp4_resolution": "720x1280",
+      "mp4_fps": 30.0,
+      "mp4_frames": 874,
+      "mp4_duration_s": 29.133,
+      "mp4_local_file": "ignored/swarm-core/arc_new02_7716317328329182494.mp4",
+      "mp4_bytes": 5694722,
+      "mp4_sha256": "39cdc01525d160690ae9fe1cc4bbf5e2a5ea860e90eb4befca0cde83b8edeece",
+      "mp3_local_file": "ignored/swarm-core/arc_new02_7716317328329182494_music.mp3",
+      "mp3_bytes": 467373,
+      "mp3_sha256": "c13f9bf19d3265b721809dcce32072f04058d9176360664badaf687383bd7b08",
+      "mp3_duration_s": 29.1788,
+      "mp3_id3_tags": {
+        "TXXX:major_brand": "qt  ",
+        "TXXX:minor_version": "512",
+        "TXXX:compatible_brands": "qt  ",
+        "TXXX:Hw": "1",
+        "TXXX:bitrate": "6912000",
+        "TXXX:com.apple.quicktime.copyright": "f8cfe3202b571fd91b6165c4ec0123e3",
+        "TXXX:com.apple.quicktime.software": "{\"publicMode\":\"1\",\"TEEditor\":\"2\",\"isFastImport\":\"1\",\"alpha_split_type\":\"0\",\"transType\":\"0\",\"te_is_reencode\":\"0\",\"source\":\"5\"}",
+        "TXXX:maxrate": "0",
+        "TXXX:source": "5",
+        "TXXX:te_is_reencode": "0",
+        "TXXX:writerType": "-1",
+        "TSSE": "Lavf58.28.101"
+      }
+    },
+    {
+      "account": "arcana.aeternum",
+      "playlist_index_2026_12_07": 3,
+      "tiktok_id": "7716303154966498590",
+      "url": "https://www.tiktok.com/@arcana.aeternum/video/7716303154966498590",
+      "upload_utc": "2026-12-06T21:17:25Z",
+      "caption": "Accept and you shall seek the unseen.",
+      "stats_at_capture": {
+        "diggCount": "25",
+        "shareCount": "3",
+        "commentCount": "5",
+        "playCount": "697",
+        "collectCount": "4",
+        "repostCount": "0"
+      },
+      "intro_motif_note": "Hockey-goalie size thought-experiment 3D clip (uninvolved third-party source style)",
+      "envelope_color": "black",
+      "card_style": "typewriter_6pm_gmt",
+      "stage_label": "stage_10_era3_spectrogram_v2",
+      "gold_mask_overlay": true,
+      "gold_mask_template_ncc_avg": 0.4856,
+      "base64_transmission": null,
+      "base64_lowband_max": 1.04,
+      "base64_lowband_mean": 0.3,
+      "qr_outro_url": null,
+      "audio_era": "era3_spectrogram_v2",
+      "r_slide_vs_era1_clean_128k": 0.709645,
+      "r_wf_env_vs_era3_v2_128k": 0.984106,
+      "r_wf_qz_vs_era3_v2_128k": 0.998254,
+      "r_spec2d_qz_vs_era3_v2_128k": 0.956043,
+      "r_spec2d_env_vs_era3_v2_128k": 0.964569,
+      "delta_qz_db_vs_era1_clean": 3.96,
+      "vid_tag": "v15044gf0000dcat1ifog65t9j7u78lg",
+      "vid_shard_prefix": "v15044gf",
+      "mp4_format": "h264_720p_1284400-1",
+      "mp4_resolution": "720x1280",
+      "mp4_fps": 28.071,
+      "mp4_frames": 815,
+      "mp4_duration_s": 29.033,
+      "mp4_local_file": "ignored/swarm-core/arc_new03_7716303154966498590.mp4",
+      "mp4_bytes": 4667191,
+      "mp4_sha256": "cec812df4ceaa0c5215575c9c1208a8f9ae3f3573e40d19b0a1980d4368bd582",
+      "mp3_local_file": "ignored/swarm-core/arc_new03_7716303154966498590_music.mp3",
+      "mp3_bytes": 466119,
+      "mp3_sha256": "deb78015c95d78074fd764c8c8ed06affdd61746ada841fa5758fc88bc5213b5",
+      "mp3_duration_s": 29.1004,
+      "mp3_id3_tags": {
+        "TXXX:major_brand": "qt  ",
+        "TXXX:minor_version": "512",
+        "TXXX:compatible_brands": "qt  ",
+        "TXXX:writerType": "-1",
+        "TXXX:Hw": "1",
+        "TXXX:bitrate": "6912000",
+        "TXXX:com.apple.quicktime.copyright": "9ab1c994816371d5f2085f3985447921",
+        "TXXX:com.apple.quicktime.software": "{\"publicMode\":\"1\",\"TEEditor\":\"2\",\"isFastImport\":\"1\",\"alpha_split_type\":\"0\",\"transType\":\"1\",\"te_is_reencode\":\"0\",\"source\":\"5\"}",
+        "TXXX:maxrate": "0",
+        "TXXX:source": "5",
+        "TXXX:te_is_reencode": "0",
+        "TSSE": "Lavf58.28.101"
+      }
+    },
+    {
+      "account": "initium.aeternum",
+      "playlist_index_2026_12_07": 1,
+      "tiktok_id": "7716311872667913511",
+      "url": "https://www.tiktok.com/@initium.aeternum/video/7716311872667913511",
+      "upload_utc": "2026-12-06T21:51:05Z",
+      "caption": "Accept or Regret.",
+      "stats_at_capture": {
+        "diggCount": "289",
+        "shareCount": "27",
+        "commentCount": "53",
+        "playCount": "6979",
+        "collectCount": "50",
+        "repostCount": "0"
+      },
+      "intro_motif_note": "Swallowed button-battery 3D animation clip (uninvolved third-party source style)",
+      "envelope_color": "red",
+      "card_style": "typewriter_6pm_gmt_red",
+      "stage_label": "initium_standard_red_repost",
+      "gold_mask_overlay": false,
+      "gold_mask_template_ncc_avg": 0.088,
+      "base64_transmission": null,
+      "base64_lowband_max": 2.0,
+      "base64_lowband_mean": 0.83,
+      "qr_outro_url": null,
+      "audio_era": "bare_sfx_template",
+      "r_slide_vs_era1_clean_128k": 0.871093,
+      "r_env_vs_initium_baseline_7716279711319477543": 0.890916,
+      "vid_tag": "v26044gc0000dcatg5fog65g1posntp0",
+      "vid_shard_prefix": "v26044gc",
+      "mp4_format": "best[ext=mp4]/best (bytevc1_1080p HEVC on retry after transient yt-dlp webpage error)",
+      "mp4_resolution": "1080x1920",
+      "mp4_fps": 30.0,
+      "mp4_frames": 894,
+      "mp4_duration_s": 29.8,
+      "mp4_local_file": "ignored/swarm-core/ini_new01_7716311872667913511.mp4",
+      "mp4_bytes": 2725646,
+      "mp4_sha256": "18a55fc99b4027ca291012bde011e906979fe0ae57a246468be2d146a6d31393",
+      "mp3_local_file": "ignored/swarm-core/ini_new01_7716311872667913511_music.mp3",
+      "mp3_bytes": 478018,
+      "mp3_sha256": "34c5ef5a2a47e8be4bcdc18a74700cbbc385a70b6c3622797d236e4e63fec6d6",
+      "mp3_duration_s": 29.858,
+      "mp3_id3_tags": {
+        "TXXX:major_brand": "isom",
+        "TXXX:minor_version": "512",
+        "TXXX:compatible_brands": "isomiso2avc1mp41",
+        "TXXX:Hw": "1",
+        "TXXX:bitrate": "4000000",
+        "TCOP": "d4bcf4eec36232aa63c73e5b34d2ea51",
+        "TXXX:maxrate": "30000000",
+        "TXXX:te_is_reencode": "0",
+        "TSSE": "Lavf58.28.101"
+      }
+    }
+  ],
+  "transmission_7a15": {
+    "status": "VERIFIED",
+    "header": "[TRANSMISSION // 7A-15]",
+    "footer": "// END OF TRANSMISSION",
+    "found_in_videos": [
+      "7716317328329182494",
+      "7716420027846544671"
+    ],
+    "first_seen_utc": "2026-12-06T22:12:27Z",
+    "visible_window_s": [
+      21.25,
+      29.0
+    ],
+    "base64_lines": [
+      "VGhleSBkbyBub3Qgd2FudCB5b3UgdG8g",
+      "ZGlzY292ZXIgdGhlIEdhdGUsIGZvciBi",
+      "ZXlvbmQgaXQgbGllcyB0aGUgc3Bhcmsgb2YgYSByZXZvbHV0aW9uLg=="
+    ],
+    "base64_concatenated": "VGhleSBkbyBub3Qgd2FudCB5b3UgdG8gZGlzY292ZXIgdGhlIEdhdGUsIGZvciBiZXlvbmQgaXQgbGllcyB0aGUgc3Bhcmsgb2YgYSByZXZvbHV0aW9uLg==",
+    "base64_length_chars": 120,
+    "roundtrip_exact": true,
+    "decoded_utf8": "They do not want you to discover the Gate, for beyond it lies the spark of a revolution.",
+    "decoded_bytes_len": 88,
+    "decoded_utf8_sha256": "63313e1ba61d97f5a57824382806358a0d51a882e1d70e8036302fff649dc777",
+    "cross_video_ncc_y785_895": 0.994089,
+    "cross_video_mae_y785_895": 0.482,
+    "transmission_7a16_status": "absent (0 hits across all 114 audited videos)"
+  },
+  "anonymized_comment_scan": {
+    "total_comments_scanned": 187,
+    "videos_scanned": 7,
+    "official_account_replies_observed": 0,
+    "mentions_of_core_aeternum": 0,
+    "mentions_of_dec_10_or_knockoff_white": 0,
+    "per_video": {
+      "7716420027846544671": {
+        "account": "arcana.aeternum",
+        "fetched": 30,
+        "total_reported": 32,
+        "selected_anonymized_notes": []
+      },
+      "7716317328329182494": {
+        "account": "arcana.aeternum",
+        "fetched": 12,
+        "total_reported": 15,
+        "selected_anonymized_notes": [
+          {
+            "utc": "2026-12-06T23:20:36Z",
+            "likes": 4,
+            "text": "Spectral message in the end"
+          },
+          {
+            "utc": "2026-12-06T22:34:31Z",
+            "likes": 0,
+            "text": "14th one"
+          }
+        ]
+      },
+      "7716303154966498590": {
+        "account": "arcana.aeternum",
+        "fetched": 4,
+        "total_reported": 4,
+        "selected_anonymized_notes": [
+          {
+            "utc": "2026-12-06T22:59:22Z",
+            "likes": 1,
+            "text": "#15"
+          }
+        ]
+      },
+      "7716288732235681038": {
+        "account": "arcana.aeternum",
+        "fetched": 10,
+        "total_reported": 10,
+        "selected_anonymized_notes": []
+      },
+      "7716235378859969823": {
+        "account": "arcana.aeternum",
+        "fetched": 42,
+        "total_reported": 46,
+        "selected_anonymized_notes": [
+          {
+            "utc": "2026-12-06T18:38:47Z",
+            "likes": 14,
+            "text": "The spectrogram I got from this audio I don’t know what the top says but the last two lines are “vanishes when the subject is authority” anyone got any ideas on what the top says"
+          },
+          {
+            "utc": "2026-12-07T03:10:48Z",
+            "likes": 0,
+            "text": "i sense the need to accept . . . i feel important work will be done by this council"
+          },
+          {
+            "utc": "2026-12-07T03:59:24Z",
+            "likes": 0,
+            "text": "4th one"
+          },
+          {
+            "utc": "2026-12-06T17:47:17Z",
+            "likes": 0,
+            "text": "So... 15 black, 7 gold, 8 red so far."
+          }
+        ]
+      },
+      "7716311872667913511": {
+        "account": "initium.aeternum",
+        "fetched": 49,
+        "total_reported": 53,
+        "selected_anonymized_notes": [
+          {
+            "utc": "2026-12-06T22:07:32Z",
+            "likes": 18,
+            "text": "4th invite can someone tell me where to go"
+          },
+          {
+            "utc": "2026-12-07T08:07:25Z",
+            "likes": 0,
+            "text": "nah I decline"
+          },
+          {
+            "utc": "2026-12-06T22:14:52Z",
+            "likes": 0,
+            "text": "Ok ok im in but that are we doing? This is the 10th one i have seen its a sign"
+          },
+          {
+            "utc": "2026-12-06T23:53:38Z",
+            "likes": 0,
+            "text": "oh we're inviting new members already? I thought it was mid december"
+          }
+        ]
+      },
+      "7716279711319477543": {
+        "account": "initium.aeternum",
+        "fetched": 40,
+        "total_reported": 431,
+        "selected_anonymized_notes": [
+          {
+            "utc": "2026-12-07T10:06:23Z",
+            "likes": 0,
+            "text": "aaaah, can't tell if it is fake or real. all the vedios posted show the some date and time. i would want to go join😊☺️"
+          }
+        ]
+      }
+    }
+  },
+  "committed_png_manifest": [
+    {
+      "file": "01_arcana_following_core_aeternum.png",
+      "dimensions": "802x706",
+      "bytes": 76780,
+      "sha256": "9094d7f061a9701de8818ac515c275b30c25c899ce160b8b06adfa64078caef8",
+      "chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR"
+      ]
+    },
+    {
+      "file": "02_core_aeternum_profile_header.png",
+      "dimensions": "1024x367",
+      "bytes": 130760,
+      "sha256": "45b979510adeee7f54a68a579728339a8224c0f9531baff8fd7287feffe42480",
+      "chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR"
+      ]
+    },
+    {
+      "file": "03_core_aeternum_story_qr_header.png",
+      "dimensions": "588x720",
+      "bytes": 206990,
+      "sha256": "8bd23c9fc337bffb304b569c678daa1dcf9f84d294b1d9452b2b971b79eacde5",
+      "chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR"
+      ]
+    },
+    {
+      "file": "04_avatar_emblem_comparison.png",
+      "dimensions": "2250x1470",
+      "bytes": 1030305,
+      "sha256": "ee12663a9034d37c55e7225a61cc64e1f7a052158e472b947c010970d879fdd8",
+      "chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR"
+      ]
+    },
+    {
+      "file": "05_new4_spectrograms_128k.png",
+      "dimensions": "1860x1632",
+      "bytes": 5192590,
+      "sha256": "435db575fd8e8f77712a3ad4bf4d27b2645cb0d6bc248195a0fff27586f40f74",
+      "chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR"
+      ]
+    },
+    {
+      "file": "06_transmission_7a15_recovered.png",
+      "dimensions": "1725x1230",
+      "bytes": 506562,
+      "sha256": "b20d28f5789ee73e8be8702ec8a4ffa65cdf3a8ef111d5dda30f6ebefd6e77b2",
+      "chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR"
+      ]
+    }
+  ],
+  "local_raw_manifest": [
+    {
+      "local_file": "ignored/swarm-core/01_arcana_following_core_aeternum_raw.png",
+      "bytes": 76780,
+      "sha256": "9094d7f061a9701de8818ac515c275b30c25c899ce160b8b06adfa64078caef8"
+    },
+    {
+      "local_file": "ignored/swarm-core/02_core_aeternum_profile_header_raw.png",
+      "bytes": 130760,
+      "sha256": "45b979510adeee7f54a68a579728339a8224c0f9531baff8fd7287feffe42480"
+    },
+    {
+      "local_file": "ignored/swarm-core/03_core_aeternum_story_raw.jpg",
+      "bytes": 86247,
+      "sha256": "f2a1012ff14b65d476c2c05df3e8352e3471f8296e17b2c0faea98840a542ccb"
+    },
+    {
+      "local_file": "ignored/swarm-core/core.aeternum_profile.html",
+      "bytes": 386436,
+      "sha256": "04ea0d89630f43ddec40abd4b7fa229fb76f43adcd1d5b3e8e63a54deada1a23"
+    },
+    {
+      "local_file": "ignored/swarm-core/arcana.aeternum_profile.html",
+      "bytes": 384460,
+      "sha256": "f7e283aeef15c788783b531af0550a14949ee3ada2ad5c9b701b395363ed24ed"
+    },
+    {
+      "local_file": "ignored/swarm-core/initium.aeternum_profile.html",
+      "bytes": 385718,
+      "sha256": "2d4d0e6e236cb732c0048289819e5deaf08e8b4749d0f7493483d92e089694fb"
+    },
+    {
+      "local_file": "ignored/swarm-core/codex.aeternum_profile.html",
+      "bytes": 383040,
+      "sha256": "b6ff81656f4ac02db85b357d5f18ef74e30ed3eb438ceed169a64958944ca61c"
+    },
+    {
+      "local_file": "ignored/swarm-core/core.aeternum_avatar.jpg",
+      "bytes": 75390,
+      "sha256": "27996ae04cec40dd8398cd7f54f44a924ef7fc6b26da29b8b962c06725eea242"
+    },
+    {
+      "local_file": "ignored/swarm-core/arcana.aeternum_avatar.jpg",
+      "bytes": 127155,
+      "sha256": "e0cb1e455d3dab064f7752a2ac1a3dbbf668d3d47ff426e0d8a506764b9b82ba"
+    },
+    {
+      "local_file": "ignored/swarm-core/initium.aeternum_avatar.jpg",
+      "bytes": 80752,
+      "sha256": "3e95fadfc3232445932fbfb677c3ecc8354554bc5cfe186317f6b0f0e4150a3e"
+    },
+    {
+      "local_file": "ignored/swarm-core/codex.aeternum_avatar.jpg",
+      "bytes": 117675,
+      "sha256": "157b64543ae2d2f8e93cdd85b5dff34df230de157b5cdd416e43238161d28b8f"
+    },
+    {
+      "local_file": "ignored/swarm-core/core.aeternum_flat.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "local_file": "ignored/swarm-core/arcana.aeternum_flat.jsonl",
+      "bytes": 29855,
+      "sha256": "bfb941b47764b1aeffcb6a78839d7b35b24d3d617319ac4ea57007631cd02dbd"
+    },
+    {
+      "local_file": "ignored/swarm-core/initium.aeternum_flat.jsonl",
+      "bytes": 23542,
+      "sha256": "c8e091e1edfd2784a6b3739e42acf0d56f65c9145b03d2a415ac2106eccc4517"
+    },
+    {
+      "local_file": "ignored/swarm-core/codex.aeternum_flat.jsonl",
+      "bytes": 14473,
+      "sha256": "e4122c9dfbc1b271ac98d021a4677c9e975ddbaa2822f2436210c956497ea838"
+    },
+    {
+      "local_file": "ignored/swarm-core/core.aeternum_story.json",
+      "bytes": 7097,
+      "sha256": "d04c073a8d3f0cff7a5748397205e64dba65a0be0d9863879803b8657c6bb3ba"
+    },
+    {
+      "local_file": "ignored/swarm-core/arcana.aeternum_story.json",
+      "bytes": 7248,
+      "sha256": "33c38953dc48d7a1cd93780e60fc857565c93142fb4dd235e2fb735d11a5ff18"
+    },
+    {
+      "local_file": "ignored/swarm-core/initium.aeternum_story.json",
+      "bytes": 7057,
+      "sha256": "6d990c884c395c7c050173e386a2875610a1d10c12775cf4cce687226170fec5"
+    },
+    {
+      "local_file": "ignored/swarm-core/codex.aeternum_story.json",
+      "bytes": 333,
+      "sha256": "8465b446fcaa34fdbc5b6f5892e5a20a0ca226229d35e053e39ad353fe7ac19a"
+    },
+    {
+      "local_file": "ignored/swarm-core/core.aeternum_story0_img0.jpg",
+      "bytes": 383265,
+      "sha256": "799e124190b0a13da69de906c80ed9656db72da00d89e0fb9559734cd911701a"
+    },
+    {
+      "local_file": "ignored/swarm-core/arcana.aeternum_story0_img0.jpg",
+      "bytes": 249439,
+      "sha256": "db090f60961b831413ef93d8e86c2dd421c33d3a4252c1857bdee5f3591aa6f8"
+    },
+    {
+      "local_file": "ignored/swarm-core/initium.aeternum_story0_img0.jpg",
+      "bytes": 294384,
+      "sha256": "5f9b524a52bed3c719a4ab8d3c73a4809792d52e41a41fc4c1aac1df4386014e"
+    },
+    {
+      "local_file": "ignored/swarm-core/core.aeternum_story0_music.mp3",
+      "bytes": 1037387,
+      "sha256": "2b991c5f0711246722caadf63326eedd155c15043fea76a8aa0f87f990c9afbf"
+    },
+    {
+      "local_file": "ignored/swarm-core/arcana.aeternum_story0_music.mp3",
+      "bytes": 3044742,
+      "sha256": "0c4d9dcaa39332a81fb70935af55151eec73abbe3bfadc6f98ca54e3e5fe9854"
+    },
+    {
+      "local_file": "ignored/swarm-core/initium.aeternum_story0_music.mp3",
+      "bytes": 1602786,
+      "sha256": "9e53591663d502823fffefa2bbead68a75a35d729e1e908320d7f67e8bb5d8de"
+    },
+    {
+      "local_file": "ignored/swarm-core/core.aeternum_reposts.json",
+      "bytes": 81276,
+      "sha256": "e09bae83dc0f55b412a3dfe62b880f8568f0f2cfbab62904b24d996e5b84efbd"
+    },
+    {
+      "local_file": "ignored/swarm-core/arcana.aeternum_reposts.json",
+      "bytes": 230,
+      "sha256": "d270a2e5076c1042bc4be9618dd10fbba9e49b0531aebff8d17f9c0b4cabbbcc"
+    },
+    {
+      "local_file": "ignored/swarm-core/initium.aeternum_reposts.json",
+      "bytes": 230,
+      "sha256": "369fadbb08637dde83fa061dd666719b3be742e0f3a5fb4c1ac365b5b8a5fca1"
+    },
+    {
+      "local_file": "ignored/swarm-core/codex.aeternum_reposts.json",
+      "bytes": 126908,
+      "sha256": "b3da5e1579698e7801bb3d9a65c4acf4f92bc7e5831dea6dd0038e917959a1b4"
+    },
+    {
+      "local_file": "ignored/swarm-core/arc_new01_7716420027846544671.mp4",
+      "bytes": 1728302,
+      "sha256": "822034f7cf2e2deea370a23e360132c75ee7adcbb9edb302423e8dfcfdd482d1"
+    },
+    {
+      "local_file": "ignored/swarm-core/arc_new01_7716420027846544671_music.mp3",
+      "bytes": 464651,
+      "sha256": "d7cf2d7b70a5cd871d6ac5fb4932a4ce8c4025327d4669c80cdad45a121b7bb6"
+    },
+    {
+      "local_file": "ignored/swarm-core/arc_new02_7716317328329182494.mp4",
+      "bytes": 5694722,
+      "sha256": "39cdc01525d160690ae9fe1cc4bbf5e2a5ea860e90eb4befca0cde83b8edeece"
+    },
+    {
+      "local_file": "ignored/swarm-core/arc_new02_7716317328329182494_music.mp3",
+      "bytes": 467373,
+      "sha256": "c13f9bf19d3265b721809dcce32072f04058d9176360664badaf687383bd7b08"
+    },
+    {
+      "local_file": "ignored/swarm-core/arc_new03_7716303154966498590.mp4",
+      "bytes": 4667191,
+      "sha256": "cec812df4ceaa0c5215575c9c1208a8f9ae3f3573e40d19b0a1980d4368bd582"
+    },
+    {
+      "local_file": "ignored/swarm-core/arc_new03_7716303154966498590_music.mp3",
+      "bytes": 466119,
+      "sha256": "deb78015c95d78074fd764c8c8ed06affdd61746ada841fa5758fc88bc5213b5"
+    },
+    {
+      "local_file": "ignored/swarm-core/ini_new01_7716311872667913511.mp4",
+      "bytes": 2725646,
+      "sha256": "18a55fc99b4027ca291012bde011e906979fe0ae57a246468be2d146a6d31393"
+    },
+    {
+      "local_file": "ignored/swarm-core/ini_new01_7716311872667913511_music.mp3",
+      "bytes": 478018,
+      "sha256": "34c5ef5a2a47e8be4bcdc18a74700cbbc385a70b6c3622797d236e4e63fec6d6"
+    }
+  ]
+}

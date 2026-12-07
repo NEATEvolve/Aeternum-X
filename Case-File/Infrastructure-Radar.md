@@ -2,13 +2,14 @@
 
 Baseline sweep: **2026-12-06 (`17:43–17:45 UTC`)**  
 Follow-up sweep (`--crtsh` + CertSpotter + passive copycat scans): **2026-12-06 (`20:21–20:34 UTC`)**  
-Status: `VERIFIED` *(reproducible via `tools/infra_radar.py`; full follow-up logs in [2026-12-06_osint-and-radar](../Evidence/2026-12-06_osint-and-radar/README.md) and [2026-12-06_gates-and-transmissions](../Evidence/2026-12-06_gates-and-transmissions/README.md))*
+Targeted `@core.aeternum` & `aeternumcouncil` sweep: **2026-12-07 (`10:05–10:16 UTC`)**  
+Status: `VERIFIED` *(reproducible via `tools/infra_radar.py`; full logs in [2026-12-06_osint-and-radar](../Evidence/2026-12-06_osint-and-radar/README.md), [2026-12-06_gates-and-transmissions](../Evidence/2026-12-06_gates-and-transmissions/README.md), and [2026-12-07_core-aeternum-osint](../Evidence/2026-12-07_core-aeternum-osint/README.md))*
 
 ## Summary
 
-**No dedicated external campaign infrastructure was detected ahead of the Dec 15–20 "Representative" window.** Across **228** candidate domains (`19` campaign bases × `12` TLDs), **80** authoritative RDAP registry lookups, supplemental Certificate Transparency queries, multi-chain DexScreener searches, **10** Solana Jupiter queries, web-index storefront checks, **`51` passive TikTok handle probes**, and **`119` passive Telegram handle probes**, **zero** active external domains, storefronts, bots, copycat handles, or fresh tokens trace to Arcana Aeternum beyond the three TikTok gates, `t.me/aeternumsecret`, and the dormant Nov 29 Moonshot ticker-squat (`EQZn...moon`).
+**No dedicated external campaign infrastructure was detected ahead of the Dec 15–20 "Representative" window.** Across **`312` cumulative candidate domains** (`228` baseline + `60` `coreaeternum` + `24` `aeternumcouncil`), **`115` authoritative RDAP lookups** (`80` baseline + `25` core + `10` council), exact-domain Certificate Transparency checks (`CertSpotter`), multi-chain DexScreener and Solana Jupiter queries, web-index storefront checks, **`51` passive TikTok handle probes**, and **`144` cumulative passive Telegram handle probes** (`119` Dec 6 + `25` Dec 7), **zero** active external domains, storefronts, bots, or fresh campaign tokens trace to Arcana Aeternum beyond the TikTok network, `t.me/aeternumsecret`, and the unofficial Nov 29 Moonshot ticker-squat (`EQZn...moon`).
 
-A full `python tools\infra_radar.py --crtsh` re-run at **`2026-12-06 20:21:12 UTC`** ([raw LF log](../Evidence/2026-12-06_osint-and-radar/infra_radar_2026-12-06.txt)) matched the `17:43 UTC` baseline across DNS (`4 / 228` live), RDAP (`76 / 80` unregistered `404`), TLS (`4` certificates), DexScreener (`6` queries), and Jupiter (`10` queries).
+A full `python tools\infra_radar.py` baseline re-run at **`2026-12-07 10:05:55 UTC`** ([Dec 7 LF log](../Evidence/2026-12-07_core-aeternum-osint/infra_radar_2026-12-07.txt); prior Dec 6 `20:21:12 UTC` log [here](../Evidence/2026-12-06_osint-and-radar/infra_radar_2026-12-06.txt)) matched the Dec 6 baseline across all DNS (`4 / 228` live), RDAP (`76 / 80` unregistered `404`), and TLS (`4` certificates); the only baseline delta was a tiny 7th lifetime holder-exit transaction on unofficial `ARCANA` (`EQZn...moon`, see §6 & [On-Chain Audit](On-Chain-Audit.md)).
 
 This establishes a clean **before** snapshot to diff against as **Dec 10**, **Dec 15–20**, and **Jan 1, 2027** approach.
 
@@ -81,7 +82,33 @@ To check for the disavowed `"10 December"` Initiation copycat (Post 3) or adjace
 
 - **TikTok (`51` candidate handles — `VERIFIED` negative; see [copycat_probe_2026-12-06.json](../Evidence/2026-12-06_gates-and-transmissions/copycat_probe_2026-12-06.json)):** Probed `*.aeternum`, `aeternum.*`, `arcana*`, `initium*`, and `codex*` variants via single passive `GET`. **`39`** returned not found / unavailable; **`12` exist**, and **all `12 / 12` predate November 2026** (`2021-03-12` – `2026-10-08` — unrelated tarot, horology, funeral business, ministry, roleplay, streetwear/spirituality, or empty personal accounts; **0 Nov–Dec 2026 copycats**). Personal contact info from an unrelated pre-campaign bio is excluded.
 - **Telegram (`119` unique `t.me/<handle>` slugs — `VERIFIED` negative; see [telegram_copycat_scan_2026-12-06.json](../Evidence/2026-12-06_osint-and-radar/telegram_copycat_scan_2026-12-06.json)):** Probed core variants, white-envelope / non-`.aeternum` Latin prefixes (`albaaeternum`, `luxaeternum`, `ordoaeternum`, `veritasaeternum`, `whiteenvelope`, etc.), and Dec 10 strings. **`97`** unregistered, `0` errors, **`22` existing** — **`0` campaign or Dec 10 matches**. All **`15 / 15`** existing channels (`10`) and groups (`5`) have `/1?embed=1` creation timestamps predating late Nov 2026 (`2021-01-11` – `2026-11-05`); remaining `6` personal accounts and `1` empty bot (`@aeternum_bot`) show no campaign indicators.
-- *Open lead (`COMMUNITY-REPORTED`):* Public TikTok comments on `@initium.aeternum` and `@codex.aeternum` describe a `"knockoff white"` envelope page carrying a `"December 10th"` date (no time) and QR code to a ~`400`-member Telegram group (see [gates-and-transmissions README](../Evidence/2026-12-06_gates-and-transmissions/README.md)); because all `51` `.aeternum` variants were negative, any such page likely uses a non-`.aeternum` handle and/or private `t.me/+...` invite link.
+- *Note on `@core.aeternum` (`2026-12-07` cross-check):* `@core.aeternum` was **not** included in the Dec 6 `51`-handle Latin-root probe (`0 / 51` entries contained `"core"`), though its `uniqueIdModifyTime` (`2026-12-06T17:49:44Z`) preceded that probe by `2 h 35 m`.
+- *Open lead (`CORROBORATED` existence / `COMMUNITY-REPORTED` handle details):* Backfilled `r/ArcanaAeternum` comment `cmt:19tmq5xd9bb1e` (`2026-12-04T20:24:46Z`) corroborates that a fake `"December 10th"` Telegram already existed on Dec 4, aligning with Dec 6 TikTok comments describing a `"knockoff white"` envelope page and ~`400`-member Telegram group ([gates-and-transmissions README](../Evidence/2026-12-06_gates-and-transmissions/README.md), [Dec 7 OSINT](../Evidence/2026-12-07_core-aeternum-osint/README.md)); any such page likely uses a non-`.aeternum` handle and/or private `t.me/+...` invite link.
+
+---
+
+## 6. Targeted Delta Sweep — `2026-12-07 (10:05–10:16 UTC)` (`VERIFIED`)
+
+Triggered by `@arcana.aeternum` following 4th TikTok account **`@core.aeternum`** (`Core.Aeternum`) and the Dec 6 caption *"the council is formed"*. Full structured logs: [targeted_infra_core_2026-12-07.json](../Evidence/2026-12-07_core-aeternum-osint/targeted_infra_core_2026-12-07.json) and [telegram_handle_scan_2026-12-07.json](../Evidence/2026-12-07_core-aeternum-osint/telegram_handle_scan_2026-12-07.json).
+
+- **Baseline `228` DNS / `80` RDAP (`10:05:55 UTC`):** **Unchanged** (`4 / 228` live, `76 / 80` `404`, `4` identical TLS certs; [infra_radar_2026-12-07.txt](../Evidence/2026-12-07_core-aeternum-osint/infra_radar_2026-12-07.txt)).
+- **Targeted `coreaeternum` DNS (`60`) & RDAP (`25`):** `5` bases (`coreaeternum`, `core-aeternum`, `aeternumcore`, `aeternum-core`, `thecoreaeternum`) × `12` TLDs (RDAP on `.com`/`.net`/`.org`/`.io`/`.xyz`). **`56 / 60` NXDOMAIN**, **`21 / 25` RDAP `404`**, and **`4 / 60` live & registered — all `4 / 4` pre-campaign false positives**:
+
+| Domain | Resolved IP(s) | RDAP Created (UTC) | Last Changed (UTC) | Registrar | TLS `notBefore` (Issuer) | Assessment |
+| --- | --- | --- | --- | --- | --- | --- |
+| `coreaeternum.com` | `3.33.152.147`, `15.197.142.173` | `2013-08-28` | `2025-08-29` | GoDaddy.com, LLC | Apex `:443` timeout | **Unrelated (>13 yrs old)** — HTTP redirects to `https://www.coreaeternum.org/` |
+| `coreaeternum.org` | `199.34.228.59` *(Weebly)* | `2013-08-28` | `2026-10-12` | GoDaddy.com, LLC | Apex `2026-10-31` / `www` `2026-10-30` *(Google Trust Services)* | **Unrelated (>13 yrs old)** — pre-existing interfaith/spiritual initiative |
+| `aeternumcore.com` | `13.248.169.48`, `76.223.54.146` | `2025-08-04` | `2026-09-13` | Dynadot Inc | Apex `UNRECOGNIZED_NAME` | **Unrelated (~16 mos old)** — Afternic/Sharknames parked domain |
+| `aeternumcore.io` | `162.255.119.90` | `2026-09-06` | `2026-09-11` | NameCheap, Inc. | Apex timeout; `www` `2026-11-14` *(Let's Encrypt)* | **Unrelated (~3 mos old; 77 d pre-campaign)** — Namecheap parking page |
+
+- **Targeted `aeternumcouncil` DNS (`24`) & RDAP (`10`):** `aeternumcouncil`, `aeternum-council` × `12` TLDs — **`0 / 24` live** (`100%` NXDOMAIN) and **`10 / 10` RDAP `404`**.
+- **Exact-domain CertSpotter CT (`9 / 9` `HTTP 200`, `0` rate limits):** **`0` issuances** on `8` domains (`coreaeternum.com`, `.xyz`, `.io`, `.net`, `core-aeternum.com`, `core-aeternum.xyz`, `aeternumcore.com`, `aeternum-core.com`); **`6` issuances** on positive control **`coreaeternum.org`** (latest `not_before` `2026-10-31T00:35:49Z`, Google Trust Services).
+- **Passive Telegram handle probes (`25` unique handles: `9` core + `16` supplemental, `0` errors):** **`22` unregistered**, **`3` existing unrelated (`0` campaign matches)**:
+  - `@aeternumcore_bot` — `1`-sub empty channel (`Preview channel`), created `2026-05-20T07:10:59Z` (pre-campaign)
+  - `@core_secret` — `255`-sub Russian-language nutrition channel, created `2026-02-03T06:54:39Z` (pre-campaign)
+  - `@coresecret` — empty-description personal account *(display name redacted per privacy policy)*
+- **Storefronts & Telegram directories:** **`0`** indexed pages matching `core.aeternum`, `coreaeternum`, `aeternumsecret`, or `aeternumcouncil` on `whop.com`, `linktr.ee`, `carrd.co`, `gumroad.com`, `skool.com`, `beacons.ai`, or `patreon.com`; **`0`** directory listings on TGStat, Telemetr, Combot, TLGRM, or Lyzem.
+- **Multi-chain tokens:** **`0` new campaign tokens** across DexScreener (`6` targeted queries: `0` pairs on `core.aeternum`/`coreaeternum`/`aeternumcouncil`; `30` generic `core` hits each on `core aeternum` / `aeternum core`) and Jupiter Lite API (`7` paced queries, `0` rate limits). On `arcana.aeternum`, unofficial Nov 29 Moonshot mint `EQZn...moon` was newly indexed on DexScreener (`meteoradbc`, `fdv = $5,058.42`, `volume.h24 = $4.45`) following a single `$4.43` gross curve exit tx #7 (`holders 6 -> 5`, Jupiter liquidity `$31.49 -> $27.04`; details in [On-Chain Audit](On-Chain-Audit.md)).
 
 ---
 

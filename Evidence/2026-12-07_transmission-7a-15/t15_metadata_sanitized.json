@@ -1,0 +1,260 @@
+{
+  "schema_version": "1.0",
+  "captured_utc": "2026-12-07T10:26:57Z",
+  "status": "VERIFIED",
+  "transmission_id": "7A-15",
+  "source_platform": "TikTok",
+  "account_handle": "@arcana.aeternum",
+  "account_nickname": "Arcana.Aeternum",
+  "account_numeric_id": "7711064258562081805",
+  "account_verified": false,
+  "account_bio": "New Order: 1 January\nNo Crypto. No Course. This is not a GAME.\nThose who remain will do so by choice. Those who enter will do so with intent. \nThe ORDER begins.",
+  "account_stats_at_capture": {
+    "followerCount": 21300,
+    "followingCount": 3,
+    "heartCount": 109100,
+    "videoCount": 49,
+    "diggCount": 16,
+    "friendCount": 0
+  },
+  "primary_video": {
+    "id": "7716420027846544671",
+    "url": "https://www.tiktok.com/@arcana.aeternum/video/7716420027846544671",
+    "sequence_index_on_profile": 49,
+    "createTime_unix": 1796619059,
+    "createTime_utc": "2026-12-07T04:50:59Z",
+    "snowflake_unix": 1796619041,
+    "snowflake_utc": "2026-12-07T04:50:41Z",
+    "caption": "Accept or Regret the choice is yours.",
+    "hashtags": [],
+    "locationCreated": "US",
+    "diversificationLabels": [
+      "Video Games",
+      "Games",
+      "Entertainment"
+    ],
+    "isAd": false,
+    "imagePost": false,
+    "stats_rehydration": {
+      "captured_utc": "2026-12-07T10:26:57Z",
+      "playCount": 6315,
+      "diggCount": 314,
+      "commentCount": 35,
+      "shareCount": 8,
+      "collectCount": 41,
+      "repostCount": 0
+    },
+    "stats_ytdlp_initial": {
+      "playCount": 6299,
+      "diggCount": 314,
+      "commentCount": 35,
+      "shareCount": 8
+    },
+    "stats_profile_listing": {
+      "playCount": 6388,
+      "diggCount": 323,
+      "commentCount": 35
+    },
+    "video_container_metadata": {
+      "comment_vid": "vid:v15044gf0000dcb3m9nog65s8fm8kvk0",
+      "vid_md5": "1bcfbd2eae711e71f37d70503639a9e0",
+      "aigc_info": "{\"aigc_label_type\":0}",
+      "encoder": "Lavf58.76.100",
+      "duration_seconds_container": 29.14,
+      "frames_decoded": 874,
+      "fps": 30.0,
+      "duration_seconds_frames": 29.1333,
+      "loudness_lufs": -10.6,
+      "peak": 1,
+      "trailing_bytes": 0,
+      "trak_count": 2,
+      "vmhd_count": 1,
+      "smhd_count": 1
+    },
+    "music_metadata": {
+      "id": "7716423615541005087",
+      "snowflake_unix": 1796619877,
+      "snowflake_utc": "2026-12-07T05:04:37Z",
+      "delta_after_createTime_seconds": 818,
+      "title": "original sound",
+      "authorName": "Arcana.Aeternum",
+      "original": true,
+      "isCopyrighted": false,
+      "preciseDuration": 29.022,
+      "id3_version": "ID3v2.4.0",
+      "id3_tag_size_bytes": 289,
+      "id3_tags": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "aigc_info": "{\"aigc_label_type\":0}",
+        "comment": "vid:v15044gf0000dcb3m9nog65s8fm8kvk0",
+        "vid_md5": "1bcfbd2eae711e71f37d70503639a9e0",
+        "TSSE": "Lavf58.28.101"
+      },
+      "has_quicktime_teeditor_tags": false,
+      "has_id3v1": false,
+      "derived_from_64k_heaacv2_mp4": true,
+      "lag_vs_720p_h264_samples": 1105,
+      "lag_vs_720p_h264_seconds": 0.02506,
+      "waveform_r_vs_720p_h264_20_28s": 0.998431
+    },
+    "raw_formats_archived_locally": [
+      {
+        "tier": "bytevc1_1080p_344613-0",
+        "filename": "ignored/swarm-t15/7716420027846544671_1080p.mp4",
+        "bytes": 1255253,
+        "sha256": "53fa89080b660a40c3b1c75b1ca33c92019df409c9b2d11b925439bc9983407b",
+        "md5": "c647bdf52b9c2b3dedf5d69cf86b97df",
+        "video": "HEVC Main (hvc1) 1080x1920 30 fps 273 kb/s",
+        "audio": "AAC HE-AACv2 44100 Hz stereo 64 kb/s (esds avgBitrate=64006 asc=eb8a0800)",
+        "top_boxes": [
+          ["ftyp", 28],
+          ["moov", 25761],
+          ["free", 8],
+          ["mdat", 1229456]
+        ],
+        "trailing_bytes": 0
+      },
+      {
+        "tier": "h264_720p_474482-0",
+        "filename": "ignored/swarm-t15/7716420027846544671_720p_h264.mp4",
+        "bytes": 1728302,
+        "sha256": "822034f7cf2e2deea370a23e360132c75ee7adcbb9edb302423e8dfcfdd482d1",
+        "md5": "a9f64b6419a0b28a8a9b83af6fef3fe9",
+        "video": "H.264 High (avc1) 720x1280 30 fps 403 kb/s",
+        "audio": "AAC HE-AACv2 44100 Hz stereo 64 kb/s (esds avgBitrate=64006 asc=eb8a0800)",
+        "top_boxes": [
+          ["ftyp", 32],
+          ["moov", 25131],
+          ["free", 8],
+          ["mdat", 1703131]
+        ],
+        "trailing_bytes": 0
+      },
+      {
+        "tier": "download (watermarked)",
+        "filename": "ignored/swarm-t15/7716420027846544671_download.mp4",
+        "bytes": 1581989,
+        "sha256": "fda51f66970aa616e7f66ab2dc26cd93b65113dc71132824da5dc6ef0bd7ed54",
+        "md5": "80bc2e58475c84325262ed3b7f9e660d",
+        "video": "H.264 High (avc1) 576x1024 30 fps 395 kb/s",
+        "audio": "AAC HE-AACv2 44100 Hz stereo 32 kb/s (esds avgBitrate=32041 asc=eb8a0800)",
+        "top_boxes": [
+          ["ftyp", 32],
+          ["moov", 25272],
+          ["free", 8],
+          ["mdat", 1556677]
+        ],
+        "trailing_bytes": 0
+      },
+      {
+        "tier": "music.playUrl (audio only)",
+        "filename": "ignored/swarm-t15/7716420027846544671_music.mp3",
+        "bytes": 464651,
+        "sha256": "d7cf2d7b70a5cd871d6ac5fb4932a4ce8c4025327d4669c80cdad45a121b7bb6",
+        "md5": "ae991ecb919c512e0f4b5a5aa9382b70",
+        "audio": "MP3 44100 Hz stereo 128 kb/s (re-encoded from 64 kb/s HE-AACv2 MP4; 8.6 kHz SBR boundary)"
+      }
+    ]
+  },
+  "transmission": {
+    "header": "[TRANSMISSION // 7A-15]",
+    "footer": "// END OF TRANSMISSION",
+    "alignment": "left",
+    "blank_line_after_header": true,
+    "blank_line_before_footer": true,
+    "base64_lines": [
+      "VGhleSBkbyBub3Qgd2FudCB5b3UgdG8g",
+      "ZGlzY292ZXIgdGhlIEdhdGUsIGZvciBi",
+      "ZXlvbmQgaXQgbGllcyB0aGUgc3Bhcmsgb2YgYSByZXZvbHV0aW9uLg=="
+    ],
+    "line_lengths": [32, 32, 56],
+    "total_base64_chars": 120,
+    "decoded_byte_length": 88,
+    "decoded_utf8": "They do not want you to discover the Gate, for beyond it lies the spark of a revolution.",
+    "strict_base64_roundtrip": true,
+    "vertical_bar_ambiguous_positions_0idx": [3, 34, 42, 47, 48, 56, 66, 78, 79],
+    "steady_state_max_raw_luma_1080p": 48.6,
+    "envelope_cut_frame": 588,
+    "envelope_cut_seconds": 19.6,
+    "glitch_fade_start_seconds": 19.967,
+    "steady_state_start_seconds": 21.0,
+    "end_seconds": 29.1333,
+    "chronological_order_note": "Out of order: 7A-15 (dcb3m9, 2026-12-07T04:50:59Z; first seen on dcatqt, 2026-12-06T22:12:27Z) was uploaded after both 7A-14 (dc65jk, late Nov) and 7A-17 (dc9gs6, 2026-12-04)."
+  },
+  "secondary_layers": {
+    "invitation_card_text": "THIS IS YOUR OFFICIAL INVITATION\nJANUARY 1ST, 6PM GMT\n—\nFEW ARE CALLED TO SEEK.\nFEWER STILL SHALL ENTER.",
+    "gold_masked_figure_overlay": false,
+    "gold_masked_figure_max_abs_corr_vs_7a17": 0.0542,
+    "qr_outro_card": false,
+    "audio_tail_digital_silence": false,
+    "audio_tail_last_0_1s_rms_mp3": 0.039421,
+    "audio_mono_splice_seconds": 19.35,
+    "audio_era": "Era 1 (Bare Envelope SFX)",
+    "audio_spectrogram_present": false,
+    "audio_corr_vs_era1_7a17_mp3_19_6_28_8s": 0.958656,
+    "audio_corr_vs_era2_0108_mp3": 0.791145,
+    "audio_corr_vs_era3_newest_mp3": 0.75357,
+    "quiet_wing_welch_psd_db_hz_1_5_5_5khz_mp3": -100.31,
+    "quiet_wing_welch_psd_db_hz_5_5_11_5khz_mp3": -102.96,
+    "quiet_wing_welch_psd_db_hz_11_5_15_5khz_mp3": -104.71
+  },
+  "adjacent_uploads_newer_than_7716288732235681038": [
+    {
+      "sequence_index_on_profile": 47,
+      "id": "7716303154966498590",
+      "createTime_utc": "2026-12-06T21:17:25Z",
+      "snowflake_utc": "2026-12-06T21:17:10Z",
+      "comment_vid": "vid:v15044gf0000dcat1ifog65t9j7u78lg",
+      "vid_md5": "6760e50f4a114bd5a2fcdaf7adc036fe",
+      "caption": "Accept and you shall seek the unseen.",
+      "music_id": "7716303158766619423",
+      "music_snowflake_utc": "2026-12-06T21:17:11Z",
+      "music_major_brand": "qt",
+      "teeditor_transType": "1",
+      "quicktime_copyright_hex": "9ab1c994816371d5f2085f3985447921",
+      "on_screen_transmission": null,
+      "bottom_avg_max_luma": 1.82,
+      "audio_era": "Era 3 (Spectrogram v2)",
+      "corr_vs_era3_newest_mp3": 0.986078,
+      "quiet_wing_welch_1_5_5_5khz": -82.8,
+      "quiet_wing_welch_5_5_11_5khz": -84.38
+    },
+    {
+      "sequence_index_on_profile": 48,
+      "id": "7716317328329182494",
+      "createTime_utc": "2026-12-06T22:12:27Z",
+      "snowflake_utc": "2026-12-06T22:12:10Z",
+      "comment_vid": "vid:v15044gf0000dcatqtnog65vsl9n18hg",
+      "vid_md5": "a4c6c9d0a987e6cd8d168874a17ed6a2",
+      "caption": "Accept or regret the choice is yours.",
+      "music_id": "7716317350315838238",
+      "music_snowflake_utc": "2026-12-06T22:12:15Z",
+      "music_major_brand": "qt",
+      "teeditor_transType": "0",
+      "quicktime_copyright_hex": "f8cfe3202b571fd91b6165c4ec0123e3",
+      "on_screen_transmission": "7A-15 (verbatim duplicate; earliest sighting, 6h 38m 32s prior to 7716420027846544671)",
+      "text_box_corr_vs_7716420027846544671": 0.994709,
+      "bottom_avg_max_luma": 47.88,
+      "audio_era": "Era 1 (Bare Envelope SFX; zero-SBR qt MP3)",
+      "corr_vs_era1_7a17_mp3": 0.980141,
+      "wf_r_8_6_14_0khz_vs_era1_7a17_mp3": 0.783443,
+      "quiet_wing_welch_1_5_5_5khz": -100.08,
+      "quiet_wing_welch_5_5_11_5khz": -101.91
+    }
+  ],
+  "transmission_7a16_spotted": false,
+  "comments_summary_anonymized": {
+    "total_reported": 35,
+    "top_level_retrieved": 31,
+    "replies_not_fetched": 4,
+    "creator_comments_or_pins": 0,
+    "creator_likes_on_top_level": 0,
+    "community_base64_decode_posted_utc": "2026-12-07T05:17:16Z",
+    "community_base64_decode_matches_plaintext": true,
+    "community_base64_decode_note": "Omitted trailing period; posted 26m 17s after upload (4 likes, 1 reply at capture).",
+    "unofficial_third_party_discord_invite_present": true,
+    "usernames_and_ids_committed": 0
+  }
+}

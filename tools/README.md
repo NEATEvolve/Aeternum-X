@@ -6,7 +6,8 @@ Zero-dependency Python 3 reproducibility helpers supporting the `Case-File/` wri
 
 Reproduces:
 - Quartet-by-quartet OCR audit of `TRANSMISSION // 7A-14` (`47`-char Reddit OCR transcript vs. `48`-char corrected Base64)
-- Strict Base64 decode + round-trip check for `TRANSMISSION // 7A-14` and `TRANSMISSION // 7A-17`
+- Exhaustive `2^9 = 512` geometric sans-serif `I`/`l` ambiguity uniqueness audit for wrapped 3-line `TRANSMISSION // 7A-15` (`32 + 32 + 56 = 120` chars -> `88` B UTF-8; positions `48` and `56` mathematically forced to `I`)
+- Strict Base64 decode + round-trip check for `TRANSMISSION // 7A-14`, `TRANSMISSION // 7A-15`, and `TRANSMISSION // 7A-17`
 - Raw hex-to-ASCII inspection for transmission IDs `7A-14` through `7A-17`
 
 Run from the repository root:
