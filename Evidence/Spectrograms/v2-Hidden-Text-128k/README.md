@@ -2,7 +2,7 @@
 
 > [!IMPORTANT]
 > **Status: `VERIFIED` (2026-12-06T20:22–20:36 UTC, 0 CAPTCHAs / 0 login walls bypassed).**
-> Retrieving TikTok's higher-bitrate public streams for `@arcana.aeternum` — specifically **`128 kb/s MP3` (`music.playUrl`, zero SBR, lowpass `~15.5 kHz`)** and **`96 kb/s HE-AAC v1` (`bytevc1_720p` / `bytevc1_1080p`, core AAC up to `~9.65 kHz`)** — completely bypasses the `32 kb/s HE-AACv2` `6.89 kHz` SBR wall documented in [2026-12-06_spectrogram-v2-hidden-text](../2026-12-06_spectrogram-v2-hidden-text/README.md) and recovers **all 5 rows of Spectrogram v2 verbatim** across **three independent Dec 6 uploads** (`Dog1`, `Newest`, and a newly posted 46th video `7716288732235681038`).
+> Retrieving TikTok's higher-bitrate public streams for `@arcana.aeternum` — specifically **`128 kb/s MP3` (`music.playUrl`, zero SBR, lowpass `~15.5 kHz`)** and **`96 kb/s HE-AAC v1` (`bytevc1_720p` / `bytevc1_1080p`, core AAC up to `~9.65 kHz`)** — completely bypasses the `32 kb/s HE-AACv2` `6.89 kHz` SBR wall documented in [Spectrograms/v2-Hidden-Text-32k](../v2-Hidden-Text-32k/README.md) and recovers **all 5 rows of Spectrogram v2 verbatim** across **three independent Dec 6 uploads** (`Dog1`, `Newest`, and a newly posted 46th video `7716288732235681038`).
 
 > [!NOTE]
 > All raw downloaded `.mp4`, `.mp3`, and `.bin` files remain strictly local inside `ignored/` (excluded via `.gitignore`). Only 4 derived, metadata-stripped PNG spectrogram plots (`1.0–6.3 MB` each; `0` `tEXt`/`iTXt`/`zTXt`/`eXIf`/`tIME` chunks) are committed here.
@@ -144,7 +144,7 @@ bytevc1_1080p_1072069-1 mp4 1080x1920  |  3.77MiB 1072k https | h265   aac
 ## 4. Web Quote Search & Community Comparison
 
 - **Published Quote Check (`VERIFIED` negative search result; `2026-12-06T20:21–20:27 UTC`):** Exact-phrase web searches were run for both the partial line (`"vanishes when the subject is authority"`, `"how it vanishes when the subject is authority"`, `"vanishes when the subject is"`) and the full recovered text (`"Curiosity led you beneath the surface"`, `"Curiosity led you beneath the surface" "Strange how it vanishes"`, `"Strange how it vanishes when the subject is authority"`). **Zero exact matches** to any indexed book, poem, film, or aphorism were found — consistent with **original campaign copy** *(status: `UNVERIFIED` regarding any unindexed private draft)*. Unrelated search hits (e.g., Hannah Arendt's *What Is Authority?* and Samuel Beckett's *Molloy* line *"vanishes when the subject is changed"*) are explicitly excluded as non-matches.
-- **Comparison with `r/ArcanaAeternum` Dec 6 Spectrogram Posts (`COMMUNITY-REPORTED` context, archived in [`2026-12-06_osint-and-radar`](../2026-12-06_osint-and-radar/README.md)):**
+- **Comparison with `r/ArcanaAeternum` Dec 6 Spectrogram Posts (`COMMUNITY-REPORTED` context, archived in [`OSINT-And-Radar/2026-12-06`](../../OSINT-And-Radar/2026-12-06/README.md)):**
   - `1yeds6s` (`2026-12-06T16:16:08Z`, `https://i.redd.it/py6xt547sy5i1.png`): returned **HTTP 404** when probed at `2026-12-06T20:34Z`.
   - `1yedxam` (`2026-12-06T16:22:04Z`, `https://i.redd.it/yx54lfb9ty5i1.png`, archived locally only in `ignored/swarm-audio/reddit_1yedxam.png`): visual inspection confirms the community screenshot (`neural analog` viewer) also came from a **`32 kb/s HE-AACv2` mobile-bitrate file** with the identical `6.89 kHz` SBR overwrite on Rows 4–5 (unable to read `CURIOSITY LED YOU` or `BENEATH THE SURFACE.`).
 
@@ -152,7 +152,7 @@ bytevc1_1080p_1072069-1 mp4 1080x1920  |  3.77MiB 1072k https | h265   aac
 
 ## 5. File Inventory & SHA-256 Checksums
 
-### Committed Derived Plots (`Evidence/2026-12-06_spectrogram-v2-highrate/`)
+### Committed Derived Plots (`Evidence/Spectrograms/v2-Hidden-Text-128k/`)
 
 All four PNG files were re-encoded via Pillow to strip all `tEXt`, `iTXt`, `zTXt`, `eXIf`, and `tIME` chunks (`meta_chunks = []`).
 

@@ -15,7 +15,7 @@ Every entry in `Case-File/` carries one of four verification statuses:
 
 ## Adding a New Clue Drop
 
-1. **Preserve the raw artifact** in `Evidence/` (or locally under `ignored/` if third-party copyright/size prevents committing large reposted clips) and record its SHA-256 checksum, source account, upload timestamp (UTC), and exact caption text.
+1. **Preserve the raw artifact** in [`Evidence/<Category>/<Topic>/`](Evidence/README.md) (`Transmissions/`, `Spectrograms/`, `Accounts/`, `Provenance/`, or `OSINT-And-Radar/<YYYY-MM-DD>/`; keep large or reposted clips locally under `ignored/`) and record its SHA-256 checksum, source account, upload timestamp (UTC), and exact caption text.
 2. **Capture edits, not just uploads.** The operators are actively modifying video captions after posting (`We Hear You.` -> `HEAR THE WIND.`, `8PM GMT` -> `6PM GMT`). Record both prior and updated text with dates.
 3. **Avoid OCR blind spots.** On overlaid video text, vertical-stroke characters (`I`, `l`, `|`, `1`) frequently corrupt Base64 strings. Always attach a frame crop or note exact character corrections.
 4. **Automate transforms in `tools/`.** Any decoding, spectral extraction, QR decode, or on-chain check belongs in a deterministic script under `tools/` with its expected output noted in the case file.

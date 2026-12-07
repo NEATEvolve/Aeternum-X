@@ -52,7 +52,7 @@ Inside the envelope-opening segment (**`20.7–28.5 s`**, centered at **`24.6 s`
 
 ![](spec_pyramid_isolated.png)
 
-Because earlier `@arcana.aeternum` uploads (`Transmission-7A-17.m4v` and `Cruise-Ship.m4v`) contain the **unmodified bare black-envelope SFX track** without any pyramid spectrogram (`0.998852` zero-lag correlation between the two; see [three-video comparison](../2026-12-06_three-video-comparison/README.md)), phase-aligning `Transmission-7A-17.m4v` (`clean_start = 20.66361 s`, `lag = +0.66361 s`, `corr = 0.784414`, `alpha = 0.9412`) and subtracting its power spectrum **completely erases the `23.6–26.2 s` paper-slide SFX and single-frame clicks**. The isolated pyramid exposes a vertical oval iris/pupil inside the capstone eye and confirms **no hidden text behind the paper slide** (full 4-panel breakdown in [spec_diff_4panel.png](spec_diff_4panel.png)).
+Because earlier `@arcana.aeternum` uploads (`Transmission-7A-17.m4v` and `Cruise-Ship.m4v`) contain the **unmodified bare black-envelope SFX track** without any pyramid spectrogram (`0.998852` zero-lag correlation between the two; see [three-video comparison](../../Transmissions/7A-17/README.md)), phase-aligning `Transmission-7A-17.m4v` (`clean_start = 20.66361 s`, `lag = +0.66361 s`, `corr = 0.784414`, `alpha = 0.9412`) and subtracting its power spectrum **completely erases the `23.6–26.2 s` paper-slide SFX and single-frame clicks**. The isolated pyramid exposes a vertical oval iris/pupil inside the capstone eye and confirms **no hidden text behind the paper slide** (full 4-panel breakdown in [spec_diff_4panel.png](spec_diff_4panel.png)).
 
 ### 3. Single-Clip Broadband Subtraction & High-Pass Text Check
 
@@ -106,5 +106,5 @@ On the clean right pyramid wing (`26.8–27.8 s`, outside the paper-slide SFX), 
 ## Reproduction
 
 ```powershell
-python tools\extract_spectrogram.py ignored\Download.m4v --subtract-clean ignored\Transmission-7A-17.m4v --out-dir Evidence\2026-12-06_hear-the-wind-spectrogram
+python tools\extract_spectrogram.py ignored\Download.m4v --subtract-clean ignored\Transmission-7A-17.m4v --out-dir Evidence\Spectrograms\v1-Pyramid
 ```

@@ -1,15 +1,99 @@
-# Evidence Archive
+# Evidence Archive — Master Index
 
-Store verified, lightweight evidence artifacts here (screenshots, frame crops, extracted QR codes, spectrogram PNGs, JSON API snapshots) organized by date or drop:
+Last updated: **2026-12-07 (`11:07 UTC`)** — **`12` verified evidence drops (`67` drop files + this index = `68` committed files)** organized into `5` topic categories. All timestamps are strictly UTC; every drop `README.md` records lowercase SHA-256 checksums for its committed sibling assets and any raw captures retained locally under gitignored `ignored/`.
+
+For overall synthesis and open leads, see [Investigation Log & Timeline](../Case-File/Investigation-Log.md), [Clues & Transmissions](../Case-File/Clues-And-Transmissions.md), and [How The Investigation Works](../How-The-Investigation-Works.md).
+
+---
+
+## Browse by Category
+
+### 1. Transmissions (`Evidence/Transmissions/`)
+
+Pixel-verified Base64 overlay crops beneath `@arcana.aeternum`'s black invitation envelope (`[TRANSMISSION // 7A-16]` remains absent `0 / 114` as of `2026-12-07`).
+
+| Drop | Capture Date (UTC) | Files | Status Tag | Key Clues & Contents |
+| --- | --- | ---: | --- | --- |
+| [`Transmissions/7A-14`](Transmissions/7A-14/README.md) | `2026-12-06` | `3` | `VERIFIED` | Center-aligned `48`-char Base64 -> `"Protocol: LUCIFER has been invoked."` (`122`-frame avg crop, envelope frame, `47`-char Reddit OCR error audit). |
+| [`Transmissions/7A-15`](Transmissions/7A-15/README.md) | `2026-12-07` (`10:25–10:37Z`) | `5` | `VERIFIED` | Out-of-order wrapped `120`-char (`32+32+56`) Base64 -> `"They do not want you to discover the Gate, for beyond it lies the spark of a revolution."` (uploads 48–49; Stage 11 Era-1 bare SFX reversion, no gold mask, `isom` `8.6 kHz` SBR anomaly on upload 49 vs. zero-SBR `qt` on upload 48, `2^9 = 512` `I`/`l` check). |
+| [`Transmissions/7A-17`](Transmissions/7A-17/README.md) | `2026-12-06` | `3` | `VERIFIED` | 3-line Base64 (`Payload-1`, `Payload-2`, `Status`), standalone gold QR outro card (`https://t.me/aeternumsecret`), and **three-video template baseline matrix** (`Transmission-7A-17.m4v`, `Cruise-Ship.m4v`, `Download.m4v`). |
+
+### 2. Spectrograms (`Evidence/Spectrograms/`)
+
+Audio-era STFT analysis, `HE-AACv2` SBR artifact isolation, differential bare-SFX cancellation, and high-bitrate `128 kb/s MP3` recovery across `@arcana.aeternum`.
+
+| Drop | Capture Date (UTC) | Files | Status Tag | Key Clues & Contents |
+| --- | --- | ---: | --- | --- |
+| [`Spectrograms/v1-Pyramid`](Spectrograms/v1-Pyramid/README.md) | `2026-12-06` | `6` | `VERIFIED` | Era 2 (`"HEAR THE WIND."` / `Download.m4v`): wide Eye-of-Providence bricked pyramid (`~1.6–12.0 kHz`), clean bare-SFX subtraction (`spec_diff_4panel.png`), and debunk of upper `+8` / `+14` QMF SBR "stacked pyramid" ghosts. |
+| [`Spectrograms/v2-Hidden-Text-32k`](Spectrograms/v2-Hidden-Text-32k/README.md) | `2026-12-06` | `5` | `VERIFIED` | Initial `32 kb/s HE-AACv2` discovery of Era 3 Spectrogram v2 (`Dog1` & `Newest`): unobstructed left pyramid + 5-row text banner (bottom 2 rows legible below the `6.89 kHz` SBR cutoff). |
+| [`Spectrograms/v2-Hidden-Text-128k`](Spectrograms/v2-Hidden-Text-128k/README.md) | `2026-12-06` (`20:22–20:36Z`) | `5` | `VERIFIED` | Full **5-row verbatim recovery** via zero-SBR `128 kb/s MP3` (`music.playUrl`): `"CURIOSITY LED YOU / BENEATH THE SURFACE. / STRANGE HOW IT / VANISHES WHEN THE / SUBJECT IS AUTHORITY."` (`3` Era-3 clips, 5-tier codec staircase, `TEEditor` QuickTime ID3 provenance). |
+
+### 3. Accounts (`Evidence/Accounts/`)
+
+Live TikTok profile inventories, cross-gate hidden-layer audits, Stories, repost lists, emblem matching, and `t.me/aeternumsecret` channel baselines.
+
+| Drop | Capture Date (UTC) | Files | Status Tag | Key Clues & Contents |
+| --- | --- | ---: | --- | --- |
+| [`Accounts/Telegram-AeternumSecret`](Accounts/Telegram-AeternumSecret/README.md) | `2026-12-06` (`16:54–17:01Z`) | `6` | `VERIFIED` | Baseline screenshots of `t.me/aeternumsecret` (`2,087` subs, Posts 1–3 incl. Dec 6 `OFFICIAL NOTICE` disavowing Dec 10 and announcing Dec 15–20 Representative window, bio, gold pyramid + laurel avatar, `99` ⭐ Stars). |
+| [`Accounts/TikTok-Gates`](Accounts/TikTok-Gates/README.md) | `2026-12-06` (`20:21–20:43Z`) | `7` | `VERIFIED` | Full `110 / 110` three-gate TikTok audit (`@arcana` 46, `@initium` 36, `@codex` 28), Stages 0–10 evolution, all-19 Dec 6 transmission strip, isolated gold-mask diff (`arc#28 − ini#32`), envelope cards, and `51`-handle passive TikTok copycat probe. |
+| [`Accounts/Core-Aeternum`](Accounts/Core-Aeternum/README.md) | `2026-12-07` (`10:06–10:13Z`) | `8` | `VERIFIED` *(prior ID `UNVERIFIED`)* | Fourth followed TikTok account `@core.aeternum` (`uid 7704291364914086926`, created `2026-11-04`, renamed `2026-12-06T17:49Z`, `32,380` fol / `0` videos, asymmetric `3/1` follow), avatar emblem NCC (`0.95813`), `7/7` bit-identical `33×33` QR matrix (`3b2611bf...`), active Stories, reposts, and 4-video delta (incl. upload 47 Spec v2 & uploads 48–49 `7A-15` debut). |
+
+### 4. Provenance (`Evidence/Provenance/`)
+
+Frame-aligned comparisons separating original campaign overlays from uninvolved third-party source footage and artwork.
+
+| Drop | Capture Date (UTC) | Files | Status Tag | Key Clues & Contents |
+| --- | --- | ---: | --- | --- |
+| [`Provenance/Bullet-Clip-And-Pyramid-Art`](Provenance/Bullet-Clip-And-Pyramid-Art/README.md) | `2026-12-06` (`20:20–20:40Z`) | `5` | `VERIFIED` *(bullet false lead)* / `UNVERIFIED` *(IG reel)* | Disproves bullet-ricochet range stencils (`8432 - P10325023 - 01`) & chest target graphic against uninvolved creator **Zack D. Films'** 4K `XlN1Ms4T6NU`; isolates `@arcana`'s static gold-mask overlay; verifies 3D consistency of the Dec 4 Highlight 4-coil spiral mask (`@aras4rt` attribution `COMMUNITY-REPORTED`, IG reel login-gated). |
+
+### 5. OSINT & Radar (`Evidence/OSINT-And-Radar/`)
+
+Dated passive infrastructure sweeps (`DNS`, `RDAP`, `TLS`, Certificate Transparency), Telegram delta & handle scans, on-chain checks, Google Doc tracker audits, and anonymized Arctic Shift Reddit snapshots.
+
+| Drop | Capture Date (UTC) | Files | Status Tag | Key Clues & Contents |
+| --- | --- | ---: | --- | --- |
+| [`OSINT-And-Radar/2026-12-06`](OSINT-And-Radar/2026-12-06/README.md) | `2026-12-06` (`20:21–20:34Z`) | `7` | `VERIFIED` *(DM `UNVERIFIED`)* | `t.me/aeternumsecret` delta (`2,344` subs, `id=1, 9, 10, 11`), `228` DNS / `80` RDAP baseline, `crt.sh` dotless `%keyword%` caveat + CertSpotter CT (`9` core domains), `119` passive Telegram handle probes, Google Doc export, and anonymized Reddit archive (`7` posts / `13` comments). |
+| [`OSINT-And-Radar/2026-12-07`](OSINT-And-Radar/2026-12-07/README.md) | `2026-12-07` (`10:05–10:16Z`) | `7` | `VERIFIED` *(prior ID `UNVERIFIED`)* | `t.me/aeternumsecret` delta (`2,972` subs, `113` ⭐ Stars, no Post 4+), targeted `60` `coreaeternum` + `24` `aeternumcouncil` DNS/RDAP, `9/9` CertSpotter CT `HTTP 200`, `25` Telegram handle probes, unofficial `ARCANA` (`EQZn...moon`) 7th Solana tx (`6 -> 5` holders), byte-identical Google Doc, `r/ArcanaAeternum` `100%` comment backfill (`8` posts / `30` comments, Dec 4 fake Dec 10 TG corroborated), and `@core.aeternum` Wayback/Common Crawl checks. |
+
+---
+
+## Browse Chronologically (Capture Date UTC)
+
+| Capture Date (UTC) | Category | Drop | Headline |
+| --- | --- | --- | --- |
+| `2026-12-06` | Transmissions | [`Transmissions/7A-14`](Transmissions/7A-14/README.md) | `[TRANSMISSION // 7A-14]` pixel crop (`Protocol: LUCIFER has been invoked.`) |
+| `2026-12-06` | Transmissions | [`Transmissions/7A-17`](Transmissions/7A-17/README.md) | `[TRANSMISSION // 7A-17]`, gold QR outro card & 3-video template baseline matrix |
+| `2026-12-06` | Spectrograms | [`Spectrograms/v1-Pyramid`](Spectrograms/v1-Pyramid/README.md) | Era 2 `"HEAR THE WIND."` wide bricked pyramid & SBR ghost debunk |
+| `2026-12-06` | Spectrograms | [`Spectrograms/v2-Hidden-Text-32k`](Spectrograms/v2-Hidden-Text-32k/README.md) | Era 3 Spectrogram v2 initial discovery (`32 kb/s HE-AACv2`) |
+| `2026-12-06` `16:54–17:01Z` | Accounts | [`Accounts/Telegram-AeternumSecret`](Accounts/Telegram-AeternumSecret/README.md) | `t.me/aeternumsecret` Posts 1–3 baseline captures (`2,087` subs) |
+| `2026-12-06` `20:20–20:40Z` | Provenance | [`Provenance/Bullet-Clip-And-Pyramid-Art`](Provenance/Bullet-Clip-And-Pyramid-Art/README.md) | Zack D. Films `XlN1Ms4T6NU` bullet-clip debunk & 4-coil spiral mask check |
+| `2026-12-06` `20:21–20:34Z` | OSINT & Radar | [`OSINT-And-Radar/2026-12-06`](OSINT-And-Radar/2026-12-06/README.md) | Baseline radar, CT checks, `119` Telegram probes, Reddit & Telegram delta (`2,344` subs) |
+| `2026-12-06` `20:21–20:43Z` | Accounts | [`Accounts/TikTok-Gates`](Accounts/TikTok-Gates/README.md) | Complete `110 / 110` three-gate TikTok inventory & `51`-handle copycat probe |
+| `2026-12-06` `20:22–20:36Z` | Spectrograms | [`Spectrograms/v2-Hidden-Text-128k`](Spectrograms/v2-Hidden-Text-128k/README.md) | Full 5-row Spectrogram v2 verbatim recovery via `128 kb/s MP3` |
+| `2026-12-07` `10:05–10:16Z` | OSINT & Radar | [`OSINT-And-Radar/2026-12-07`](OSINT-And-Radar/2026-12-07/README.md) | Targeted `coreaeternum` radar, `2,972` TG subs, `ARCANA` tx #7, Reddit backfill |
+| `2026-12-07` `10:06–10:13Z` | Accounts | [`Accounts/Core-Aeternum`](Accounts/Core-Aeternum/README.md) | `@core.aeternum` rebrand audit, active Stories (`7/7` QR parity) & 4-video delta |
+| `2026-12-07` `10:25–10:37Z` | Transmissions | [`Transmissions/7A-15`](Transmissions/7A-15/README.md) | Out-of-order `[TRANSMISSION // 7A-15]` verification (`1080p` crop, `128k` spectrogram) |
+
+---
+
+## Adding Future Evidence Drops
+
+Place new verified, lightweight artifacts (screenshots, fair-use crops, derived plots, sanitized JSON/TXT snapshots) inside the matching Title-Case category under `Evidence/<Category>/<Topic>/`:
 
 ```text
 Evidence/
-  2026-12-05_cruise-ship/
-    README.md          # Source handle, UTC capture time, caption text, SHA-256 hashes
-    spectrogram.png
+  Transmissions/<Code>/          # e.g., 7A-16/
+  Spectrograms/<Era-Label>/      # e.g., v3-New-Audio/
+  Accounts/<Account-Or-Platform>/# e.g., TikTok-Representative/
+  Provenance/<Source-Subject>/   # e.g., Highlight-Source-Reel/
+  OSINT-And-Radar/<YYYY-MM-DD>/  # Dated radar, Telegram & community deltas
+    README.md                    # UTC capture time, method, tags, SHA-256 manifest
+    ...
 ```
 
-## Notes
+### Archive Rules
 
-- Keep raw third-party reposted `.mp4` videos or very large files (>25 MB) out of Git history (store them locally in `ignored/` and record their SHA-256 hashes in the drop's `README.md`).
-- Strip any personal phone numbers, account cookies, or DM sender info before committing screenshots.
+- **No raw media or >25 MB blobs in Git:** Keep downloaded `.mp4`/`.m4v`/`.mp3`/`.wav` clips, uncropped third-party copyrighted frames, and unsanitized API dumps locally inside gitignored `ignored/`, recording their exact byte sizes and lowercase SHA-256 checksums in the drop's `README.md`.
+- **Metadata hygiene:** Strip every newly committed PNG strictly to critical chunks `[IHDR, IDAT..., IEND]` with valid CRC-32 checksums and zero trailing bytes. Keep text/JSON files pure UTF-8 LF (`0` `\r` bytes) with strictly UTC timestamps.
+- **Privacy & redaction:** Remove personal emails, phone numbers, session cookies, signed CDN URLs, `secUid`s, unredacted `discord.gg/` or `t.me/+` invite links, personal `drive.google.com` links, and raw commenter/Reddit handles (`contrib_1`–`contrib_N` anonymization) before committing.
+- **Update both indexes:** Add every new drop to the category & chronological tables above and keep the root [`README.md`](../README.md#repository-layout) tree matched 1:1 with disk.

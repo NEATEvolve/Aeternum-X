@@ -17,7 +17,7 @@
 - **Snowflake timestamp (`7716420027846544671 >> 32`):** `1796619041` → **`2026-12-07T04:50:41Z`** (`18 s` before `createTime`)
 - **Exact caption:** `Accept or Regret the choice is yours.` *(capital `R` in `Regret`; `0` hashtags)*
 - **Live stats (`2026-12-07T10:26:57Z`, webpage rehydration JSON):** `playCount: 6,315`, `diggCount: 314`, `commentCount: 35`, `shareCount: 8`, `collectCount: 41`, `repostCount: 0` *(initial `yt-dlp` probe moments earlier: `6,299` views, `314` likes, `35` comments, `8` shares; subsequent profile listing: `6,388` views, `323` likes, `35` comments)*
-- **Opening borrowed clip (`0.000–19.567 s`, frames `0–587`, neutral ID):** 3D physics explainer animation demonstrating the wooden block-stacking overhang / center-of-gravity problem (*"staggering them so the top block is completely off the table..."*) with white-fill, black-outlined subtitles over a bright blue radial-gradient background; no on-screen creator watermark or logo detected in the 1 fps contact sheet. Treated as an uninvolved third-party source clip per [How-The-Investigation-Works.md](../../How-The-Investigation-Works.md).
+- **Opening borrowed clip (`0.000–19.567 s`, frames `0–587`, neutral ID):** 3D physics explainer animation demonstrating the wooden block-stacking overhang / center-of-gravity problem (*"staggering them so the top block is completely off the table..."*) with white-fill, black-outlined subtitles over a bright blue radial-gradient background; no on-screen creator watermark or logo detected in the 1 fps contact sheet. Treated as an uninvolved third-party source clip per [How-The-Investigation-Works.md](../../../How-The-Investigation-Works.md).
 
 > [!NOTE]
 > All raw `.mp4`, `.mp3`, and unsanitized `.json`/`.jsonl` downloads remain strictly local inside `ignored/swarm-t15/` (excluded via `.gitignore`) to avoid committing third-party footage, signed CDN URLs, or personal identifiers. Only original black-envelope graphics, a derived audio spectrogram plot, and a sanitized public metadata JSON file are committed here.
@@ -233,7 +233,7 @@ Passive retrieval of public comments on `7716420027846544671` at `2026-12-07T10:
 
 ## 8. File Inventory & SHA-256 Checksums
 
-### Committed Artifacts (`Evidence/2026-12-07_transmission-7a-15/`)
+### Committed Artifacts (`Evidence/Transmissions/7A-15/`)
 
 All three PNGs are stripped strictly to `[IHDR, IDAT..., IEND]` with validated `zlib.crc32` checksums (`0` `tEXt`/`iTXt`/`zTXt`/`eXIf`/`tIME`/`pHYs`/`sRGB`/`gAMA` chunks). All text files are pure UTF-8 LF (`0` `\r` bytes).
 

@@ -202,7 +202,7 @@ All 46 downloaded `@arcana.aeternum` `.mp4` files were audited for opening visua
 - **PNG metadata hygiene:** Every committed `.png` below was stripped strictly to critical PNG chunks **`['IDAT', 'IEND', 'IHDR']`** (zero `tEXt`, `iTXt`, `zTXt`, `eXIf`, `pHYs`, XMP, host paths, or local-clock timestamps).
 - **Media hygiene:** All `110` downloaded `.mp4` files stay strictly inside gitignored `ignored/swarm-tiktok/`; their exact filenames, byte sizes, and SHA-256 checksums (`110` hashes) are recorded in [`gates_video_inventory_2026-12-06.json`](gates_video_inventory_2026-12-06.json).
 
-### Committed Files (`Evidence/2026-12-06_gates-and-transmissions/`, `6` hashed assets + this `README.md`)
+### Committed Files (`Evidence/Accounts/TikTok-Gates/`, `6` hashed assets + this `README.md`)
 
 | File | Bytes | SHA-256 | Notes |
 | --- | ---: | --- | --- |

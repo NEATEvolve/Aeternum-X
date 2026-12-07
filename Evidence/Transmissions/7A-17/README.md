@@ -1,5 +1,7 @@
 # Evidence Drop — Three-Video Template, `7A-17` & Gold QR Audit (`2026-12-06`)
 
+*Scope note: This directory (`Evidence/Transmissions/7A-17/`) holds the pixel-verified `[TRANSMISSION // 7A-17]` crop, the standalone gold QR outro card (`https://t.me/aeternumsecret`), and the three-video template baseline matrix comparing `Transmission-7A-17.m4v`, `Cruise-Ship.m4v`, and `Download.m4v`.*
+
 Comparative forensic analysis of three downloaded `@arcana.aeternum` TikTok uploads (ordered chronologically by ByteDance internal `vid` tag):
 
 1. `ignored/Transmission-7A-17.m4v` (`vid:v15044gf0000dc9gs6nog65vsle1v8m0`) — Ostrich-egg drilling short
@@ -87,4 +89,4 @@ Decoded UTF-8:
 
 - **Identical bare envelope SFX:** Across `21.0–29.2 s`, `Cruise-Ship.m4v` and `Transmission-7A-17.m4v` have a **zero-lag waveform correlation of `0.998852`** — the exact same template clip placed at the exact same timestamp (`21.0 s`, differing slightly only due to independent `32 kb/s` `HE-AACv2` encoding).
 - **Identical masked-figure asset:** All three clips overlay the **same static portrait** — a figure seated in a leather armchair, wearing a dark suit, black gloves on the armrests, white shirt, crimson red tie, and smooth gold full-face mask (candelabra on the left) — pinned at the same top-center coordinates around **`~3–9 s`** with foreground subject auto-cutout (e.g., captain in white / artist's arm and hair cut sharply over the figure).
-- **Clean differential spectrogram isolation:** Subtracting `Transmission-7A-17.m4v`'s bare envelope track (`clean_start = 20.66361 s`, `lag = +0.66361 s`, `corr = 0.784414`, `alpha = 0.9412` over `20.0–28.9 s`) from `Download.m4v` removes the `23.6–26.2 s` paper-slide SFX and confirms the isolated pyramid spectrogram hides **no text, digits, or secondary message** inside the eye. See [the isolated plots in `Evidence/2026-12-06_hear-the-wind-spectrogram/`](../2026-12-06_hear-the-wind-spectrogram/README.md).
+- **Clean differential spectrogram isolation:** Subtracting `Transmission-7A-17.m4v`'s bare envelope track (`clean_start = 20.66361 s`, `lag = +0.66361 s`, `corr = 0.784414`, `alpha = 0.9412` over `20.0–28.9 s`) from `Download.m4v` removes the `23.6–26.2 s` paper-slide SFX and confirms the isolated pyramid spectrogram hides **no text, digits, or secondary message** inside the eye. See [the isolated plots in `Evidence/Spectrograms/v1-Pyramid/`](../../Spectrograms/v1-Pyramid/README.md).

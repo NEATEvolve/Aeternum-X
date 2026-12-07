@@ -30,7 +30,7 @@ The goal is simple: archive claims as they emerge, verify every puzzle and on-ch
 
 ## Invitation Gates & Followed Network
 
-Live profile metadata (`statsV2`) captured **`2026-12-07T10:06:17–22Z`** (`VERIFIED`; see [fourth-account audit](Evidence/2026-12-07_core-aeternum/README.md) and [Dec 6 baseline](Evidence/2026-12-06_gates-and-transmissions/README.md)):
+Live profile metadata (`statsV2`) captured **`2026-12-07T10:06:17–22Z`** (`VERIFIED`; see [fourth-account audit](Evidence/Accounts/Core-Aeternum/README.md) and [Dec 6 baseline](Evidence/Accounts/TikTok-Gates/README.md)):
 
 | Handle | Latin Gloss | Envelope / Emblem | Followers (`+Δ`) | Videos | Follow (`fol/mut`) | Bio (`2026-12-07 10:06Z`) | Role / Hidden-Layer Status |
 | --- | --- | --- | ---: | ---: | :---: | --- | --- |
@@ -49,6 +49,7 @@ Live profile metadata (`statsV2`) captured **`2026-12-07T10:06:17–22Z`** (`VER
 - [Hypotheses & Precedent](Case-File/Hypotheses-And-Precedent.md) — ARG vs. `xiii.sol` (Sol Thirteen) sales-funnel blueprint vs. crypto play, `@core.aeternum` rebrand evaluation, and false-positive disambiguation
 - [On-Chain Audit](Case-File/On-Chain-Audit.md) — reproducible Solana RPC and Jupiter/DexScreener audit of the unofficial `ARCANA` (`EQZn...moon`) token (`7` lifetime txs incl. Dec 7 exit)
 - [Infrastructure Radar](Case-File/Infrastructure-Radar.md) — passive DNS (`312` cumulative domains), authoritative RDAP (`115`), TLS, `crt.sh` + CertSpotter CT, multi-chain token checks, and `51` TikTok / `144` Telegram probes (`0` active external campaign domains as of Dec 7)
+- [Evidence Master Index](Evidence/README.md) — all `12` verified evidence drops browsable by category (`Transmissions`, `Spectrograms`, `Accounts`, `Provenance`, `OSINT-And-Radar`) and capture date
 - [How The Investigation Works](How-The-Investigation-Works.md) — evidence classification standards, capture workflow, and OPSEC rules
 
 ## Repository Layout
@@ -65,85 +66,90 @@ Aeternum-X/
     On-Chain-Audit.md
   Evidence/
     README.md
-    2026-12-06_telegram-aeternumsecret/
-      README.md
-      01_posts_2026-12-04.jpg
-      02_post_2026-12-06_official-notice.png
-      03_full_thread_2026-12-04_to_2026-12-06.jpg
-      04_header_subscriber_count.png
-      05_channel_info_description.png
-    2026-12-06_hear-the-wind-spectrogram/
-      README.md
-      spec_full.png
-      spec_pyramid_closeup.png
-      spec_pyramid_denoised.png
-      spec_diff_4panel.png
-      spec_pyramid_isolated.png
-    2026-12-06_three-video-comparison/
-      README.md
-      t17_b64_averaged_27_29s.png
-      t17_qr_card_35s.png
-    2026-12-06_transmission-7a-14/
-      README.md
-      t14_b64_averaged_25_29s.png
-      t14_envelope_285s.png
-    2026-12-06_spectrogram-v2-hidden-text/
-      README.md
-      spec_v2_banner_full.png
-      spec_v2_text_sbr_anatomy.png
-      spec_v2_core_phase_cancelled.png
-      spec_v2_pyramid_unobstructed.png
-    2026-12-06_gates-and-transmissions/
-      README.md
-      arcana_all_19_transmissions_strip.png
-      copycat_probe_2026-12-06.json
-      gates_video_inventory_2026-12-06.json
-      isolated_gold_mask_arc28_minus_ini32.png
-      three_gates_envelope_cards.png
-      three_gates_spectrogram_comparison.png
-    2026-12-06_spectrogram-v2-highrate/
-      README.md
-      spec_v2_codec_tier_comparison.png
-      spec_v2_full_text_recovered_128k.png
-      spec_v2_rows_zoom_128k.png
-      spec_v2_three_uploads_128k.png
-    2026-12-06_asset-provenance/
-      README.md
-      bullet_board_stencil_diff_f0180.png
-      bullet_overlay_residual_control.png
-      bullet_target_chest_diff_f0180_f0210.png
-      highlight_spiral_mask_detail_crop.png
-    2026-12-06_osint-and-radar/
-      README.md
-      ct_supplemental_2026-12-06.txt
-      google_doc_audit.json
-      infra_radar_2026-12-06.txt
-      reddit_archive_audit_2026-12-06.json
-      telegram_copycat_scan_2026-12-06.json
-      telegram_snapshot_2026-12-06.json
-    2026-12-07_core-aeternum/
-      README.md
-      01_arcana_following_core_aeternum.png
-      02_core_aeternum_profile_header.png
-      03_core_aeternum_story_qr_header.png
-      04_avatar_emblem_comparison.png
-      05_new4_spectrograms_128k.png
-      06_transmission_7a15_recovered.png
-      core_aeternum_audit_2026-12-07.json
-    2026-12-07_core-aeternum-osint/
-      README.md
-      google_doc_audit_2026-12-07.json
-      infra_radar_2026-12-07.txt
-      reddit_and_provenance_audit_2026-12-07.json
-      targeted_infra_core_2026-12-07.json
-      telegram_handle_scan_2026-12-07.json
-      telegram_snapshot_2026-12-07.json
-    2026-12-07_transmission-7a-15/
-      README.md
-      t15_b64_averaged.png
-      t15_envelope_card.png
-      t15_metadata_sanitized.json
-      t15_spectrogram_128k.png
+    Accounts/
+      Core-Aeternum/
+        README.md
+        01_arcana_following_core_aeternum.png
+        02_core_aeternum_profile_header.png
+        03_core_aeternum_story_qr_header.png
+        04_avatar_emblem_comparison.png
+        05_new4_spectrograms_128k.png
+        06_transmission_7a15_recovered.png
+        core_aeternum_audit_2026-12-07.json
+      Telegram-AeternumSecret/
+        README.md
+        01_posts_2026-12-04.jpg
+        02_post_2026-12-06_official-notice.png
+        03_full_thread_2026-12-04_to_2026-12-06.jpg
+        04_header_subscriber_count.png
+        05_channel_info_description.png
+      TikTok-Gates/
+        README.md
+        arcana_all_19_transmissions_strip.png
+        copycat_probe_2026-12-06.json
+        gates_video_inventory_2026-12-06.json
+        isolated_gold_mask_arc28_minus_ini32.png
+        three_gates_envelope_cards.png
+        three_gates_spectrogram_comparison.png
+    OSINT-And-Radar/
+      2026-12-06/
+        README.md
+        ct_supplemental_2026-12-06.txt
+        google_doc_audit.json
+        infra_radar_2026-12-06.txt
+        reddit_archive_audit_2026-12-06.json
+        telegram_copycat_scan_2026-12-06.json
+        telegram_snapshot_2026-12-06.json
+      2026-12-07/
+        README.md
+        google_doc_audit_2026-12-07.json
+        infra_radar_2026-12-07.txt
+        reddit_and_provenance_audit_2026-12-07.json
+        targeted_infra_core_2026-12-07.json
+        telegram_handle_scan_2026-12-07.json
+        telegram_snapshot_2026-12-07.json
+    Provenance/
+      Bullet-Clip-And-Pyramid-Art/
+        README.md
+        bullet_board_stencil_diff_f0180.png
+        bullet_overlay_residual_control.png
+        bullet_target_chest_diff_f0180_f0210.png
+        highlight_spiral_mask_detail_crop.png
+    Spectrograms/
+      v1-Pyramid/
+        README.md
+        spec_full.png
+        spec_pyramid_closeup.png
+        spec_pyramid_denoised.png
+        spec_diff_4panel.png
+        spec_pyramid_isolated.png
+      v2-Hidden-Text-32k/
+        README.md
+        spec_v2_banner_full.png
+        spec_v2_text_sbr_anatomy.png
+        spec_v2_core_phase_cancelled.png
+        spec_v2_pyramid_unobstructed.png
+      v2-Hidden-Text-128k/
+        README.md
+        spec_v2_codec_tier_comparison.png
+        spec_v2_full_text_recovered_128k.png
+        spec_v2_rows_zoom_128k.png
+        spec_v2_three_uploads_128k.png
+    Transmissions/
+      7A-14/
+        README.md
+        t14_b64_averaged_25_29s.png
+        t14_envelope_285s.png
+      7A-15/
+        README.md
+        t15_b64_averaged.png
+        t15_envelope_card.png
+        t15_metadata_sanitized.json
+        t15_spectrogram_128k.png
+      7A-17/
+        README.md
+        t17_b64_averaged_27_29s.png
+        t17_qr_card_35s.png
   tools/
     README.md
     decode_transmissions.py
@@ -160,7 +166,7 @@ Aeternum-X/
 python tools\decode_transmissions.py
 python tools\solana_token_check.py
 python tools\infra_radar.py
-python tools\extract_spectrogram.py <path-to-clip.m4v> --out-dir Evidence\2026-12-06_hear-the-wind-spectrogram
+python tools\extract_spectrogram.py <path-to-clip.m4v> --out-dir Evidence\Spectrograms\v1-Pyramid
 ```
 
 ## Safety Note

@@ -33,7 +33,7 @@
 
 ## Committed Files & SHA-256 Checksums
 
-All files below live in `Evidence/2026-12-07_core-aeternum-osint/` (excluding `README.md` itself; `6` committed sibling data files, pure UTF-8 LF):
+All files below live in `Evidence/OSINT-And-Radar/2026-12-07/` (excluding `README.md` itself; `6` committed sibling data files, pure UTF-8 LF):
 
 | File | Bytes | SHA-256 | Contents |
 | --- | ---: | --- | --- |
@@ -77,7 +77,7 @@ All files below live in `Evidence/2026-12-07_core-aeternum-osint/` (excluding `R
 
 ## 1. Telegram `t.me/aeternumsecret` Delta (`VERIFIED`)
 
-Baseline reference: [2026-12-06_osint-and-radar](../2026-12-06_osint-and-radar/README.md) (`2026-12-06` `20:22:06Z` card / `20:24:20Z` embeds) and [2026-12-06_telegram-aeternumsecret](../2026-12-06_telegram-aeternumsecret/README.md) (`16:54–17:01Z`). Full parsed JSON: [telegram_snapshot_2026-12-07.json](telegram_snapshot_2026-12-07.json).
+Baseline reference: [OSINT-And-Radar/2026-12-06](../2026-12-06/README.md) (`2026-12-06` `20:22:06Z` card / `20:24:20Z` embeds) and [Accounts/Telegram-AeternumSecret](../../Accounts/Telegram-AeternumSecret/README.md) (`16:54–17:01Z`). Full parsed JSON: [telegram_snapshot_2026-12-07.json](telegram_snapshot_2026-12-07.json).
 
 - **Web Preview & Channel Metadata (`2026-12-07T10:08:12Z`):**
   - `https://t.me/s/aeternumsecret` returned **`HTTP 302` → `https://t.me/aeternumsecret`** (content-protection / web-preview restriction remains enabled).
@@ -152,7 +152,7 @@ Using exact-domain queries against `api.certspotter.com/v1/issuances` (`1.5 s` p
 
 - **Targeted DexScreener (`6` queries):** `0` pairs for `core.aeternum`, `coreaeternum`, and `aeternumcouncil`; `30` generic unrelated `core` keyword hits each for `core aeternum` and `aeternum core` (e.g., `WEIRDCORE`, `INVARA Core`, and an unrelated spam-keyword token — `0` campaign matches); **`1` pair** for `arcana.aeternum` (`EQZn...moon`).
 - **Targeted Solana Jupiter Lite API (`7` queries, `2.5 s` pacing, `0` rate limits):** `0` matches for `core.aeternum`, `coreaeternum`, `core aeternum`, `aeternum core`, and `aeternumcouncil`; **`1` match** for `arcana.aeternum` & direct mint lookup (`EQZnKtDjDEjPDm98W7cW11mTojv2tiaW21hY35Ktmoon`).
-- **On-Chain Movement on Unofficial `ARCANA` Ticker-Squat (`EQZnKtDjDEjPDm98W7cW11mTojv2tiaW21hY35Ktmoon`, baseline in [On-Chain-Audit.md](../../Case-File/On-Chain-Audit.md)):**
+- **On-Chain Movement on Unofficial `ARCANA` Ticker-Squat (`EQZnKtDjDEjPDm98W7cW11mTojv2tiaW21hY35Ktmoon`, baseline in [On-Chain-Audit.md](../../../Case-File/On-Chain-Audit.md)):**
   - After **`6d 23h 02m 01s` of dormancy** (since tx #6 at `2026-11-30T05:16:42Z`), Solana mainnet recorded **lifetime tx #7** at **`2026-12-07T04:18:43Z`** (slot `478448806`, signature `3faLF2yTNVUwY3wrmzpwkt8mTC25jHPEqjLFMBaHBYXAmNdRBSx7AwTSr1gVFhTzVAT8CideETKddJmk2dSf7Kcc`, status `ok`, fee `62,232` lamports).
   - **What happened:** **1 existing holder executed a full exit**, selling **`881,072.301416 ARCANA`** (`0.0881%` of the 1B supply) back into the Meteora DBC bonding curve (`EMtgGErzCbYxBPedzmGG6KWEa4dG2SetzsrPxEtsveZi`, vault `993,738,637.881267` → `994,619,710.182683 ARCANA`) and closing their token account.
   - **USDC delta:** Curve USDC vault moved `31.661184` → `27.226631 USDC` (**`-4.434553 USDC`** gross curve outflow): seller received **`3.444554 USDC`** net and **`0.989999 USDC`** went to the protocol fee account.
@@ -197,8 +197,8 @@ Full anonymized audit: [reddit_and_provenance_audit_2026-12-07.json](reddit_and_
 - **Key Findings Among the `+1` Post & `+17` Newly Archived Comments:**
   1. **Earlier Dec 4 Corroboration of Fake `"December 10th"` Telegram (`VERIFIED` comment / `CORROBORATED` claim):** Arctic Shift backfilled `12` historical comments (`2026-12-02`–`2026-12-04`, `retrieved_on` `2026-12-06T21:59:55Z`) on thread `1y8qq4n`. In **`cmt:19tmq5xd9bb1e` (`2026-12-04T20:24:46Z`, `contrib_6`)**, the user writes:
      > *"I have been led to two telegrams off of this, one fake with a December 10th date an a new one seemingly created after the fake one gained a few followers. There is also a commenter saying they found a YouTube video associated with all this but that has returned no results."*
-     - This moves the earliest documented public report of a `"December 10th"` fake Telegram **back to `2026-12-04`** (two days before `t.me/aeternumsecret` Post 3 warned against it on `2026-12-06T16:15:49Z`), corroborating the independent Dec 6 TikTok comments in [2026-12-06_gates-and-transmissions](../2026-12-06_gates-and-transmissions/README.md).
-  2. **Independent Community Recovery of Spectrogram v2 (`VERIFIED`):** On thread `1yedxam`, `contrib_2` posted **`cmt:19tqf22ln6iyp` (`2026-12-06T22:04:15Z`)** transcribing the full 5-row spectrogram verbatim — matching [2026-12-06_spectrogram-v2-highrate](../2026-12-06_spectrogram-v2-highrate/README.md) character-for-character (`CURIOSITY LED YOU / BENEATH THE SURFACE. / STRANGE HOW IT / VANISHES WHEN THE / SUBJECT IS AUTHORITY.`).
+     - This moves the earliest documented public report of a `"December 10th"` fake Telegram **back to `2026-12-04`** (two days before `t.me/aeternumsecret` Post 3 warned against it on `2026-12-06T16:15:49Z`), corroborating the independent Dec 6 TikTok comments in [Accounts/TikTok-Gates](../../Accounts/TikTok-Gates/README.md).
+  2. **Independent Community Recovery of Spectrogram v2 (`VERIFIED`):** On thread `1yedxam`, `contrib_2` posted **`cmt:19tqf22ln6iyp` (`2026-12-06T22:04:15Z`)** transcribing the full 5-row spectrogram verbatim — matching [Spectrograms/v2-Hidden-Text-128k](../../Spectrograms/v2-Hidden-Text-128k/README.md) character-for-character (`CURIOSITY LED YOU / BENEATH THE SURFACE. / STRANGE HOW IT / VANISHES WHEN THE / SUBJECT IS AUTHORITY.`).
   3. **Unofficial Community Discord Server (`VERIFIED` Reddit record):** New contributor `contrib_7` posted an unofficial community Discord invitation in `cmt:19tqdffqyep37` (`21:27:44Z`, on `1yedxam`), `cmt:19tqdfsmub5gl` (`21:27:57Z`, on `1yd01ql`), and standalone **`post:1yel9hd` (`21:28:57Z`)**. The invite code is redacted (`[redacted third-party Discord invite]`) and the server was **not** joined per passive OSINT policy.
   4. **Unchanged / Negative Leads:**
      - **`@core.aeternum` / `coreaeternum` / `7704291364914086926` / `"owned by the Aeternum"`:** **`0` hits**.
@@ -214,7 +214,7 @@ Full anonymized audit: [reddit_and_provenance_audit_2026-12-07.json](reddit_and_
 
 ## 5. `@core.aeternum` Prior-Identity Provenance & False-Positive Disambiguation
 
-Cross-referencing the companion `@core.aeternum` TikTok profile audit (`Evidence/2026-12-07_core-aeternum`): numeric UID **`7704291364914086926`** (`createTime` `2026-11-04T12:25:33Z` — `18` days older than `@arcana.aeternum`), renamed **`2026-12-06T17:49:20Z`** (nickname) / **`17:49:44Z`** (handle), `32,380` followers, `62,903` likes (`~1.94` likes/follower), `0` public videos, bio `"The page is officially owned by the Aeternum now."`
+Cross-referencing the companion `@core.aeternum` TikTok profile audit (`Evidence/Accounts/Core-Aeternum`): numeric UID **`7704291364914086926`** (`createTime` `2026-11-04T12:25:33Z` — `18` days older than `@arcana.aeternum`), renamed **`2026-12-06T17:49:20Z`** (nickname) / **`17:49:44Z`** (handle), `32,380` followers, `62,903` likes (`~1.94` likes/follower), `0` public videos, bio `"The page is officially owned by the Aeternum now."`
 
 - **Archive & Index Checks (`VERIFIED` negative within checked scope):**
   - **Wayback Machine CDX API (`2026-12-07T10:09–10:11Z`):** `HTTP 200`, **`0` captured rows** for `*7704291364914086926*`, `m.tiktok.com/h5/share/usr/7704291364914086926*`, `tiktok.com/@core.aeternum*`, `t.me/aeternumsecret*`, and `reddit.com/r/ArcanaAeternum/*`.

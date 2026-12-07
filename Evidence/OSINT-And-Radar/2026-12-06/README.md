@@ -18,7 +18,7 @@
 | --- | --- | --- |
 | **1. Community Google Doc Tracker** | Unchanged from `"as of Dec 4"` baseline (`5,752` raw UTF-8 chars incl. BOM & CRLF, `0`-char delta; `0` hyperlinks, `0` images, `0` comments in HTML export). Zero Dec 5–6 additions. | `VERIFIED` |
 | **2. Alleged TikTok DM Reply** | Exact primary Reddit comment located (`t1_19ton7bzvrurl`, `2026-12-05T22:12:38Z`, `r/ArcanaAeternum` thread `1yd1fa5`, 4-line text quote by same author `contrib_2` who posted the Google Doc). **Text-only — no screenshot/image attached** (even though `contrib_2` attached an inline image `88 s` earlier). Comment existence is `VERIFIED`; the **underlying alleged TikTok DM reply remains `UNVERIFIED`**. | `VERIFIED` *(comment exists)* / **`UNVERIFIED`** *(alleged DM itself)* |
-| **3. Disavowed `"10 December"` Claim** | Zero verified URLs or handles found across `r/ArcanaAeternum`, recent `r/ARG`, `119` passive `t.me/<handle>` probes (`0` campaign matches; `22` existing are unrelated/pre-campaign), public web indexes, or YouTube searches. Unrelated false positives filtered out. Separate TikTok comment leads ([`2026-12-06_gates-and-transmissions`](../2026-12-06_gates-and-transmissions/README.md)) report a `"knockoff white"` envelope page with a `"December 10th"` date (no time) and a QR to a ~`400`-member Telegram group (no `@handle` identified yet). | `VERIFIED` *(negative scan scope)* / `COMMUNITY-REPORTED` *(TikTok comment descriptions)* |
+| **3. Disavowed `"10 December"` Claim** | Zero verified URLs or handles found across `r/ArcanaAeternum`, recent `r/ARG`, `119` passive `t.me/<handle>` probes (`0` campaign matches; `22` existing are unrelated/pre-campaign), public web indexes, or YouTube searches. Unrelated false positives filtered out. Separate TikTok comment leads ([`Accounts/TikTok-Gates`](../../Accounts/TikTok-Gates/README.md)) report a `"knockoff white"` envelope page with a `"December 10th"` date (no time) and a QR to a ~`400`-member Telegram group (no `@handle` identified yet). | `VERIFIED` *(negative scan scope)* / `COMMUNITY-REPORTED` *(TikTok comment descriptions)* |
 | **4. Missing `7A-15` & `7A-16`** | **Not found** across all `7` archived `r/ArcanaAeternum` posts, `13` comments, `r/ARG` `1yd1od6`, Google Doc tracker (only noted as missing), Wayback CDX (`0` captures), or web indexes. | `VERIFIED` *(absent in audited archives)* |
 | **5. `t.me/aeternumsecret` Delta** | Subscribers rose from **`2,087`** (`17:01Z`) to **`2,344`** (`20:22Z`, **`+257` / `+12.3%`**, ~`+76.7/hr`, `15.03×` vs. `156` on Dec 4). **No Post 4+** (`id=12..45` all `Post not found`). Exact monotonic message IDs via `?embed=1`: `id=1` created **`2026-12-04T06:10:29Z`**; `id=2..8` absent (`7` pre-Post-1 gaps during 33-min setup); **`id=9, 10, 11` strictly consecutive** (proving zero deleted posts or service events between Post 1, Post 2, and Post 3). Paid ⭐ Stars unchanged at **`99`**. | `VERIFIED` |
 | **6. `infra_radar.py --crtsh` + CT** | DNS (`4/228` live, all pre-existing 2024–2025 false positives), RDAP (`76/80` unregistered `404`), DexScreener, and Jupiter (`1` dormant Nov 29 Moonshot mint `EQZn...moon`, `6` holders) unchanged. `crt.sh` returned `HTTP 200 raw=0` on `3/7` patterns and `502`/timeout on `4/7` — **important caveat discovered:** `crt.sh` `%keyword%` without dots produced a false-negative `0` on `%aeternumsociety%` while exact `aeternumsociety.com` returned `80` rows. Secondary **CertSpotter CT API** confirmed `0` issuances on `9` core campaign domains (`12` on positive control `aeternumsociety.com`) before hitting `HTTP 429`. | `VERIFIED` |
@@ -27,7 +27,7 @@
 
 ## Committed Files & SHA-256 Checksums
 
-All files below live in `Evidence/2026-12-06_osint-and-radar/` (excluding `README.md` itself):
+All files below live in `Evidence/OSINT-And-Radar/2026-12-06/` (excluding `README.md` itself):
 
 | File | Bytes | SHA-256 | Contents |
 | --- | ---: | --- | --- |
@@ -97,10 +97,10 @@ All files below live in `Evidence/2026-12-06_osint-and-radar/` (excluding `READM
 
 ### Related Community Media URLs Recovered from `r/ArcanaAeternum` (`VERIFIED` archive links)
 
-- **Cross-referenced in [`2026-12-06_asset-provenance`](../2026-12-06_asset-provenance/README.md):**
+- **Cross-referenced in [`Provenance/Bullet-Clip-And-Pyramid-Art`](../../Provenance/Bullet-Clip-And-Pyramid-Art/README.md):**
   - Post `1yd01ql` (`2026-12-04T21:32:51Z`, *"Latest image"*, citing `aras4rt` / *"Secrets of Giza"*): `https://i.redd.it/8r3amoiv2m5i1.png`
   - Comment `19tmw6rw5euec` (`2026-12-04T22:39:49Z`, second Highlight QR image): `https://i.redd.it/xt0ixektem5i1.png`
-- **Cross-referenced in [`2026-12-06_spectrogram-v2-highrate`](../2026-12-06_spectrogram-v2-highrate/README.md):**
+- **Cross-referenced in [`Spectrograms/v2-Hidden-Text-128k`](../../Spectrograms/v2-Hidden-Text-128k/README.md):**
   - Dec 6 post `1yeds6s` (`2026-12-06T16:16:08Z`, *"Latest Spectrogram"*): `https://i.redd.it/py6xt547sy5i1.png`
   - Dec 6 post `1yedxam` (`2026-12-06T16:22:04Z`, *"2nd Spectrogram"*): `https://i.redd.it/yx54lfb9ty5i1.png` + `[redacted third-party Google Drive link]`
   - Dec 5 spectrogram comment uploads on `1yd1fa5`: `https://i.redd.it/2w02on8ibt5i1.jpeg` (`21:53:40Z`), `https://i.redd.it/qmn5qldmet5i1.jpeg` (`22:11:10Z`)
@@ -122,7 +122,7 @@ All files below live in `Evidence/2026-12-06_osint-and-radar/` (excluding `READM
   - Zero indexed entries for `aeternumsecret` on TGStat, Telemetr, Combot, TLGRM, or Lyzem.
   - Zero indexed X/Twitter, Bluesky, Discord invite, Pastebin, Rentry, Notion, Whop, Linktree, Carrd, Skool, or Beacons pages tied to `aeternumsecret` or a Dec 10 Arcana Aeternum initiation.
   - Passive `yt-dlp --flat-playlist` YouTube searches (`8` queries, `46` results inspected) returned **zero** Arcana Aeternum ARG explainer videos (all hits were unrelated *New World: Aeternum*, *Secret Level*, AI choir tracks, Pavel Kuznetsov's *Arcana Aeternum*, or generic news/music).
-- **Related TikTok comment lead (`COMMUNITY-REPORTED`, documented in [`2026-12-06_gates-and-transmissions`](../2026-12-06_gates-and-transmissions/README.md)):**
+- **Related TikTok comment lead (`COMMUNITY-REPORTED`, documented in [`Accounts/TikTok-Gates`](../../Accounts/TikTok-Gates/README.md)):**
   - Independent TikTok comments on `@initium.aeternum` and `@codex.aeternum` describe a second/knockoff page featuring a **`"white"` envelope** and a **`"December 10th"`** date (no time listed), whose profile reportedly leads via QR code to an unnamed Telegram group of **`~400` members** containing only the date. No specific `@handle`, TikTok video URL, or Telegram invite slug has been captured yet. *(If the group uses a private `t.me/+...` invite link or an arbitrary non-Latin handle, it will not surface via slug enumeration or web search until the TikTok page's QR card is archived.)*
 
 ### Disambiguated False Positives Filtered Out
@@ -153,7 +153,7 @@ Consistent with `Case-File/Hypotheses-And-Precedent.md` (§ Disambiguation):
 
 ### Monotonic Message-ID Audit (`id=1..45` via `?embed=1`, `2026-12-06T20:24:20Z`)
 
-*Baseline note: From [Evidence/2026-12-06_telegram-aeternumsecret/README.md](../2026-12-06_telegram-aeternumsecret/README.md), Post 1–3 view counts (`2,528` / `2,510` / `403`) were captured at `16:54 UTC`; subscriber count (`2,087`) and updated Post 3 reactions (`❤️ 11->13`, `😐 2->3`) were captured at `17:01 UTC`.*
+*Baseline note: From [Evidence/Accounts/Telegram-AeternumSecret/README.md](../../Accounts/Telegram-AeternumSecret/README.md), Post 1–3 view counts (`2,528` / `2,510` / `403`) were captured at `16:54 UTC`; subscriber count (`2,087`) and updated Post 3 reactions (`❤️ 11->13`, `😐 2->3`) were captured at `17:01 UTC`.*
 
 | Msg ID | Role | Exact Posted (UTC) | Views (`16:54Z`) | Views (`20:24Z`) | View Delta | Reactions (`20:24Z` vs. `16:54–17:01Z` baseline) |
 | --- | --- | --- | ---: | ---: | --- | --- |

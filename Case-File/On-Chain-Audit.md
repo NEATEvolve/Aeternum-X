@@ -1,6 +1,6 @@
 # On-Chain Audit — Unofficial `ARCANA` Solana Token
 
-Snapshot verified: **2026-12-06** (Solana mainnet slot `478250758`); delta updated **2026-12-07 (`10:09–10:10 UTC`)** (tx #7 at slot `478448806`; [2026-12-07 OSINT](../Evidence/2026-12-07_core-aeternum-osint/README.md))  
+Snapshot verified: **2026-12-06** (Solana mainnet slot `478250758`); delta updated **2026-12-07 (`10:09–10:10 UTC`)** (tx #7 at slot `478448806`; [2026-12-07 OSINT](../Evidence/OSINT-And-Radar/2026-12-07/README.md))  
 Status: `VERIFIED`
 
 ## Bottom Line
@@ -46,7 +46,7 @@ Queried via `getSignaturesForAddress` against `EQZnKtDjDEjPDm98W7cW11mTojv2tiaW2
 
 ### Transaction #7 Breakdown (`2026-12-07T04:18:43Z`, `VERIFIED`)
 
-After **`6 d 23 h 02 m 01 s`** of dormancy (since tx #6 on `2026-11-30T05:16:42Z`), a single retail holder exited their entire position *(retail signer wallet intentionally omitted per privacy/minimization rules; see [targeted_infra_core_2026-12-07.json](../Evidence/2026-12-07_core-aeternum-osint/targeted_infra_core_2026-12-07.json))*:
+After **`6 d 23 h 02 m 01 s`** of dormancy (since tx #6 on `2026-11-30T05:16:42Z`), a single retail holder exited their entire position *(retail signer wallet intentionally omitted per privacy/minimization rules; see [targeted_infra_core_2026-12-07.json](../Evidence/OSINT-And-Radar/2026-12-07/targeted_infra_core_2026-12-07.json))*:
 - **Tokens sold:** **`881,072.301416 ARCANA`** (`0.0881%` of the 1B supply) returned to the Meteora DBC bonding curve (`EMtgGErzCbYxBPedzmGG6KWEa4dG2SetzsrPxEtsveZi`; vault `993,738,637.881267 -> 994,619,710.182683 ARCANA`), closing the seller's token account (`fee: 62,232` lamports).
 - **USDC flow (`EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v`):** Curve USDC vault moved `31.661184 -> 27.226631 USDC` (**`-4.434553 USDC` gross curve delta**): **`3.444554 USDC` net** to the exiting holder + **`0.989999 USDC`** to the protocol fee account.
 - **Aggregator impact:** Holders **`6 -> 5` (`-1`)**, Jupiter liquidity **`$31.49 -> $27.04` (`-$4.45` / `-14.1%`)**, and DexScreener indexed the unbonded `meteoradbc` pair (`fdv = $5,058.42`, `volume.h24 = $4.45`, `0` buys / `1` sell). This represents a tiny retail exit, not an official launch or accumulation.

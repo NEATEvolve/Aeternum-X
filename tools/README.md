@@ -38,13 +38,13 @@ Extracts uncompressed PCM audio from a TikTok video clip via `ffmpeg` (on `PATH`
 Run from the repository root:
 
 ```powershell
-python tools\extract_spectrogram.py ignored\Download.m4v --out-dir Evidence\2026-12-06_hear-the-wind-spectrogram
+python tools\extract_spectrogram.py ignored\Download.m4v --out-dir Evidence\Spectrograms\v1-Pyramid
 ```
 
 Pass `--subtract-clean <bare_envelope_clip>` to cross-correlate, align, and subtract a clean envelope-SFX clip (such as `Transmission-7A-17.m4v` or `Cruise-Ship.m4v`), outputting `spec_diff_4panel.png` and `spec_pyramid_isolated.png` with the `23.6–26.2 s` paper-slide noise removed:
 
 ```powershell
-python tools\extract_spectrogram.py ignored\Download.m4v --subtract-clean ignored\Transmission-7A-17.m4v --out-dir Evidence\2026-12-06_hear-the-wind-spectrogram
+python tools\extract_spectrogram.py ignored\Download.m4v --subtract-clean ignored\Transmission-7A-17.m4v --out-dir Evidence\Spectrograms\v1-Pyramid
 ```
 
 Python dependencies:

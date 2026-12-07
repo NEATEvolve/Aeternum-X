@@ -1,7 +1,7 @@
 # TikTok Fourth Account (`@core.aeternum`), Active Stories & Four-Video Delta Audit (2026-12-07)
 
 **Capture window:** `2026-12-07T10:06:17Z` – `2026-12-07T10:13:41Z` (plus three user-supplied screenshots captured `~2026-12-07T10:03Z–10:08Z`; all timestamps strictly UTC)  
-**Scope:** Passive audit of newly followed 4th TikTok account **`@core.aeternum`** (`Core.Aeternum`), 4-account network delta against the `2026-12-06T20:22:21Z` baseline ([`2026-12-06_gates-and-transmissions`](../2026-12-06_gates-and-transmissions/README.md)), public active Stories and Repost lists across all 4 accounts, quantitative avatar/emblem matching, full visual + `128 kb/s MP3` zero-SBR spectrogram forensic audit of all **4 new videos** (`3` `@arcana.aeternum` + `1` `@initium.aeternum`; cumulative corpus now **`114` audited videos**), and passive scan of `187` top public comments.  
+**Scope:** Passive audit of newly followed 4th TikTok account **`@core.aeternum`** (`Core.Aeternum`), 4-account network delta against the `2026-12-06T20:22:21Z` baseline ([`Accounts/TikTok-Gates`](../TikTok-Gates/README.md)), public active Stories and Repost lists across all 4 accounts, quantitative avatar/emblem matching, full visual + `128 kb/s MP3` zero-SBR spectrogram forensic audit of all **4 new videos** (`3` `@arcana.aeternum` + `1` `@initium.aeternum`; cumulative corpus now **`114` audited videos**), and passive scan of `187` top public comments.  
 **Access & ethics note:** Passive unauthenticated OSINT only (`HTTP GET` to public profile HTML and unauthenticated public TikTok JSON endpoints plus `yt-dlp 2025.10.22`). **Zero** DMs, comments, signups, payments, CAPTCHA solves, or login-wall bypasses. One transient `yt-dlp` webpage extraction error on `@initium.aeternum` `7716311872667913511` resolved on a single clean retry. Raw `.mp4`/`.mp3`, full story images, HTML captures, and raw JSON dumps remain strictly local inside gitignored `ignored/swarm-core/`.
 
 ---
@@ -50,7 +50,7 @@ All three user-supplied screenshots were inspected visually prior to archiving a
 
 ![Upper crop of @core.aeternum active Story showing Core.Aeternum · 16h ago, gold QR code, and official Aeternum Channel notice](03_core_aeternum_story_qr_header.png)
 
-- **Copyright & OPSEC note:** The bottom third of the raw Story screenshot (`ignored/swarm-core/03_core_aeternum_story_raw.jpg`, `588×1024`, `86,247` bytes, `SHA-256: f2a1012ff14b65d476c2c05df3e8352e3471f8296e17b2c0faea98840a542ccb`) contains the gold-masked crowd / pyramid / 4-coil concentric spiral-mask scene previously community-attributed to uninvolved third-party artist **`@aras4rt`** (*"Secrets of Giza"* — see [`2026-12-06_asset-provenance`](../2026-12-06_asset-provenance/README.md)). Only the **upper `588×720` crop** (`y = 0..719`, stopping strictly above the pyramid apex at `y = 720`, `x = 421–427`; right-column max luminance on row `719` is `10/255`) is committed as [`03_core_aeternum_story_qr_header.png`](03_core_aeternum_story_qr_header.png) (`206,990` bytes, `SHA-256: 8bd23c9fc337bffb304b569c678daa1dcf9f84d294b1d9452b2b971b79eacde5`).
+- **Copyright & OPSEC note:** The bottom third of the raw Story screenshot (`ignored/swarm-core/03_core_aeternum_story_raw.jpg`, `588×1024`, `86,247` bytes, `SHA-256: f2a1012ff14b65d476c2c05df3e8352e3471f8296e17b2c0faea98840a542ccb`) contains the gold-masked crowd / pyramid / 4-coil concentric spiral-mask scene previously community-attributed to uninvolved third-party artist **`@aras4rt`** (*"Secrets of Giza"* — see [`Provenance/Bullet-Clip-And-Pyramid-Art`](../../Provenance/Bullet-Clip-And-Pyramid-Art/README.md)). Only the **upper `588×720` crop** (`y = 0..719`, stopping strictly above the pyramid apex at `y = 720`, `x = 421–427`; right-column max luminance on row `719` is `10/255`) is committed as [`03_core_aeternum_story_qr_header.png`](03_core_aeternum_story_qr_header.png) (`206,990` bytes, `SHA-256: 8bd23c9fc337bffb304b569c678daa1dcf9f84d294b1d9452b2b971b79eacde5`).
 - **Relative age cross-check:** The header label `Core.Aeternum · 16h ago` relative to capture time `~2026-12-07T10:08Z` places the Story upload within `2026-12-06T17:09Z–18:08Z` — directly confirmed by TikTok's public Story API `createTime = 1796579675` (**`2026-12-06T17:54:35Z`**, `16 h 13 m` before `10:08Z`).
 
 ---
@@ -90,7 +90,7 @@ Fetched via single passive `GET https://www.tiktok.com/@<handle>` at **`2026-12-
   - `@core.aeternum` reports `followingCount: 3` (`followingVisibility: 2`, hidden list) and **`friendCount: 1`** — mathematically consistent with following all three gates listed in its bio (`@Arcana.Aeternum`, `@Initium.Aeternum`, `@Codex.Aeternum`) while holding a mutual edge **only with `@arcana.aeternum`**.
 - **Key anomaly — `@core.aeternum`'s `1.9426` likes-to-follower ratio & `0` videos (`VERIFIED` metrics; cause `UNVERIFIED`):**
   - While the three original gates display `3.60–5.59` likes per follower (typical of viral 3D-clip repost funnels), `@core.aeternum` holds `32,380` followers with only `62,903` retained lifetime hearts (`1.9426` ratio) and `0` public videos (`yt-dlp --flat-playlist` returned `0` entries). Combined with its `2026-11-04T12:25:33Z` creation date (`18 d` before `@arcana.aeternum`), `2026-12-06T17:49:20Z–17:49:44Z` rename timestamps, and bio text `"The page is officially owned by the Aeternum now."`, the metadata confirms this is a **32-day-old pre-existing account repurposed/rebranded on Dec 6**. Note that its avatar lives in TikTok's **`tos-useast8-avt-0068-tx2`** US bucket (same bucket as `@arcana.aeternum`), indicating either the account was already US-homed or its new avatar was uploaded into that shard.
-- **Prior Dec 6 copycat probe audit (`VERIFIED`):** Checking all `51` handles (`39` not-found + `12` pre-campaign) in [`copycat_probe_2026-12-06.json`](../2026-12-06_gates-and-transmissions/copycat_probe_2026-12-06.json) confirms **`@core.aeternum` was NOT checked** (`0` entries contain `"core"`).
+- **Prior Dec 6 copycat probe audit (`VERIFIED`):** Checking all `51` handles (`39` not-found + `12` pre-campaign) in [`copycat_probe_2026-12-06.json`](../TikTok-Gates/copycat_probe_2026-12-06.json) confirms **`@core.aeternum` was NOT checked** (`0` entries contain `"core"`).
 
 ### Synchronized Rebrand & Activity Timeline (`2026-12-06` – `2026-12-07`, `VERIFIED` UTC)
 
@@ -151,7 +151,7 @@ Passive unauthenticated `GET https://www.tiktok.com/api/story/item_list/?aid=198
   3. `ignored/swarm-core/core.aeternum_story0_img0.jpg` (`1440×2560`)
   4. `ignored/swarm-core/arcana.aeternum_story0_img0.jpg` (`1080×1920`)
   5. `ignored/swarm-core/initium.aeternum_story0_img0.jpg` (`720×1280`)
-  6. `Evidence/2026-12-06_three-video-comparison/t17_qr_card_35s.png` (`576×1024`, monospace video outro card)
+  6. `Evidence/Transmissions/7A-17/t17_qr_card_35s.png` (`576×1024`, monospace video outro card)
   7. `ignored/swarm-provenance/reddit_1yd01ql_qr_highlight.png` (`1179×2556`, archived Dec 4 `JOIN` Highlight screenshot `xt0ixektem5i1.png`; card NCC vs. `@core` API = **`0.958451`**)
 - **Shared copywriting fingerprints (`VERIFIED`):** Every Story graphic and `t17_qr_card_35s.png` share the exact same wording — including the **missing Oxford comma** after `announcements` (`"for Society transmissions, announcements and upcoming events."`) and the **missing trailing period** after `channel` (`"All official communications originate from this channel"`). Typography differs only between the Story/Highlight template (serif headline & body, gold double border, no laurel emblem, bottom pyramid scene) and the `t17_qr_card_35s.png` video outro (uppercase monospace headline, single thin border, laurel emblem under spotlight, no bottom pyramid scene).
 - **Note on EXIF parity (`VERIFIED`):** Both `@core.aeternum` (`1440×2560`) and `@arcana.aeternum` (`1080×1920`) Story JPEGs carry the same minimal Exif sub-IFD structure (`ExifOffset: 26`, `ColorSpace: 1`, `ExifImageWidth`, `ExifImageHeight`), whereas `@initium.aeternum` (`720×1280`) has no EXIF tags.
@@ -231,7 +231,7 @@ Scanned **`187` top public comments** passively across `7` videos (`@arcana` `77
 - **`0` mentions** of `@core.aeternum`, `"10 December"`, `"knockoff white"`, `7A-15`, or `7A-16`. *(Note: `@core.aeternum` itself has `0` videos and `0` comments on its active Story.)*
 - Selected anonymized community remarks (`COMMUNITY-REPORTED`):
   - `@arcana` `7716317328329182494` (`2026-12-06T23:20:36Z`, `4` likes): *"Spectral message in the end"* — note our `128 kb/s MP3` audit above verifies this upload contains **no** audio spectrogram (it carries visual `[TRANSMISSION // 7A-15]` with bare SFX).
-  - `@arcana` `7716235378859969823` (`2026-12-06T18:38:47Z`, `14` likes): independently noticed the lower two lines of Spectrogram v2 (*"the last two lines are 'vanishes when the subject is authority' anyone got any ideas on what the top says"* — matching the `32 kb/s` HE-AACv2 SBR cutoff explained in [`2026-12-06_spectrogram-v2-highrate`](../2026-12-06_spectrogram-v2-highrate/README.md)).
+  - `@arcana` `7716235378859969823` (`2026-12-06T18:38:47Z`, `14` likes): independently noticed the lower two lines of Spectrogram v2 (*"the last two lines are 'vanishes when the subject is authority' anyone got any ideas on what the top says"* — matching the `32 kb/s` HE-AACv2 SBR cutoff explained in [`Spectrograms/v2-Hidden-Text-128k`](../../Spectrograms/v2-Hidden-Text-128k/README.md)).
 
 ---
 
@@ -240,7 +240,7 @@ Scanned **`187` top public comments** passively across `7` videos (`@arcana` `77
 - **PNG metadata hygiene:** All `6` committed `.png` assets were parsed and verified to contain strictly critical chunks **`['IDAT', 'IEND', 'IHDR']`** with valid CRC-32 checksums and `0` trailing bytes.
 - **Media hygiene:** All `.mp4`, `.mp3`, raw `.jpg`, raw `.png` backups, HTML pages, and raw API JSON responses stay strictly inside gitignored `ignored/swarm-core/`.
 
-### Committed Files (`Evidence/2026-12-07_core-aeternum/`, `7` hashed assets + this `README.md`)
+### Committed Files (`Evidence/Accounts/Core-Aeternum/`, `7` hashed assets + this `README.md`)
 
 | File | Dimensions | Bytes | SHA-256 | Notes |
 | --- | --- | ---: | --- | --- |
