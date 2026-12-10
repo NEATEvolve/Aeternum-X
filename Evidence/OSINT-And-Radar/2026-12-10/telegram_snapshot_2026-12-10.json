@@ -1,0 +1,267 @@
+{
+  "preview_checked_utc": "2026-12-10T14:05:29Z",
+  "card_fetch_utc": "2026-12-10T14:05:30Z",
+  "embed_probe_start_utc": "2026-12-10T14:05:31Z",
+  "embed_probe_end_utc": "2026-12-10T14:06:13Z",
+  "channel_handle": "aeternumsecret",
+  "channel_display_name": "Aeternum Secret",
+  "display_name_changed_vs_dec7": false,
+  "channel_numeric_id": 5756838303,
+  "preview_feed_url": "https://t.me/s/aeternumsecret",
+  "preview_feed_http_status": 302,
+  "preview_feed_redirect_location": "https://t.me/aeternumsecret",
+  "channel_description": "This channel serves as the official source for announcements, Society updates, and information regarding upcoming events.\n\nAll official notices, invitations, event schedules, and important communications will be published here first.",
+  "description_changed_vs_dec7": false,
+  "avatar_check": {
+    "visual_description": "Solid gold triangular pyramid surrounded by symmetrical gold laurel wreath on pure black background.",
+    "byte_identical_to_dec7": true,
+    "cdn_host": "cdn5.telesco.pe",
+    "raw_file": "telegram_avatar_raw.jpg",
+    "raw_bytes": 14051,
+    "raw_sha256": "a101b2c0612ce3a3887ea5f79e1e4abe0e9a697ead5bb1cfecb93e48cf358163",
+    "signed_url_note": "Rotating signed telesco.pe og:image URL excluded per OPSEC policy."
+  },
+  "subscribers": {
+    "dec4_afternoon_community_reported": 156,
+    "dec6_1701z_verified": 2087,
+    "dec6_2022z_verified": 2344,
+    "dec7_1008z_verified_baseline": 2972,
+    "dec10_1405z_verified_current": 5540,
+    "raw_display_string": "5 540 subscribers",
+    "delta_vs_dec7_1008z": 2568,
+    "pct_change_vs_dec7_1008z": 86.4,
+    "elapsed_hours_vs_dec7_1008z": 75.95,
+    "avg_subs_per_hour_since_dec7_1008z": 33.8,
+    "delta_vs_dec6_2022z": 3196,
+    "growth_multiple_vs_dec6_2022z": 2.36,
+    "growth_multiple_vs_dec4": 35.51
+  },
+  "paid_stars": {
+    "dec6_2024z_total": 99,
+    "dec7_1008z_baseline_total": 113,
+    "dec10_1405z_total": 115,
+    "delta_vs_dec7_1008z": 2,
+    "pct_change_vs_dec7_1008z": 1.8,
+    "per_post_breakdown": {
+      "post_1_id_9": {
+        "dec6_2024z": 52,
+        "dec7_1008z": 55,
+        "dec10_1405z": 55,
+        "delta_vs_dec7": 0
+      },
+      "post_2_id_10": {
+        "dec6_2024z": 36,
+        "dec7_1008z": 46,
+        "dec10_1405z": 47,
+        "delta_vs_dec7": 1
+      },
+      "post_3_id_11": {
+        "dec6_2024z": 11,
+        "dec7_1008z": 12,
+        "dec10_1405z": 13,
+        "delta_vs_dec7": 1
+      }
+    }
+  },
+  "message_id_range_probed": "1..60",
+  "probe_error_count": 0,
+  "existing_message_ids": [
+    1,
+    9,
+    10,
+    11
+  ],
+  "absent_message_ids_pre_post1": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "absent_message_ids_post3_to_60": [
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60
+  ],
+  "post_4_or_higher_detected": false,
+  "card_raw_file": "telegram_aeternumsecret_raw.html",
+  "card_raw_bytes": 11679,
+  "card_raw_sha256": "8f83250fc478888664392856a20ae5f12aa06780d22d122a11cb1697ea1744e1",
+  "continuity_findings": [
+    "No Post 4+ published as of 2026-12-10T14:06:13Z (all 49 IDs 12..60 return 'Post not found', 0 HTTP errors). No Dec 10 notice, no @core.aeternum announcement, and no early Representative update posted on Telegram.",
+    "Channel display name ('Aeternum Secret'), numeric ID (5756838303), description text, and avatar JPEG (14,051 B, SHA-256 a101b2c0...358163) are unchanged verbatim vs. Dec 7.",
+    "Subscribers grew 2,972 -> 5,540 (+2,568 / +86.4% over 75.95 h, avg +33.8 subs/hr; 35.51x vs. Dec 4).",
+    "Paid Telegram Star reactions rose modestly from 113 -> 115 (+2: Post 1 +0, Post 2 +1, Post 3 +1).",
+    "Post 3 (id=11) views surged 1.95K -> 5.7K (~2.92x); Post 1 3.6K -> 7.13K; Post 2 3.61K -> 7.31K (no edit badge in ?embed=1)."
+  ],
+  "posts": [
+    {
+      "message_id": 1,
+      "embed_url": "https://t.me/aeternumsecret/1?embed=1",
+      "fetched_utc": "2026-12-10T14:05:31Z",
+      "posted_utc": "2026-12-04T06:10:29Z",
+      "embed_body_label": "Please open Telegram to view this post",
+      "views_display": null,
+      "has_edited_badge_in_embed": false,
+      "reactions": {},
+      "raw_file": "tg_embed_1.html",
+      "raw_bytes": 14416,
+      "raw_sha256": "a8dd6c80f07c339b29fac72a59376ee9e150ffd3a50cef4c154f7a68a18e79c4",
+      "role": "channel_created_service_event"
+    },
+    {
+      "message_id": 9,
+      "embed_url": "https://t.me/aeternumsecret/9?embed=1",
+      "fetched_utc": "2026-12-10T14:05:37Z",
+      "posted_utc": "2026-12-04T06:43:39Z",
+      "embed_body_label": "Please open Telegram to view this post",
+      "views_display": "7.13K",
+      "has_edited_badge_in_embed": false,
+      "reactions": {
+        "stars_paid": 55,
+        "fire": 207,
+        "thumbs_up": 107,
+        "heart": 79,
+        "moai": 32
+      },
+      "raw_file": "tg_embed_9.html",
+      "raw_bytes": 15237,
+      "raw_sha256": "bad1ac6dc8f9011ad399838ccf3964fa7998f063c84e86f843f839de5f541d55",
+      "visible_post_number": 1,
+      "baseline_dec7_1008z_views_display": "3.6K",
+      "baseline_dec7_1008z_reactions": {
+        "stars_paid": 55,
+        "fire": 145,
+        "heart": 66,
+        "thumbs_up": 50,
+        "moai": 19
+      },
+      "reaction_deltas_vs_dec7_1008z": {
+        "fire": 62,
+        "heart": 13,
+        "moai": 13,
+        "stars_paid": 0,
+        "thumbs_up": 57
+      }
+    },
+    {
+      "message_id": 10,
+      "embed_url": "https://t.me/aeternumsecret/10?embed=1",
+      "fetched_utc": "2026-12-10T14:05:37Z",
+      "posted_utc": "2026-12-04T09:50:26Z",
+      "embed_body_label": "Please open Telegram to view this post",
+      "views_display": "7.31K",
+      "has_edited_badge_in_embed": false,
+      "reactions": {
+        "stars_paid": 47,
+        "thumbs_up": 389,
+        "heart": 90,
+        "fire": 51,
+        "moai": 29
+      },
+      "raw_file": "tg_embed_10.html",
+      "raw_bytes": 15244,
+      "raw_sha256": "ad42ff67e03f04f4e45bc5ff8d98f215a039068d3542d2213fa165e84d45438b",
+      "visible_post_number": 2,
+      "baseline_dec7_1008z_views_display": "3.61K",
+      "baseline_dec7_1008z_reactions": {
+        "stars_paid": 46,
+        "thumbs_up": 299,
+        "heart": 68,
+        "fire": 45,
+        "moai": 20
+      },
+      "reaction_deltas_vs_dec7_1008z": {
+        "fire": 6,
+        "heart": 22,
+        "moai": 9,
+        "stars_paid": 1,
+        "thumbs_up": 90
+      },
+      "edit_check_note": "No edit badge or timestamp shift observed in public ?embed=1 HTML (2026-12-04T09:50:26Z, exact 15,244 B size; line diff vs. Dec 7 reflects only rotating CDN avatar URL, views, reaction counts, and HTML gen-time comment). Caveat: content-protection still restricts web embed body text to 'Please open Telegram to view this post'."
+    },
+    {
+      "message_id": 11,
+      "embed_url": "https://t.me/aeternumsecret/11?embed=1",
+      "fetched_utc": "2026-12-10T14:05:38Z",
+      "posted_utc": "2026-12-06T16:15:49Z",
+      "embed_body_label": "Please open Telegram to view this post",
+      "views_display": "5.7K",
+      "has_edited_badge_in_embed": false,
+      "reactions": {
+        "stars_paid": 13,
+        "thumbs_up": 484,
+        "heart": 92,
+        "fire": 26,
+        "neutral": 26
+      },
+      "raw_file": "tg_embed_11.html",
+      "raw_bytes": 15243,
+      "raw_sha256": "55f02b18fb7185d790b83e258875b4e6626086f2ff2ccb9e3e868fe217963128",
+      "visible_post_number": 3,
+      "baseline_dec7_1008z_views_display": "1.95K",
+      "baseline_dec7_1008z_reactions": {
+        "stars_paid": 12,
+        "thumbs_up": 219,
+        "heart": 47,
+        "fire": 11,
+        "neutral": 11
+      },
+      "reaction_deltas_vs_dec7_1008z": {
+        "fire": 15,
+        "heart": 45,
+        "neutral": 15,
+        "stars_paid": 1,
+        "thumbs_up": 265
+      }
+    }
+  ]
+}

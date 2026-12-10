@@ -1,0 +1,1355 @@
+{
+  "checked_utc_window": "2026-12-10T14:06:14Z to 2026-12-10T14:06:42Z",
+  "baseline_reference_utc": "2026-12-07T10:06:17Z to 2026-12-07T10:13:41Z",
+  "network_totals_dec10": {
+    "combined_4_accounts_followers": 92203,
+    "original_3_gates_followers": 59857,
+    "combined_4_accounts_hearts": 398725,
+    "live_videos_flat_playlist_sum": 152,
+    "live_videos_statsV2_sum": 153,
+    "new_uploads_since_dec7_1013z_total": 39
+  },
+  "follow_graph_status": {
+    "mutual_4_way_clique_achieved": false,
+    "summary": "Unchanged since Dec 7: @arcana.aeternum (3/3) and @core.aeternum (3 following, 1 friend) remain mutually linked, while @initium.aeternum (2/2) and @codex.aeternum (2/2) still have NOT followed @core.aeternum back."
+  },
+  "deleted_video_check": {
+    "account": "@arcana.aeternum",
+    "video_id": "7716303154966498590",
+    "prior_upload_utc": "2026-12-06T21:17:25Z",
+    "prior_caption": "Accept and you shall seek the unseen.",
+    "prior_role": "4th Era-3 Spectrogram v2 upload (archived locally on Dec 7)",
+    "dec10_http_status": 200,
+    "dec10_webapp_video_detail_statusCode": 10204,
+    "dec10_webapp_video_detail_statusMsg": "status_deleted",
+    "raw_file": "arcana_removed_7716303154966498590.html",
+    "raw_bytes": 385187,
+    "raw_sha256": "d20911ce5fce74a25cc79beeca0a876504948b1bb9b83e6942e135b50d4800bb"
+  },
+  "accounts": {
+    "arcana.aeternum": {
+      "fetched_utc": "2026-12-10T14:06:14Z",
+      "uid": "7711064258562081805",
+      "uniqueId": "arcana.aeternum",
+      "nickname": "Arcana.Aeternum",
+      "signature": "New Order: 1 January\nNo Crypto. No Course. This is not a GAME.\nThose who remain will do so by choice. Those who enter will do so with intent. \nThe ORDER begins.",
+      "bio_changed_vs_dec7": false,
+      "bio_dec7_baseline": "New Order: 1 January\nNo Crypto. No Course. This is not a GAME.\nThose who remain will do so by choice. Those who enter will do so with intent. \nThe ORDER begins.",
+      "bioLink": null,
+      "verified": false,
+      "privateAccount": false,
+      "followingVisibility": 1,
+      "snowflake_utc": "2026-11-22T18:27:34Z",
+      "createTime_utc": "2026-11-22T18:27:45Z",
+      "nickNameModifyTime_utc": "2026-11-22T18:28:18Z",
+      "uniqueIdModifyTime_utc": null,
+      "avatar_bucket": "tos-useast8-avt-0068-tx2",
+      "UserStoryStatus": 0,
+      "statsV2_dec10": {
+        "followerCount": 23073,
+        "followingCount": 3,
+        "friendCount": 3,
+        "heartCount": 118850,
+        "videoCount": 62,
+        "likes_per_follower": 5.151
+      },
+      "deltas_vs_dec7_1006z": {
+        "followerCount_delta": 1818,
+        "followerCount_pct": 8.55,
+        "followingCount_delta": 0,
+        "friendCount_delta": 0,
+        "heartCount_delta": 9741,
+        "videoCount_delta": 13,
+        "reposts_delta": 1
+      },
+      "story_api": {
+        "items_count": 0,
+        "items": [],
+        "image_verification": null
+      },
+      "reposts_api": {
+        "hasMore": false,
+        "items_count": 1,
+        "items": [
+          {
+            "id": "7717033592127507715",
+            "author": "codex.aeternum",
+            "createTime_utc": "2026-12-08T20:31:45Z",
+            "desc": "Now or never."
+          }
+        ]
+      },
+      "catalog_diff_vs_dec7": {
+        "dec7_count": 49,
+        "dec10_flat_count": 62,
+        "removed_ids": [
+          "7716303154966498590"
+        ],
+        "added_ids": [
+          "7716548426166521119",
+          "7716593357782306079",
+          "7716624047869578527",
+          "7716655672699424014",
+          "7716674889645640974",
+          "7716714693032725791",
+          "7716950907560283422",
+          "7717025655593962765",
+          "7717189405349350686",
+          "7717338514794351902",
+          "7717385486313999646",
+          "7717404522032762143",
+          "7717440414684302623",
+          "7717665049883479326"
+        ]
+      },
+      "new_uploads_since_2026_12_07_1013z": [
+        {
+          "id": "7717665049883479326",
+          "url": "https://www.tiktok.com/@arcana.aeternum/video/7717665049883479326",
+          "timestamp": 1796908932,
+          "upload_utc": "2026-12-10T13:22:12Z",
+          "title": "Accept or Regret.",
+          "description": "Accept or Regret.",
+          "duration": 29,
+          "view_count": 467,
+          "like_count": 57,
+          "comment_count": 5,
+          "repost_count": 1
+        },
+        {
+          "id": "7717440414684302623",
+          "url": "https://www.tiktok.com/@arcana.aeternum/video/7717440414684302623",
+          "timestamp": 1796856637,
+          "upload_utc": "2026-12-09T22:50:37Z",
+          "title": "Its now or never. Do not get left behind.",
+          "description": "Its now or never. Do not get left behind.",
+          "duration": 29,
+          "view_count": 940,
+          "like_count": 47,
+          "comment_count": 10,
+          "repost_count": 6
+        },
+        {
+          "id": "7717404522032762143",
+          "url": "https://www.tiktok.com/@arcana.aeternum/video/7717404522032762143",
+          "timestamp": 1796848274,
+          "upload_utc": "2026-12-09T20:31:14Z",
+          "title": "Accept or Regret.",
+          "description": "Accept or Regret.",
+          "duration": 29,
+          "view_count": 808,
+          "like_count": 38,
+          "comment_count": 10,
+          "repost_count": 1
+        },
+        {
+          "id": "7717385486313999646",
+          "url": "https://www.tiktok.com/@arcana.aeternum/video/7717385486313999646",
+          "timestamp": 1796843842,
+          "upload_utc": "2026-12-09T19:17:22Z",
+          "title": "Accept or Regret.",
+          "description": "Accept or Regret.",
+          "duration": 29,
+          "view_count": 676,
+          "like_count": 56,
+          "comment_count": 17,
+          "repost_count": 1
+        },
+        {
+          "id": "7717338514794351902",
+          "url": "https://www.tiktok.com/@arcana.aeternum/video/7717338514794351902",
+          "timestamp": 1796832909,
+          "upload_utc": "2026-12-09T16:15:09Z",
+          "title": "Accept or get left behind.",
+          "description": "Accept or get left behind.",
+          "duration": 29,
+          "view_count": 418,
+          "like_count": 29,
+          "comment_count": 5,
+          "repost_count": 0
+        },
+        {
+          "id": "7717189405349350686",
+          "url": "https://www.tiktok.com/@arcana.aeternum/video/7717189405349350686",
+          "timestamp": 1796798190,
+          "upload_utc": "2026-12-09T06:36:30Z",
+          "title": "Accept or Regret.",
+          "description": "Accept or Regret.",
+          "duration": 29,
+          "view_count": 1141,
+          "like_count": 76,
+          "comment_count": 14,
+          "repost_count": 2
+        },
+        {
+          "id": "7717025655593962765",
+          "url": "https://www.tiktok.com/@arcana.aeternum/video/7717025655593962765",
+          "timestamp": 1796760062,
+          "upload_utc": "2026-12-08T20:01:02Z",
+          "title": "Accept or Regret. ",
+          "description": "Accept or Regret. ",
+          "duration": 29,
+          "view_count": 963,
+          "like_count": 40,
+          "comment_count": 12,
+          "repost_count": 1
+        },
+        {
+          "id": "7716950907560283422",
+          "url": "https://www.tiktok.com/@arcana.aeternum/video/7716950907560283422",
+          "timestamp": 1796742661,
+          "upload_utc": "2026-12-08T15:11:01Z",
+          "title": "Accept or regret. Follow and check highlight to join and accept.",
+          "description": "Accept or regret. Follow and check highlight to join and accept.",
+          "duration": 28,
+          "view_count": 1121,
+          "like_count": 50,
+          "comment_count": 15,
+          "repost_count": 2
+        },
+        {
+          "id": "7716714693032725791",
+          "url": "https://www.tiktok.com/@arcana.aeternum/video/7716714693032725791",
+          "timestamp": 1796687665,
+          "upload_utc": "2026-12-07T23:54:25Z",
+          "title": "Accept or Regret.",
+          "description": "Accept or Regret.",
+          "duration": 28,
+          "view_count": 7633,
+          "like_count": 352,
+          "comment_count": 66,
+          "repost_count": 20
+        },
+        {
+          "id": "7716674889645640974",
+          "url": "https://www.tiktok.com/@arcana.aeternum/video/7716674889645640974",
+          "timestamp": 1796678412,
+          "upload_utc": "2026-12-07T21:20:12Z",
+          "title": "Accept or Regret.",
+          "description": "Accept or Regret.",
+          "duration": 26,
+          "view_count": 1189,
+          "like_count": 37,
+          "comment_count": 12,
+          "repost_count": 3
+        },
+        {
+          "id": "7716655672699424014",
+          "url": "https://www.tiktok.com/@arcana.aeternum/video/7716655672699424014",
+          "timestamp": 1796673927,
+          "upload_utc": "2026-12-07T20:05:27Z",
+          "title": "Accept or Regret.",
+          "description": "Accept or Regret.",
+          "duration": 27,
+          "view_count": 823,
+          "like_count": 20,
+          "comment_count": 2,
+          "repost_count": 0
+        },
+        {
+          "id": "7716624047869578527",
+          "url": "https://www.tiktok.com/@arcana.aeternum/video/7716624047869578527",
+          "timestamp": 1796666577,
+          "upload_utc": "2026-12-07T18:02:57Z",
+          "title": "Accept or Regret.",
+          "description": "Accept or Regret.",
+          "duration": 29,
+          "view_count": 935,
+          "like_count": 37,
+          "comment_count": 5,
+          "repost_count": 1
+        },
+        {
+          "id": "7716593357782306079",
+          "url": "https://www.tiktok.com/@arcana.aeternum/video/7716593357782306079",
+          "timestamp": 1796659423,
+          "upload_utc": "2026-12-07T16:03:43Z",
+          "title": "Accept or Regret.",
+          "description": "Accept or Regret.",
+          "duration": 29,
+          "view_count": 4568,
+          "like_count": 340,
+          "comment_count": 61,
+          "repost_count": 23
+        },
+        {
+          "id": "7716548426166521119",
+          "url": "https://www.tiktok.com/@arcana.aeternum/video/7716548426166521119",
+          "timestamp": 1796648966,
+          "upload_utc": "2026-12-07T13:09:26Z",
+          "title": "Accept or Regret.",
+          "description": "Accept or Regret.",
+          "duration": 29,
+          "view_count": 2417,
+          "like_count": 167,
+          "comment_count": 41,
+          "repost_count": 7
+        }
+      ],
+      "raw_captures": {
+        "profile_html": {
+          "file": "arcana.aeternum_profile.html",
+          "bytes": 382970,
+          "sha256": "3b6ee4a18196c1a63543bc3f2b26ef5100393cd83d9454849626eccbda994c0c"
+        },
+        "story_json": {
+          "file": "arcana.aeternum_story.json",
+          "bytes": 333,
+          "sha256": "05e9ae005c1275351d95fe9d10e8af10ca5a451dd8edd5648e3dbe2100c14925"
+        },
+        "reposts_json": {
+          "file": "arcana.aeternum_reposts.json",
+          "bytes": 26050,
+          "sha256": "b62aac7f4d884f4b91c557a7d4d299cd8f50d6ad322b87811683965cf41ffc4a"
+        },
+        "flat_jsonl": {
+          "file": "arcana.aeternum_flat.jsonl",
+          "bytes": 183903,
+          "sha256": "a7c5042c5e3d150bddb62584bd8397fbd9da5d12656178045871318202c7bc6a"
+        }
+      }
+    },
+    "initium.aeternum": {
+      "fetched_utc": "2026-12-10T14:06:22Z",
+      "uid": "7666949009932157985",
+      "uniqueId": "initium.aeternum",
+      "nickname": "Initium.Aeternum",
+      "signature": "",
+      "bio_changed_vs_dec7": false,
+      "bio_dec7_baseline": "",
+      "bioLink": null,
+      "verified": false,
+      "privateAccount": false,
+      "followingVisibility": 1,
+      "snowflake_utc": "2026-07-26T21:17:52Z",
+      "createTime_utc": "2026-11-28T19:50:21Z",
+      "nickNameModifyTime_utc": "2026-11-28T19:50:56Z",
+      "uniqueIdModifyTime_utc": "2026-11-28T19:50:54Z",
+      "avatar_bucket": "tos-maliva-avt-0068",
+      "UserStoryStatus": 1,
+      "statsV2_dec10": {
+        "followerCount": 30759,
+        "followingCount": 2,
+        "friendCount": 2,
+        "heartCount": 195368,
+        "videoCount": 52,
+        "likes_per_follower": 6.3516
+      },
+      "deltas_vs_dec7_1006z": {
+        "followerCount_delta": 12660,
+        "followerCount_pct": 69.95,
+        "followingCount_delta": 0,
+        "friendCount_delta": 0,
+        "heartCount_delta": 94135,
+        "videoCount_delta": 15,
+        "reposts_delta": 0
+      },
+      "story_api": {
+        "items_count": 1,
+        "items": [
+          {
+            "id": "7717392344181509415",
+            "createTime": 1796845435,
+            "createTime_utc": "2026-12-09T19:43:55Z",
+            "desc": "",
+            "statsV2": {
+              "collectCount": "0",
+              "commentCount": "0",
+              "diggCount": "37",
+              "playCount": "6634",
+              "repostCount": "0",
+              "shareCount": "2"
+            },
+            "music_title": "الصوت الأصلي",
+            "music_author": "شِّـين"
+          }
+        ],
+        "image_verification": {
+          "raw_file": "initium.aeternum_story0_img0.jpg",
+          "bytes": 294384,
+          "sha256": "5f9b524a52bed3c719a4ab8d3c73a4809792d52e41a41fc4c1aac1df4386014e",
+          "dimensions": "720x1280",
+          "byte_identical_to_dec6_initium_story": true,
+          "decoded_qr_url": "https://t.me/aeternumsecret",
+          "qr_module_matrix_shape": "33x33",
+          "qr_module_matrix_sha256": "3b2611bf4a0be5b55d248eed2c136e91c5d1bc978bda009bda0ae01c076c7316",
+          "matches_dec6_qr_matrix": true
+        }
+      },
+      "reposts_api": {
+        "hasMore": false,
+        "items_count": 0,
+        "items": []
+      },
+      "catalog_diff_vs_dec7": {
+        "dec7_count": 37,
+        "dec10_flat_count": 51,
+        "removed_ids": [],
+        "added_ids": [
+          "7716512419903720737",
+          "7716562364052639009",
+          "7716639958391541031",
+          "7716670340641983777",
+          "7716882756826893607",
+          "7716935431367167271",
+          "7716957058184138023",
+          "7717016555208346913",
+          "7717260091665157409",
+          "7717299567678491943",
+          "7717354667063217441",
+          "7717391733511752999",
+          "7717636199313198369",
+          "7717662275699625255"
+        ]
+      },
+      "new_uploads_since_2026_12_07_1013z": [
+        {
+          "id": "7717662275699625255",
+          "url": "https://www.tiktok.com/@initium.aeternum/video/7717662275699625255",
+          "timestamp": 1796908296,
+          "upload_utc": "2026-12-10T13:11:36Z",
+          "title": "Accept or Regret.",
+          "description": "Accept or Regret.",
+          "duration": 25,
+          "view_count": 1010,
+          "like_count": 55,
+          "comment_count": 8,
+          "repost_count": 1
+        },
+        {
+          "id": "7717636199313198369",
+          "url": "https://www.tiktok.com/@initium.aeternum/video/7717636199313198369",
+          "timestamp": 1796902226,
+          "upload_utc": "2026-12-10T11:30:26Z",
+          "title": "Accept or Regret.",
+          "description": "Accept or Regret.",
+          "duration": 25,
+          "view_count": 1957,
+          "like_count": 91,
+          "comment_count": 20,
+          "repost_count": 7
+        },
+        {
+          "id": "7717391733511752999",
+          "url": "https://www.tiktok.com/@initium.aeternum/video/7717391733511752999",
+          "timestamp": 1796845292,
+          "upload_utc": "2026-12-09T19:41:32Z",
+          "title": "Accept or Regret.",
+          "description": "Accept or Regret.",
+          "duration": 25,
+          "view_count": 312000,
+          "like_count": 18600,
+          "comment_count": 713,
+          "repost_count": 976
+        },
+        {
+          "id": "7717354667063217441",
+          "url": "https://www.tiktok.com/@initium.aeternum/video/7717354667063217441",
+          "timestamp": 1796836663,
+          "upload_utc": "2026-12-09T17:17:43Z",
+          "title": "Accept or Regret.",
+          "description": "Accept or Regret.",
+          "duration": 26,
+          "view_count": 5273,
+          "like_count": 104,
+          "comment_count": 27,
+          "repost_count": 2
+        },
+        {
+          "id": "7717299567678491943",
+          "url": "https://www.tiktok.com/@initium.aeternum/video/7717299567678491943",
+          "timestamp": 1796823832,
+          "upload_utc": "2026-12-09T13:43:52Z",
+          "title": "Accept or Regret.",
+          "description": "Accept or Regret.",
+          "duration": 26,
+          "view_count": 8284,
+          "like_count": 277,
+          "comment_count": 34,
+          "repost_count": 8
+        },
+        {
+          "id": "7717260091665157409",
+          "url": "https://www.tiktok.com/@initium.aeternum/video/7717260091665157409",
+          "timestamp": 1796814644,
+          "upload_utc": "2026-12-09T11:10:44Z",
+          "title": "Accept or Regret.",
+          "description": "Accept or Regret.",
+          "duration": 26,
+          "view_count": 2349,
+          "like_count": 162,
+          "comment_count": 37,
+          "repost_count": 4
+        },
+        {
+          "id": "7717016555208346913",
+          "url": "https://www.tiktok.com/@initium.aeternum/video/7717016555208346913",
+          "timestamp": 1796757938,
+          "upload_utc": "2026-12-08T19:25:38Z",
+          "title": "Accept or Regret.",
+          "description": "Accept or Regret.",
+          "duration": 26,
+          "view_count": 7830,
+          "like_count": 222,
+          "comment_count": 39,
+          "repost_count": 21
+        },
+        {
+          "id": "7716957058184138023",
+          "url": "https://www.tiktok.com/@initium.aeternum/video/7716957058184138023",
+          "timestamp": 1796744089,
+          "upload_utc": "2026-12-08T15:34:49Z",
+          "title": "Accept or Regret.",
+          "description": "Accept or Regret.",
+          "duration": 26,
+          "view_count": 368500,
+          "like_count": 25300,
+          "comment_count": 842,
+          "repost_count": 1656
+        },
+        {
+          "id": "7716935431367167271",
+          "url": "https://www.tiktok.com/@initium.aeternum/video/7716935431367167271",
+          "timestamp": 1796739052,
+          "upload_utc": "2026-12-08T14:10:52Z",
+          "title": "Accept or Regret.",
+          "description": "Accept or Regret.",
+          "duration": 26,
+          "view_count": 7351,
+          "like_count": 130,
+          "comment_count": 17,
+          "repost_count": 13
+        },
+        {
+          "id": "7716882756826893607",
+          "url": "https://www.tiktok.com/@initium.aeternum/video/7716882756826893607",
+          "timestamp": 1796726794,
+          "upload_utc": "2026-12-08T10:46:34Z",
+          "title": "Accept or Regret.",
+          "description": "Accept or Regret.",
+          "duration": 26,
+          "view_count": 3444,
+          "like_count": 111,
+          "comment_count": 24,
+          "repost_count": 5
+        },
+        {
+          "id": "7716670340641983777",
+          "url": "https://www.tiktok.com/@initium.aeternum/video/7716670340641983777",
+          "timestamp": 1796677327,
+          "upload_utc": "2026-12-07T21:02:07Z",
+          "title": "Accept or Regret.",
+          "description": "Accept or Regret.",
+          "duration": 26,
+          "view_count": 37900,
+          "like_count": 1225,
+          "comment_count": 135,
+          "repost_count": 47
+        },
+        {
+          "id": "7716639958391541031",
+          "url": "https://www.tiktok.com/@initium.aeternum/video/7716639958391541031",
+          "timestamp": 1796670252,
+          "upload_utc": "2026-12-07T19:04:12Z",
+          "title": "Accept or Regret.",
+          "description": "Accept or Regret.",
+          "duration": 26,
+          "view_count": 418300,
+          "like_count": 38400,
+          "comment_count": 1115,
+          "repost_count": 1854
+        },
+        {
+          "id": "7716562364052639009",
+          "url": "https://www.tiktok.com/@initium.aeternum/video/7716562364052639009",
+          "timestamp": 1796652186,
+          "upload_utc": "2026-12-07T14:03:06Z",
+          "title": "Accept or Regret.",
+          "description": "Accept or Regret.",
+          "duration": 29,
+          "view_count": 13700,
+          "like_count": 532,
+          "comment_count": 67,
+          "repost_count": 12
+        },
+        {
+          "id": "7716512419903720737",
+          "url": "https://www.tiktok.com/@initium.aeternum/video/7716512419903720737",
+          "timestamp": 1796640559,
+          "upload_utc": "2026-12-07T10:49:19Z",
+          "title": "Accept or Regret.",
+          "description": "Accept or Regret.",
+          "duration": 29,
+          "view_count": 3119,
+          "like_count": 164,
+          "comment_count": 23,
+          "repost_count": 7
+        }
+      ],
+      "raw_captures": {
+        "profile_html": {
+          "file": "initium.aeternum_profile.html",
+          "bytes": 383844,
+          "sha256": "e1dde403c243c1db9545bf3688317841f2f6188a7f904d9f0694af7b8f51fc3e"
+        },
+        "story_json": {
+          "file": "initium.aeternum_story.json",
+          "bytes": 7772,
+          "sha256": "183bbc760048b08af9f1c7869c9cf02aa4cdaef594e9766efa1b0a3a9939d879"
+        },
+        "reposts_json": {
+          "file": "initium.aeternum_reposts.json",
+          "bytes": 230,
+          "sha256": "aea6781e2cb9546254348ef44820700e2794f1a23a2f39277730a0e521c63613"
+        },
+        "flat_jsonl": {
+          "file": "initium.aeternum_flat.jsonl",
+          "bytes": 150260,
+          "sha256": "f8b14e6f46f809d01528ac714977623160392dfbe368819a3b2f81aa0f934fba"
+        }
+      }
+    },
+    "codex.aeternum": {
+      "fetched_utc": "2026-12-10T14:06:29Z",
+      "uid": "7713293957245273090",
+      "uniqueId": "codex.aeternum",
+      "nickname": "Codex.Aeternum",
+      "signature": "",
+      "bio_changed_vs_dec7": false,
+      "bio_dec7_baseline": "",
+      "bioLink": null,
+      "verified": false,
+      "privateAccount": false,
+      "followingVisibility": 1,
+      "snowflake_utc": "2026-11-28T18:39:56Z",
+      "createTime_utc": "2026-11-28T18:40:26Z",
+      "nickNameModifyTime_utc": "2026-11-28T18:40:43Z",
+      "uniqueIdModifyTime_utc": "2026-11-28T18:40:45Z",
+      "avatar_bucket": "tos-maliva-avt-0068",
+      "UserStoryStatus": 0,
+      "statsV2_dec10": {
+        "followerCount": 6025,
+        "followingCount": 2,
+        "friendCount": 2,
+        "heartCount": 21604,
+        "videoCount": 39,
+        "likes_per_follower": 3.5857
+      },
+      "deltas_vs_dec7_1006z": {
+        "followerCount_delta": 1530,
+        "followerCount_pct": 34.04,
+        "followingCount_delta": 0,
+        "friendCount_delta": 0,
+        "heartCount_delta": 5444,
+        "videoCount_delta": 11,
+        "reposts_delta": 6
+      },
+      "story_api": {
+        "items_count": 0,
+        "items": [],
+        "image_verification": null
+      },
+      "reposts_api": {
+        "hasMore": false,
+        "items_count": 11,
+        "items": [
+          {
+            "id": "7715917962963586334",
+            "author": "arcana.aeternum",
+            "createTime_utc": "2026-12-05T20:22:42Z",
+            "desc": "HEAR THE WIND. Follow to accept checkout highlight to stay updated."
+          },
+          {
+            "id": "7716639958391541031",
+            "author": "initium.aeternum",
+            "createTime_utc": "2026-12-07T19:04:12Z",
+            "desc": "Accept or Regret."
+          },
+          {
+            "id": "7715815978608692513",
+            "author": "initium.aeternum",
+            "createTime_utc": "2026-12-05T13:46:49Z",
+            "desc": "Accept or Regret."
+          },
+          {
+            "id": "7716235378859969823",
+            "author": "arcana.aeternum",
+            "createTime_utc": "2026-12-06T16:54:23Z",
+            "desc": "Accept or Regret the council is formed. Checkout the highlight and join to stay updated."
+          },
+          {
+            "id": "7716420027846544671",
+            "author": "arcana.aeternum",
+            "createTime_utc": "2026-12-07T04:50:59Z",
+            "desc": "Accept or Regret the choice is yours."
+          },
+          {
+            "id": "7716288732235681038",
+            "author": "arcana.aeternum",
+            "createTime_utc": "2026-12-06T20:21:27Z",
+            "desc": "Accept or Regret the choice is yours."
+          },
+          {
+            "id": "7716175877087776039",
+            "author": "initium.aeternum",
+            "createTime_utc": "2026-12-06T13:03:28Z",
+            "desc": "Accept or Regret."
+          },
+          {
+            "id": "7715814694346362126",
+            "author": "arcana.aeternum",
+            "createTime_utc": "2026-12-05T13:42:14Z",
+            "desc": "We Hear You. Follow to accept the invitation check highlight to join."
+          },
+          {
+            "id": "7714419640134389023",
+            "author": "arcana.aeternum",
+            "createTime_utc": "2026-12-01T19:28:22Z",
+            "desc": "Its now or never."
+          },
+          {
+            "id": "7713586831962475809",
+            "author": "initium.aeternum",
+            "createTime_utc": "2026-11-29T13:36:30Z",
+            "desc": "Accept or Regret."
+          },
+          {
+            "id": "7713641125629709599",
+            "author": "arcana.aeternum",
+            "createTime_utc": "2026-11-29T17:07:25Z",
+            "desc": "Accept or Regret the choice is yours."
+          }
+        ]
+      },
+      "catalog_diff_vs_dec7": {
+        "dec7_count": 28,
+        "dec10_flat_count": 39,
+        "removed_ids": [],
+        "added_ids": [
+          "7716553905215229206",
+          "7716579818501917974",
+          "7716608882138762499",
+          "7716634727548980502",
+          "7716643950903315715",
+          "7716789736064699651",
+          "7716861847550315798",
+          "7716915851466771734",
+          "7716949334478310659",
+          "7717033592127507715",
+          "7717373637497572630"
+        ]
+      },
+      "new_uploads_since_2026_12_07_1013z": [
+        {
+          "id": "7717373637497572630",
+          "url": "https://www.tiktok.com/@codex.aeternum/video/7717373637497572630",
+          "timestamp": 1796841078,
+          "upload_utc": "2026-12-09T18:31:18Z",
+          "title": "Now or never.",
+          "description": "Now or never.",
+          "duration": 24,
+          "view_count": 946,
+          "like_count": 50,
+          "comment_count": 9,
+          "repost_count": 1
+        },
+        {
+          "id": "7717033592127507715",
+          "url": "https://www.tiktok.com/@codex.aeternum/video/7717033592127507715",
+          "timestamp": 1796761905,
+          "upload_utc": "2026-12-08T20:31:45Z",
+          "title": "Now or never.",
+          "description": "Now or never.",
+          "duration": 25,
+          "view_count": 1066,
+          "like_count": 71,
+          "comment_count": 9,
+          "repost_count": 3
+        },
+        {
+          "id": "7716949334478310659",
+          "url": "https://www.tiktok.com/@codex.aeternum/video/7716949334478310659",
+          "timestamp": 1796742291,
+          "upload_utc": "2026-12-08T15:04:51Z",
+          "title": "Accept or regret.",
+          "description": "Accept or regret.",
+          "duration": 24,
+          "view_count": 1526,
+          "like_count": 104,
+          "comment_count": 17,
+          "repost_count": 6
+        },
+        {
+          "id": "7716915851466771734",
+          "url": "https://www.tiktok.com/@codex.aeternum/video/7716915851466771734",
+          "timestamp": 1796734496,
+          "upload_utc": "2026-12-08T12:54:56Z",
+          "title": "Accept or regret.",
+          "description": "Accept or regret.",
+          "duration": 24,
+          "view_count": 787,
+          "like_count": 57,
+          "comment_count": 14,
+          "repost_count": 1
+        },
+        {
+          "id": "7716861847550315798",
+          "url": "https://www.tiktok.com/@codex.aeternum/video/7716861847550315798",
+          "timestamp": 1796721923,
+          "upload_utc": "2026-12-08T09:25:23Z",
+          "title": "Now or never.",
+          "description": "Now or never.",
+          "duration": 21,
+          "view_count": 494,
+          "like_count": 27,
+          "comment_count": 7,
+          "repost_count": 0
+        },
+        {
+          "id": "7716789736064699651",
+          "url": "https://www.tiktok.com/@codex.aeternum/video/7716789736064699651",
+          "timestamp": 1796705164,
+          "upload_utc": "2026-12-08T04:46:04Z",
+          "title": "Now or never.",
+          "description": "Now or never.",
+          "duration": 26,
+          "view_count": 911,
+          "like_count": 50,
+          "comment_count": 11,
+          "repost_count": 1
+        },
+        {
+          "id": "7716643950903315715",
+          "url": "https://www.tiktok.com/@codex.aeternum/video/7716643950903315715",
+          "timestamp": 1796671186,
+          "upload_utc": "2026-12-07T19:19:46Z",
+          "title": "Accept or regret.",
+          "description": "Accept or regret.",
+          "duration": 26,
+          "view_count": 18800,
+          "like_count": 1546,
+          "comment_count": 143,
+          "repost_count": 81
+        },
+        {
+          "id": "7716634727548980502",
+          "url": "https://www.tiktok.com/@codex.aeternum/video/7716634727548980502",
+          "timestamp": 1796669036,
+          "upload_utc": "2026-12-07T18:43:56Z",
+          "title": "Accept or regret.",
+          "description": "Accept or regret.",
+          "duration": 25,
+          "view_count": 1085,
+          "like_count": 57,
+          "comment_count": 13,
+          "repost_count": 2
+        },
+        {
+          "id": "7716608882138762499",
+          "url": "https://www.tiktok.com/@codex.aeternum/video/7716608882138762499",
+          "timestamp": 1796663017,
+          "upload_utc": "2026-12-07T17:03:37Z",
+          "title": "Accept or regret.",
+          "description": "Accept or regret.",
+          "duration": 30,
+          "view_count": 874,
+          "like_count": 43,
+          "comment_count": 9,
+          "repost_count": 4
+        },
+        {
+          "id": "7716579818501917974",
+          "url": "https://www.tiktok.com/@codex.aeternum/video/7716579818501917974",
+          "timestamp": 1796656255,
+          "upload_utc": "2026-12-07T15:10:55Z",
+          "title": "Now or never.",
+          "description": "Now or never.",
+          "duration": 26,
+          "view_count": 1250,
+          "like_count": 77,
+          "comment_count": 14,
+          "repost_count": 2
+        },
+        {
+          "id": "7716553905215229206",
+          "url": "https://www.tiktok.com/@codex.aeternum/video/7716553905215229206",
+          "timestamp": 1796650223,
+          "upload_utc": "2026-12-07T13:30:23Z",
+          "title": "Accept or regret.",
+          "description": "Accept or regret.",
+          "duration": 29,
+          "view_count": 882,
+          "like_count": 54,
+          "comment_count": 9,
+          "repost_count": 0
+        }
+      ],
+      "raw_captures": {
+        "profile_html": {
+          "file": "codex.aeternum_profile.html",
+          "bytes": 381316,
+          "sha256": "7eff1447524bd427cf3624668edc0eb1a5bbba33501a5f561d01417c17fd2228"
+        },
+        "story_json": {
+          "file": "codex.aeternum_story.json",
+          "bytes": 333,
+          "sha256": "2e2292a9e8cc02dabee896b3c72d71e9fc3b84cc9c2010415a6bef9ed45413dc"
+        },
+        "reposts_json": {
+          "file": "codex.aeternum_reposts.json",
+          "bytes": 287071,
+          "sha256": "ce0a921a7fdcfc1ad4592039241d9ec01a0eba7aea1bab3f96b0e0ebc7d69718"
+        },
+        "flat_jsonl": {
+          "file": "codex.aeternum_flat.jsonl",
+          "bytes": 113025,
+          "sha256": "a20f6d5577e6e044509d583a6ecfda071586279868f5166f071ceb9fab26b199"
+        }
+      }
+    },
+    "core.aeternum": {
+      "fetched_utc": "2026-12-10T14:06:35Z",
+      "uid": "7704291364914086926",
+      "uniqueId": "core.aeternum",
+      "nickname": "Core.Aeternum",
+      "signature": "The page is officially owned by the Aeternum now.",
+      "bio_changed_vs_dec7": true,
+      "bio_dec7_baseline": "The page is officially owned by the Aeternum now.\n@Arcana.Aeternum \n@Initium.Aeternum \n@Codex.Aeternum",
+      "bioLink": null,
+      "verified": false,
+      "privateAccount": false,
+      "followingVisibility": 2,
+      "snowflake_utc": "2026-11-04T12:25:17Z",
+      "createTime_utc": "2026-11-04T12:25:33Z",
+      "nickNameModifyTime_utc": "2026-12-06T17:49:20Z",
+      "uniqueIdModifyTime_utc": "2026-12-06T17:49:44Z",
+      "avatar_bucket": "tos-useast8-avt-0068-tx2",
+      "UserStoryStatus": 1,
+      "statsV2_dec10": {
+        "followerCount": 32346,
+        "followingCount": 3,
+        "friendCount": 1,
+        "heartCount": 62903,
+        "videoCount": 0,
+        "likes_per_follower": 1.9447
+      },
+      "deltas_vs_dec7_1006z": {
+        "followerCount_delta": -34,
+        "followerCount_pct": -0.11,
+        "followingCount_delta": 0,
+        "friendCount_delta": 0,
+        "heartCount_delta": 0,
+        "videoCount_delta": 0,
+        "reposts_delta": 3
+      },
+      "story_api": {
+        "items_count": 1,
+        "items": [
+          {
+            "id": "7717448164801891614",
+            "createTime": 1796858439,
+            "createTime_utc": "2026-12-09T23:20:39Z",
+            "desc": "",
+            "statsV2": {
+              "collectCount": "0",
+              "commentCount": "0",
+              "diggCount": "4",
+              "playCount": "448",
+              "repostCount": "0",
+              "shareCount": "0"
+            },
+            "music_title": "original sound - Core.Aeternum",
+            "music_author": null
+          }
+        ],
+        "image_verification": {
+          "raw_file": "core.aeternum_story0_img0.jpg",
+          "bytes": 385564,
+          "sha256": "4c896cf933763359fcec0d371e15fd921e77a5ad21a9dd3fe3519c6e82d240ef",
+          "dimensions": "1440x2560",
+          "decoded_qr_url": "https://t.me/aeternumsecret",
+          "qr_module_matrix_shape": "33x33",
+          "qr_module_matrix_sha256": "3b2611bf4a0be5b55d248eed2c136e91c5d1bc978bda009bda0ae01c076c7316",
+          "matches_dec6_qr_matrix": true
+        }
+      },
+      "reposts_api": {
+        "hasMore": false,
+        "items_count": 6,
+        "items": [
+          {
+            "id": "7716643950903315715",
+            "author": "codex.aeternum",
+            "createTime_utc": "2026-12-07T19:19:46Z",
+            "desc": "Accept or regret."
+          },
+          {
+            "id": "7716674889645640974",
+            "author": "arcana.aeternum",
+            "createTime_utc": "2026-12-07T21:20:12Z",
+            "desc": "Accept or Regret."
+          },
+          {
+            "id": "7716670340641983777",
+            "author": "initium.aeternum",
+            "createTime_utc": "2026-12-07T21:02:07Z",
+            "desc": "Accept or Regret."
+          },
+          {
+            "id": "7716229799215107350",
+            "author": "codex.aeternum",
+            "createTime_utc": "2026-12-06T16:32:36Z",
+            "desc": "Accept or regret."
+          },
+          {
+            "id": "7716243478321122599",
+            "author": "initium.aeternum",
+            "createTime_utc": "2026-12-06T17:25:41Z",
+            "desc": "Accept or Regret."
+          },
+          {
+            "id": "7716235378859969823",
+            "author": "arcana.aeternum",
+            "createTime_utc": "2026-12-06T16:54:23Z",
+            "desc": "Accept or Regret the council is formed. Checkout the highlight and join to stay updated."
+          }
+        ]
+      },
+      "catalog_diff_vs_dec7": {
+        "dec7_count": 0,
+        "dec10_flat_count": 0,
+        "removed_ids": [],
+        "added_ids": []
+      },
+      "new_uploads_since_2026_12_07_1013z": [],
+      "raw_captures": {
+        "profile_html": {
+          "file": "core.aeternum_profile.html",
+          "bytes": 381784,
+          "sha256": "677d270aa9acc78d15484661099d68285e073cbc14dd4968944675cd83f2627e"
+        },
+        "story_json": {
+          "file": "core.aeternum_story.json",
+          "bytes": 6126,
+          "sha256": "db4900cd4e9446a11995face8aed070f446fe6ae5cee850c2ce414ff74295af5"
+        },
+        "reposts_json": {
+          "file": "core.aeternum_reposts.json",
+          "bytes": 157906,
+          "sha256": "a39cbd0bc630eb473bab66efd52742e750b240bffbc72aa7f8e03a87fbbc9b2d"
+        },
+        "flat_jsonl": {
+          "file": "core.aeternum_flat.jsonl",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    }
+  },
+  "public_comment_scan_anonymized": {
+    "privacy_note": "Zero commenter usernames, nicknames, uids, secUids, or comment IDs recorded. All third-party Discord invite codes are redacted as discord.gg/[REDACTED].",
+    "scanned_utc": "2026-12-10T14:11:03Z",
+    "videos_scanned": 24,
+    "total_comments_scanned": 567,
+    "official_account_replies": 0,
+    "keyword_hits_count": 23,
+    "key_findings": [
+      "0 official-account or creator replies observed across 567 scanned public comments.",
+      "Earliest public comment decoding Transmission 7A-16 ('Protocol: Azrael has been invoked') appeared at 2026-12-08T15:22:53Z on @arcana.aeternum 7716950907560283422 (uploaded 2026-12-08T15:11:01Z), 29 hours before 7717404522032762143.",
+      "Zero mentions of @core.aeternum, 'white envelope', 'October 10', '$10,000', 'Bund der Perfektibilisten', or any Dec 10 copycat @handle across all 567 comments.",
+      "Multiple commenters posted unofficial community Discord server invites (all invite codes redacted; zero servers joined)."
+    ],
+    "anonymized_keyword_hits": [
+      {
+        "account": "@arcana.aeternum",
+        "video_id": "7717440414684302623",
+        "upload_utc": "2026-12-09T22:50:37Z",
+        "comment_utc": "2026-12-10T10:42:52Z",
+        "likes": 1,
+        "is_official_author": false,
+        "matched_keywords": [
+          "http",
+          "discord"
+        ],
+        "text_redacted": "discord server where we discuss about those enigmas discord.gg/[REDACTED]"
+      },
+      {
+        "account": "@arcana.aeternum",
+        "video_id": "7717404522032762143",
+        "upload_utc": "2026-12-09T20:31:14Z",
+        "comment_utc": "2026-12-09T22:40:24Z",
+        "likes": 1,
+        "is_official_author": false,
+        "matched_keywords": [
+          "http",
+          "discord"
+        ],
+        "text_redacted": "discord server where we discuss about those enigmas discord.gg/[REDACTED]"
+      },
+      {
+        "account": "@arcana.aeternum",
+        "video_id": "7717404522032762143",
+        "upload_utc": "2026-12-09T20:31:14Z",
+        "comment_utc": "2026-12-09T20:46:09Z",
+        "likes": 0,
+        "is_official_author": false,
+        "matched_keywords": [
+          "azrael"
+        ],
+        "text_redacted": "Azrael huh?"
+      },
+      {
+        "account": "@arcana.aeternum",
+        "video_id": "7717385486313999646",
+        "upload_utc": "2026-12-09T19:17:22Z",
+        "comment_utc": "2026-12-09T22:40:17Z",
+        "likes": 0,
+        "is_official_author": false,
+        "matched_keywords": [
+          "http",
+          "discord"
+        ],
+        "text_redacted": "discord server where we discuss about those enigmas discord.gg/[REDACTED]"
+      },
+      {
+        "account": "@arcana.aeternum",
+        "video_id": "7717385486313999646",
+        "upload_utc": "2026-12-09T19:17:22Z",
+        "comment_utc": "2026-12-09T20:30:30Z",
+        "likes": 0,
+        "is_official_author": false,
+        "matched_keywords": [
+          "azrael"
+        ],
+        "text_redacted": "Protocol: Azrael has been invoked"
+      },
+      {
+        "account": "@arcana.aeternum",
+        "video_id": "7717338514794351902",
+        "upload_utc": "2026-12-09T16:15:09Z",
+        "comment_utc": "2026-12-09T17:36:52Z",
+        "likes": 1,
+        "is_official_author": false,
+        "matched_keywords": [
+          "http",
+          "discord"
+        ],
+        "text_redacted": "discord server where we discuss about this mystery discord.gg/[REDACTED]"
+      },
+      {
+        "account": "@arcana.aeternum",
+        "video_id": "7717189405349350686",
+        "upload_utc": "2026-12-09T06:36:30Z",
+        "comment_utc": "2026-12-09T07:37:42Z",
+        "likes": 2,
+        "is_official_author": false,
+        "matched_keywords": [
+          "http",
+          "discord"
+        ],
+        "text_redacted": "discord server where we discuss about this mystery discord.gg/[REDACTED]"
+      },
+      {
+        "account": "@arcana.aeternum",
+        "video_id": "7717189405349350686",
+        "upload_utc": "2026-12-09T06:36:30Z",
+        "comment_utc": "2026-12-10T02:48:59Z",
+        "likes": 0,
+        "is_official_author": false,
+        "matched_keywords": [
+          "azrael"
+        ],
+        "text_redacted": "Azrael has been invoked"
+      },
+      {
+        "account": "@arcana.aeternum",
+        "video_id": "7717025655593962765",
+        "upload_utc": "2026-12-08T20:01:02Z",
+        "comment_utc": "2026-12-08T22:24:21Z",
+        "likes": 2,
+        "is_official_author": false,
+        "matched_keywords": [
+          "http",
+          "discord"
+        ],
+        "text_redacted": "discord server where we discuss about this mystery discord.gg/[REDACTED]"
+      },
+      {
+        "account": "@arcana.aeternum",
+        "video_id": "7717025655593962765",
+        "upload_utc": "2026-12-08T20:01:02Z",
+        "comment_utc": "2026-12-08T20:07:18Z",
+        "likes": 0,
+        "is_official_author": false,
+        "matched_keywords": [
+          "10th"
+        ],
+        "text_redacted": "ha 10th one"
+      },
+      {
+        "account": "@arcana.aeternum",
+        "video_id": "7716950907560283422",
+        "upload_utc": "2026-12-08T15:11:01Z",
+        "comment_utc": "2026-12-10T02:51:31Z",
+        "likes": 0,
+        "is_official_author": false,
+        "matched_keywords": [
+          "azrael"
+        ],
+        "text_redacted": "Protocol: Azrael has been invoked. Azrael is known in some religious traditions and folklore as the angel of death."
+      },
+      {
+        "account": "@arcana.aeternum",
+        "video_id": "7716950907560283422",
+        "upload_utc": "2026-12-08T15:11:01Z",
+        "comment_utc": "2026-12-08T15:22:53Z",
+        "likes": 2,
+        "is_official_author": false,
+        "matched_keywords": [
+          "azrael"
+        ],
+        "text_redacted": "Protocol: Azrael has been invoked ( the base64) code translated."
+      },
+      {
+        "account": "@arcana.aeternum",
+        "video_id": "7716950907560283422",
+        "upload_utc": "2026-12-08T15:11:01Z",
+        "comment_utc": "2026-12-08T18:49:46Z",
+        "likes": 0,
+        "is_official_author": false,
+        "matched_keywords": [
+          "@"
+        ],
+        "text_redacted": "@aras4rt"
+      },
+      {
+        "account": "@arcana.aeternum",
+        "video_id": "7716674889645640974",
+        "upload_utc": "2026-12-07T21:20:12Z",
+        "comment_utc": "2026-12-07T22:38:10Z",
+        "likes": 3,
+        "is_official_author": false,
+        "matched_keywords": [
+          "http",
+          "discord"
+        ],
+        "text_redacted": "For everyone interested we have discord server where we talk about this mystery here is the link discord.gg/[REDACTED]"
+      },
+      {
+        "account": "@arcana.aeternum",
+        "video_id": "7716593357782306079",
+        "upload_utc": "2026-12-07T16:03:43Z",
+        "comment_utc": "2026-12-08T17:59:24Z",
+        "likes": 0,
+        "is_official_author": false,
+        "matched_keywords": [
+          "10th"
+        ],
+        "text_redacted": "10th"
+      },
+      {
+        "account": "@arcana.aeternum",
+        "video_id": "7716593357782306079",
+        "upload_utc": "2026-12-07T16:03:43Z",
+        "comment_utc": "2026-12-07T16:21:15Z",
+        "likes": 4,
+        "is_official_author": false,
+        "matched_keywords": [
+          "http",
+          "discord"
+        ],
+        "text_redacted": "discord.gg/[REDACTED] we created a discord server for whoever is interested in this mistery"
+      },
+      {
+        "account": "@arcana.aeternum",
+        "video_id": "7716548426166521119",
+        "upload_utc": "2026-12-07T13:09:26Z",
+        "comment_utc": "2026-12-07T13:15:11Z",
+        "likes": 4,
+        "is_official_author": false,
+        "matched_keywords": [
+          "http",
+          "discord"
+        ],
+        "text_redacted": "discord.gg/[REDACTED] we created a discord server for whoever is interested in this mistery"
+      },
+      {
+        "account": "@initium.aeternum",
+        "video_id": "7716639958391541031",
+        "upload_utc": "2026-12-07T19:04:12Z",
+        "comment_utc": "2026-12-08T05:03:26Z",
+        "likes": 5,
+        "is_official_author": false,
+        "matched_keywords": [
+          "scam"
+        ],
+        "text_redacted": "Has anyone checked out the QR code? is it a scam or virus? Just asking for a friend lol😁"
+      },
+      {
+        "account": "@initium.aeternum",
+        "video_id": "7717391733511752999",
+        "upload_utc": "2026-12-09T19:41:32Z",
+        "comment_utc": "2026-12-09T20:26:54Z",
+        "likes": 63,
+        "is_official_author": false,
+        "matched_keywords": [
+          "riddle",
+          "http",
+          "discord"
+        ],
+        "text_redacted": "Ok. So there are a bunch of us who are fascinated by these mystery accounts. We have formed a discord channel to meet up and solves the riddles we have found in the arcana account. Join us! discord.gg/[REDACTED]"
+      },
+      {
+        "account": "@initium.aeternum",
+        "video_id": "7716562364052639009",
+        "upload_utc": "2026-12-07T14:03:06Z",
+        "comment_utc": "2026-12-08T05:56:30Z",
+        "likes": 0,
+        "is_official_author": false,
+        "matched_keywords": [
+          "fake"
+        ],
+        "text_redacted": "this is fake 😅"
+      },
+      {
+        "account": "@codex.aeternum",
+        "video_id": "7716949334478310659",
+        "upload_utc": "2026-12-08T15:04:51Z",
+        "comment_utc": "2026-12-08T18:08:28Z",
+        "likes": 0,
+        "is_official_author": false,
+        "matched_keywords": [
+          "http",
+          "discord"
+        ],
+        "text_redacted": "Whatever this thing is there are a bunch of us fans gathering on discord to figure out the mystery. Come join us: discord.gg/[REDACTED]"
+      },
+      {
+        "account": "@codex.aeternum",
+        "video_id": "7716915851466771734",
+        "upload_utc": "2026-12-08T12:54:56Z",
+        "comment_utc": "2026-12-08T13:24:49Z",
+        "likes": 2,
+        "is_official_author": false,
+        "matched_keywords": [
+          "http",
+          "discord"
+        ],
+        "text_redacted": "For everyone interested we have discord server where we talk about this mystery here is the link discord.gg/[REDACTED]"
+      },
+      {
+        "account": "@codex.aeternum",
+        "video_id": "7716579818501917974",
+        "upload_utc": "2026-12-07T15:10:55Z",
+        "comment_utc": "2026-12-07T16:04:20Z",
+        "likes": 0,
+        "is_official_author": false,
+        "matched_keywords": [
+          "http",
+          "discord"
+        ],
+        "text_redacted": "discord.gg/[REDACTED] we created a discord server for whoever is interested in this mistery"
+      }
+    ]
+  }
+}

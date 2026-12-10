@@ -1,0 +1,529 @@
+{
+  "schema_version": "1.0",
+  "captured_utc": "2026-12-10T14:06:44Z",
+  "status": "VERIFIED",
+  "transmission_id": "7A-16",
+  "source_platform": "TikTok",
+  "account_handle": "@arcana.aeternum",
+  "account_nickname": "Arcana.Aeternum",
+  "account_numeric_id": "7711064258562081805",
+  "account_verified": false,
+  "account_bio": "New Order: 1 January\nNo Crypto. No Course. This is not a GAME.\nThose who remain will do so by choice. Those who enter will do so with intent. \nThe ORDER begins.",
+  "account_stats_at_capture": {
+    "source": "TikTok video-detail authorStats (rounded follower/heart display values; friendCount reports 0 on video-detail endpoints vs exact 23,073 followers, 118,850 hearts, and friendCount: 3 on profile-page statsV2)",
+    "followerCount": 23100,
+    "followingCount": 3,
+    "heartCount": 118900,
+    "videoCount": 62,
+    "diggCount": 27,
+    "friendCount": 0
+  },
+  "primary_video": {
+    "id": "7717404522032762143",
+    "url": "https://www.tiktok.com/@arcana.aeternum/video/7717404522032762143",
+    "rank_from_newest_on_profile": 3,
+    "sequence_note": "60th live video on profile at capture (videoCount=62; Dec 6 upload 7716303154966498590 no longer on live feed); final of 6 consecutive [TRANSMISSION // 7A-16] uploads.",
+    "createTime_unix": 1796848274,
+    "createTime_utc": "2026-12-09T20:31:14Z",
+    "snowflake_unix": 1796848262,
+    "snowflake_utc": "2026-12-09T20:31:02Z",
+    "caption": "Accept or Regret.",
+    "hashtags": [],
+    "locationCreated": "US",
+    "diversificationLabels": [
+      "Video Games",
+      "Games",
+      "Entertainment"
+    ],
+    "isAd": false,
+    "imagePost": false,
+    "stats_rehydration": {
+      "captured_utc": "2026-12-10T14:06:44Z",
+      "playCount": 808,
+      "diggCount": 38,
+      "commentCount": 10,
+      "shareCount": 1,
+      "collectCount": 4,
+      "repostCount": 0
+    },
+    "stats_ytdlp": {
+      "playCount": 808,
+      "likeCount": 38,
+      "commentCount": 10,
+      "repostCount": 1
+    },
+    "video_container_metadata": {
+      "major_brand": "isom",
+      "minor_version": 512,
+      "compatible_brands": [
+        "isom",
+        "iso2",
+        "mp41"
+      ],
+      "creation_time_header": 0,
+      "comment_vid": "vid:v15044gf0000dccrjunog65lh56oilp0",
+      "vid_md5": "9bf6d6ee3afc34221d1b178e3f24145a",
+      "aigc_info": "{\"aigc_label_type\":0}",
+      "encoder": "Lavf58.76.100",
+      "duration_seconds_container": 29.2,
+      "frames_decoded": 876,
+      "fps": 30.0,
+      "duration_seconds_frames": 29.2,
+      "audio_decoded_samples_mp4": 1280124,
+      "audio_decoded_seconds_mp4": 29.0278,
+      "audio_elst_media_time_samples": 7106,
+      "video_elst_media_time_ticks": 2048,
+      "loudness_lufs": -12.5,
+      "peak": 1,
+      "trailing_bytes": 0,
+      "trak_count": 2,
+      "vmhd_count": 1,
+      "smhd_count": 1,
+      "local_mp4_byte_identical_to_live_1080p": true
+    },
+    "music_metadata": {
+      "id": "7717404543700552462",
+      "snowflake_unix": 1796848267,
+      "snowflake_utc": "2026-12-09T20:31:07Z",
+      "delta_after_createTime_seconds": -7,
+      "title": "original sound",
+      "authorName": "Arcana.Aeternum",
+      "original": true,
+      "isCopyrighted": false,
+      "preciseDuration": 29.231,
+      "decoded_samples": 1289088,
+      "id3_version": "ID3v2.4.0",
+      "id3_tag_size_bytes": 503,
+      "id3_audio_offset_bytes": 513,
+      "id3_tags": {
+        "major_brand": "qt  ",
+        "minor_version": "512",
+        "compatible_brands": "qt  ",
+        "Hw": "1",
+        "bitrate": "6912000",
+        "com.apple.quicktime.copyright": "6e5f7690e938c20f0323295942b81acd",
+        "com.apple.quicktime.software": "{\"publicMode\":\"1\",\"TEEditor\":\"2\",\"isFastImport\":\"1\",\"alpha_split_type\":\"0\",\"transType\":\"0\",\"te_is_reencode\":\"0\",\"source\":\"5\"}",
+        "maxrate": "0",
+        "source": "5",
+        "te_is_reencode": "0",
+        "writerType": "-1",
+        "TSSE": "Lavf58.28.101"
+      },
+      "has_quicktime_teeditor_tags": true,
+      "has_id3v1": false,
+      "derived_from_64k_heaacv2_mp4": false,
+      "zero_sbr_direct_qt_transcode": true,
+      "lag_vs_1080p_samples": 8212,
+      "lag_vs_1080p_seconds": 0.18621,
+      "lag_explanation": "Exact sum of audio track elst media_time (7,106 samples = 0.16113 s) plus standard LAME MP3 encoder delay (1,105 samples = 0.02506 s) = 8,211 samples (within 1 sample).",
+      "waveform_r_vs_1080p_20_28s": 0.941229,
+      "waveform_r_vs_1080p_2_10s": 0.965855
+    },
+    "raw_formats_archived_locally": [
+      {
+        "tier": "local drop (byte-identical to bytevc1_1080p_918540-0)",
+        "filename": "ignored/Transmission-7A-16.mp4",
+        "bytes": 3352673,
+        "sha256": "722b6451d984af26755d70704a9b7997aa8da7f5c9c0f5a3a7498cbf443c5da6",
+        "md5": "62cf94c5ce3993961cc5327a949b7c4b",
+        "video": "HEVC Main (hvc1) 1080x1920 30 fps 847 kb/s",
+        "audio": "AAC HE-AACv2 44100 Hz stereo 64 kb/s (esds avgBitrate=64006 asc=eb8a0800)",
+        "top_boxes": [
+          [
+            "ftyp",
+            28
+          ],
+          [
+            "moov",
+            25805
+          ],
+          [
+            "free",
+            8
+          ],
+          [
+            "mdat",
+            3326832
+          ]
+        ],
+        "trailing_bytes": 0
+      },
+      {
+        "tier": "bytevc1_1080p_918540-0 (live download)",
+        "filename": "7717404522032762143_1080p.mp4",
+        "bytes": 3352673,
+        "sha256": "722b6451d984af26755d70704a9b7997aa8da7f5c9c0f5a3a7498cbf443c5da6",
+        "md5": "62cf94c5ce3993961cc5327a949b7c4b",
+        "video": "HEVC Main (hvc1) 1080x1920 30 fps 847 kb/s",
+        "audio": "AAC HE-AACv2 44100 Hz stereo 64 kb/s (esds avgBitrate=64006 asc=eb8a0800)",
+        "top_boxes": [
+          [
+            "ftyp",
+            28
+          ],
+          [
+            "moov",
+            25805
+          ],
+          [
+            "free",
+            8
+          ],
+          [
+            "mdat",
+            3326832
+          ]
+        ],
+        "trailing_bytes": 0
+      },
+      {
+        "tier": "h264_720p_1269716-0",
+        "filename": "7717404522032762143_720p_h264.mp4",
+        "bytes": 4634464,
+        "sha256": "0ae0a246d9ec39fd0142568bb3573eb5d327e4287f5d7ff8625f407a5719eea9",
+        "md5": "dd0312901573dfcbfa14bc92b04dd459",
+        "video": "H.264 High (avc1) 720x1280 30 fps 1198 kb/s",
+        "audio": "AAC HE-AACv2 44100 Hz stereo 64 kb/s (esds avgBitrate=64006 asc=eb8a0800)",
+        "top_boxes": [
+          [
+            "ftyp",
+            32
+          ],
+          [
+            "moov",
+            25231
+          ],
+          [
+            "free",
+            8
+          ],
+          [
+            "mdat",
+            4609193
+          ]
+        ],
+        "trailing_bytes": 0
+      },
+      {
+        "tier": "download (watermarked)",
+        "filename": "7717404522032762143_download.mp4",
+        "bytes": 4350495,
+        "sha256": "afe0b3e701de4550fe970c68b910a06fc8dda978c46f537547aa5ecf1aeabc18",
+        "md5": "5048d69305e66652724be7e3cd5ed38f",
+        "video": "H.264 High (avc1) 576x1024 30 fps 1152 kb/s",
+        "audio": "AAC HE-AACv2 44100 Hz stereo 32 kb/s (esds avgBitrate=32032 asc=eb8a0800)",
+        "top_boxes": [
+          [
+            "ftyp",
+            32
+          ],
+          [
+            "moov",
+            25312
+          ],
+          [
+            "free",
+            8
+          ],
+          [
+            "mdat",
+            4325143
+          ]
+        ],
+        "trailing_bytes": 0
+      },
+      {
+        "tier": "music.playUrl (audio only)",
+        "filename": "7717404522032762143_music.mp3",
+        "bytes": 468209,
+        "sha256": "c3cd22fa13be9f8b3b9f2424a9aba8bfc7a57ade266e27c30828af7a036af3af",
+        "md5": "da8e707f61ad499e088615662de1ea1e",
+        "audio": "MP3 44100 Hz stereo 128 kb/s (direct qt/TEEditor zero-SBR transcode; envelope asset carries a 12.0 kHz low-pass brickwall)"
+      }
+    ]
+  },
+  "transmission": {
+    "header": "[TRANSMISSION // 7A-16]",
+    "footer": "// END OF TRANSMISSION",
+    "alignment": "left",
+    "blank_line_after_header": true,
+    "blank_line_before_footer": true,
+    "base64_lines": [
+      "UHJvdG9jb2w6IEF6cmFlbCBoYXMgYmVlbiBpbnZva2VkLg=="
+    ],
+    "line_lengths": [
+      48
+    ],
+    "total_base64_chars": 48,
+    "decoded_byte_length": 34,
+    "decoded_utf8": "Protocol: Azrael has been invoked.",
+    "strict_base64_roundtrip": true,
+    "vertical_bar_ambiguous_positions_0idx": [
+      12,
+      19,
+      31
+    ],
+    "vertical_bar_2_pow_k_permutations_tested": 8,
+    "vertical_bar_printable_ascii_count": 4,
+    "vertical_bar_valid_english_unique": true,
+    "steady_state_max_raw_luma_1080p": 46.33,
+    "steady_state_max_raw_rgb_1080p": 49.19,
+    "envelope_cross_dissolve_start_frame": 535,
+    "envelope_cross_dissolve_start_seconds": 17.833,
+    "envelope_full_black_frame": 596,
+    "envelope_full_black_seconds": 19.867,
+    "glitch_fade_start_frame": 600,
+    "glitch_fade_start_seconds": 20.0,
+    "wax_seal_drop_frames": [
+      613,
+      618
+    ],
+    "steady_state_avg_start_frame": 690,
+    "steady_state_avg_start_seconds": 23.0,
+    "end_seconds": 29.2,
+    "chronological_order_note": "Out of order relative to 7A-17 (Dec 4), but sequential after 7A-15 (Dec 6-7): 7A-16 ran across 6 consecutive @arcana.aeternum uploads from 2026-12-08T15:11:01Z (dcc1qc) through 2026-12-09T20:31:14Z (dccrju), completing the 7A-14..7A-17 quartet."
+  },
+  "secondary_layers": {
+    "invitation_card_text": "THIS IS YOUR OFFICIAL INVITATION\nJANUARY 1ST, 6PM GMT\n—\nFEW ARE CALLED TO SEEK.\nFEWER STILL SHALL ENTER.",
+    "gold_masked_figure_overlay": false,
+    "gold_masked_figure_max_abs_corr_vs_7a17": 0.0352,
+    "qr_outro_card": false,
+    "qr_decoded_payloads": 0,
+    "audio_tail_digital_silence": false,
+    "audio_tail_last_0_1s_rms_mp3": 0.052089,
+    "audio_tail_last_0_5s_rms_mp3": 0.037272,
+    "audio_mono_splice_seconds_1080p": 19.7,
+    "audio_mono_splice_seconds_mp3": 19.9,
+    "audio_era": "Era 1 (Bare Envelope SFX; 12.0 kHz low-pass envelope asset)",
+    "audio_spectrogram_present": false,
+    "envelope_lowpass_cutoff_khz": 12.0,
+    "envelope_lowpass_drop_db_11_to_13khz": -81.11,
+    "audio_corr_vs_era1_7a17_mp3_20_0_28_5s": 0.964157,
+    "audio_corr_vs_era1_7a15_up48_mp3_20_0_28_5s": 0.967962,
+    "audio_corr_vs_era2_0108_mp3": 0.827795,
+    "audio_corr_vs_era3_up47_mp3": 0.771522,
+    "paper_slide_scalar_cancel_alpha": 0.9418,
+    "paper_slide_scalar_cancel_db": -10.13,
+    "quiet_wing_welch_psd_db_hz_1_5_5_5khz_mp3": -100.33,
+    "quiet_wing_welch_psd_db_hz_5_5_11_5khz_mp3": -102.09,
+    "quiet_wing_welch_psd_db_hz_11_5_15_5khz_mp3": -169.41
+  },
+  "dec_7_to_10_arcana_uploads_newer_than_7716420027846544671": [
+    {
+      "rank_from_newest": 1,
+      "id": "7717665049883479326",
+      "createTime_utc": "2026-12-10T13:22:12Z",
+      "snowflake_utc": "2026-12-10T13:22:01Z",
+      "comment_vid": "vid:v15044gf0000dcdaelnog65ptvpg8f1g",
+      "vid_md5": "d9c336ce0325dd2033941e2bf6a9fef8",
+      "caption": "Accept or Regret.",
+      "frames": 876,
+      "on_screen_transmission": null,
+      "bottom_avg_max_luma": 2.21,
+      "invitation_card_date": "JANUARY 1ST, 6PM GMT",
+      "audio_era": "Era 1 (Bare SFX; 12.0 kHz low-pass qt MP3)",
+      "corr_vs_era1_7a17_mp3": 0.957387,
+      "music_id": "7717665080002841374",
+      "music_snowflake_utc": "2026-12-10T13:22:08Z",
+      "music_major_brand": "qt",
+      "quicktime_copyright_hex": "27a8ac860d6278ec26dcf6e3046494e6"
+    },
+    {
+      "rank_from_newest": 2,
+      "id": "7717440414684302623",
+      "createTime_utc": "2026-12-09T22:50:37Z",
+      "snowflake_utc": "2026-12-09T22:50:19Z",
+      "comment_vid": "vid:v15044gf0000dcctm87og65helfq3oe0",
+      "vid_md5": "5a0cade478f216fe3bc912b963949828",
+      "caption": "Its now or never. Do not get left behind.",
+      "frames": 876,
+      "on_screen_transmission": null,
+      "bottom_avg_max_luma": 2.45,
+      "invitation_card_date": "JANUARY 1ST, 6PM GMT",
+      "audio_era": "Era 1 (Bare SFX; 12.0 kHz low-pass qt MP3)",
+      "corr_vs_era1_7a17_mp3": 0.957378,
+      "music_id": "7717440486780177166",
+      "music_snowflake_utc": "2026-12-09T22:50:35Z",
+      "music_major_brand": "qt",
+      "quicktime_copyright_hex": "0b2c66641d3615f29d055ee1bba5775f"
+    },
+    {
+      "rank_from_newest": 3,
+      "id": "7717404522032762143",
+      "createTime_utc": "2026-12-09T20:31:14Z",
+      "snowflake_utc": "2026-12-09T20:31:02Z",
+      "comment_vid": "vid:v15044gf0000dccrjunog65lh56oilp0",
+      "vid_md5": "9bf6d6ee3afc34221d1b178e3f24145a",
+      "caption": "Accept or Regret.",
+      "frames": 876,
+      "on_screen_transmission": "7A-16 (primary local MP4 exact match; 6th/final sighting)",
+      "bottom_avg_max_luma": 46.33,
+      "invitation_card_date": "JANUARY 1ST, 6PM GMT",
+      "audio_era": "Era 1 (Bare SFX; 12.0 kHz low-pass qt MP3)",
+      "corr_vs_era1_7a17_mp3": 0.964157,
+      "music_id": "7717404543700552462",
+      "music_snowflake_utc": "2026-12-09T20:31:07Z",
+      "music_major_brand": "qt",
+      "quicktime_copyright_hex": "6e5f7690e938c20f0323295942b81acd"
+    },
+    {
+      "rank_from_newest": 4,
+      "id": "7717385486313999646",
+      "createTime_utc": "2026-12-09T19:17:22Z",
+      "snowflake_utc": "2026-12-09T19:17:10Z",
+      "comment_vid": "vid:v15044gf0000dccqi87og65t9j43daq0",
+      "caption": "Accept or Regret.",
+      "frames": 876,
+      "on_screen_transmission": "7A-16 (verbatim duplicate; text_r=0.995116, text_MAD=0.416)",
+      "bottom_avg_max_luma": 50.62,
+      "audio_era": "Era 1 (Bare SFX)"
+    },
+    {
+      "rank_from_newest": 5,
+      "id": "7717338514794351902",
+      "createTime_utc": "2026-12-09T16:15:09Z",
+      "snowflake_utc": "2026-12-09T16:14:53Z",
+      "comment_vid": "vid:v15044gf0000dccnssnog65kifbthse0",
+      "caption": "Accept or get left behind.",
+      "frames": 879,
+      "on_screen_transmission": "7A-16 (verbatim duplicate; text_r=0.995246, text_MAD=0.409)",
+      "bottom_avg_max_luma": 49.52,
+      "audio_era": "Era 1 (Bare SFX)"
+    },
+    {
+      "rank_from_newest": 6,
+      "id": "7717189405349350686",
+      "createTime_utc": "2026-12-09T06:36:30Z",
+      "snowflake_utc": "2026-12-09T06:36:16Z",
+      "comment_vid": "vid:v15044gf0000dccfdk7og65gnrcebv80",
+      "caption": "Accept or Regret.",
+      "frames": 892,
+      "on_screen_transmission": "7A-16 (verbatim duplicate; text_r=0.995150, text_MAD=0.422)",
+      "bottom_avg_max_luma": 50.62,
+      "audio_era": "Era 1 (Bare SFX)"
+    },
+    {
+      "rank_from_newest": 7,
+      "id": "7717025655593962765",
+      "createTime_utc": "2026-12-08T20:01:02Z",
+      "snowflake_utc": "2026-12-08T20:00:50Z",
+      "comment_vid": "vid:v15044gf0000dcc63dvog65ocl4p3njg",
+      "caption": "Accept or Regret. ",
+      "frames": 892,
+      "on_screen_transmission": "7A-16 (verbatim duplicate; text_r=0.995146, text_MAD=0.419)",
+      "bottom_avg_max_luma": 50.58,
+      "audio_era": "Era 1 (Bare SFX)"
+    },
+    {
+      "rank_from_newest": 8,
+      "id": "7716950907560283422",
+      "createTime_utc": "2026-12-08T15:11:01Z",
+      "snowflake_utc": "2026-12-08T15:10:46Z",
+      "comment_vid": "vid:v15044gf0000dcc1qcvog65rovftk350",
+      "vid_md5": "610eddb84a341400cb8991ad57f3d997",
+      "caption": "Accept or regret. Follow and check highlight to join and accept.",
+      "frames": 869,
+      "on_screen_transmission": "7A-16 (earliest sighting; 29h 20m 13s before 7717404522032762143; text_r=0.994972, text_MAD=0.425)",
+      "bottom_avg_max_luma": 49.85,
+      "audio_era": "Era 1 (Bare SFX; 12.0 kHz low-pass qt MP3)",
+      "corr_vs_era1_7a17_mp3": 0.957405,
+      "music_id": "7716950949264182046",
+      "music_snowflake_utc": "2026-12-08T15:10:56Z",
+      "music_major_brand": "qt",
+      "quicktime_copyright_hex": "e20d2c64461ccec7354783515b30e5e9"
+    },
+    {
+      "rank_from_newest": 9,
+      "id": "7716714693032725791",
+      "createTime_utc": "2026-12-07T23:54:25Z",
+      "snowflake_utc": "2026-12-07T23:54:08Z",
+      "comment_vid": "vid:v15044gf0000dcbke87og65r6qed7uq0",
+      "vid_md5": "866cd39900ce1e8a945975c9808b2bce",
+      "caption": "Accept or Regret.",
+      "frames": 869,
+      "on_screen_transmission": "7A-15 (8th/final consecutive sighting)",
+      "bottom_avg_max_luma": 49.08,
+      "audio_era": "Era 1 (Bare SFX; 12.0 kHz low-pass qt MP3)",
+      "corr_vs_era1_7a17_mp3": 0.957468,
+      "music_id": "7716714706077109023",
+      "music_snowflake_utc": "2026-12-07T23:54:11Z",
+      "music_major_brand": "qt",
+      "quicktime_copyright_hex": "48a6fcb887cddf541541ebf369cb4bf4"
+    },
+    {
+      "rank_from_newest": 10,
+      "id": "7716674889645640974",
+      "createTime_utc": "2026-12-07T21:20:12Z",
+      "snowflake_utc": "2026-12-07T21:19:41Z",
+      "comment_vid": "vid:v12044gd0000dcbi5gfog65kjtlf7jlg",
+      "caption": "Accept or Regret.",
+      "frames": 784,
+      "on_screen_transmission": "7A-15 (verbatim duplicate)",
+      "bottom_avg_max_luma": 48.48,
+      "audio_era": "Era 1 (Bare SFX)"
+    },
+    {
+      "rank_from_newest": 11,
+      "id": "7716655672699424014",
+      "createTime_utc": "2026-12-07T20:05:27Z",
+      "snowflake_utc": "2026-12-07T20:05:07Z",
+      "comment_vid": "vid:v15044gf0000dcbh2m7og65mo2v5ddd0",
+      "caption": "Accept or Regret.",
+      "frames": 835,
+      "on_screen_transmission": "7A-15 (verbatim duplicate)",
+      "bottom_avg_max_luma": 50.4,
+      "audio_era": "Era 1 (Bare SFX)"
+    },
+    {
+      "rank_from_newest": 12,
+      "id": "7716624047869578527",
+      "createTime_utc": "2026-12-07T18:02:57Z",
+      "snowflake_utc": "2026-12-07T18:02:23Z",
+      "comment_vid": "vid:v15044gf0000dcbf91fog65kmt722to0",
+      "caption": "Accept or Regret.",
+      "frames": 874,
+      "on_screen_transmission": "7A-15 (verbatim duplicate)",
+      "bottom_avg_max_luma": 47.78,
+      "audio_era": "Era 1 (Bare SFX)"
+    },
+    {
+      "rank_from_newest": 13,
+      "id": "7716593357782306079",
+      "createTime_utc": "2026-12-07T16:03:43Z",
+      "snowflake_utc": "2026-12-07T16:03:18Z",
+      "comment_vid": "vid:v15044gf0000dcbdh9nog65s86quuoa0",
+      "caption": "Accept or Regret.",
+      "frames": 874,
+      "on_screen_transmission": "7A-15 (verbatim duplicate)",
+      "bottom_avg_max_luma": 47.59,
+      "audio_era": "Era 1 (Bare SFX)"
+    },
+    {
+      "rank_from_newest": 14,
+      "id": "7716548426166521119",
+      "createTime_utc": "2026-12-07T13:09:26Z",
+      "snowflake_utc": "2026-12-07T13:08:56Z",
+      "comment_vid": "vid:v15044gf0000dcbatj7og65uq011dgg0",
+      "caption": "Accept or Regret.",
+      "frames": 874,
+      "on_screen_transmission": "7A-15 (verbatim duplicate)",
+      "bottom_avg_max_luma": 47.95,
+      "audio_era": "Era 1 (Bare SFX)"
+    }
+  ],
+  "transmission_7a18_or_spec_v3_spotted": false,
+  "comments_summary_anonymized": {
+    "total_reported_on_video": 10,
+    "top_level_reported_by_api": 8,
+    "top_level_retrieved": 8,
+    "replies_or_removed_delta": 2,
+    "creator_comments_or_pins": 0,
+    "creator_likes_on_top_level": 0,
+    "community_azrael_mention_posted_utc": "2026-12-09T20:46:09Z",
+    "community_azrael_mention_note": "Independent viewer commented 'Azrael huh?' 14m 55s after upload (0 likes, 0 replies at capture).",
+    "card_time_change_question_utc": "2026-12-09T21:46:12Z",
+    "unofficial_third_party_discord_invite_present": true,
+    "unofficial_discord_invite_code_redacted": true,
+    "usernames_and_ids_committed": 0
+  }
+}

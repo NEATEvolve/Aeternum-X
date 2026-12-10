@@ -1,0 +1,658 @@
+{
+  "checked_utc_window": "2026-12-10T14:06:29Z to 2026-12-10T14:13:35Z",
+  "baseline_228_rerun_summary": {
+    "checked_utc": "2026-12-10T14:04:27Z",
+    "dns_live": 4,
+    "dns_total": 228,
+    "rdap_unregistered_404": 76,
+    "rdap_total": 80,
+    "delta_vs_dec7": "DNS (4/228) and RDAP (76/80 404) unchanged. Only TLS delta: unrelated pre-existing Spanish AI site codexaeternum.com (created 2025-02-13) has an expired Let's Encrypt cert (issued 2026-09-09, 90-day expiry on 2026-12-08). Zero campaign domains."
+  },
+  "targeted_core_and_council_domains": {
+    "dns": {
+      "core_total": 60,
+      "core_live_count": 4,
+      "core_live": {
+        "coreaeternum.com": [
+          "15.197.142.173",
+          "3.33.152.147"
+        ],
+        "coreaeternum.org": [
+          "199.34.228.59"
+        ],
+        "aeternumcore.com": [
+          "13.248.169.48",
+          "76.223.54.146"
+        ],
+        "aeternumcore.io": [
+          "162.255.119.90"
+        ]
+      },
+      "council_total": 24,
+      "council_live_count": 0,
+      "council_live": {}
+    },
+    "rdap": {
+      "total": 35,
+      "unregistered_404": 31,
+      "entries": [
+        {
+          "domain": "aeternumcore.com",
+          "status": 200,
+          "created": "2025-08-04T13:01:01Z",
+          "changed": "2026-09-13T14:22:26Z",
+          "registrar": "Dynadot Inc",
+          "nameservers": [
+            "DNS.SHARKNAMES.COM",
+            "FASTDNS.SHARKNAMES.COM",
+            "NS1.ALIDNS.COM",
+            "NS2.ALIDNS.COM"
+          ]
+        },
+        {
+          "domain": "aeternumcore.io",
+          "status": 200,
+          "created": "2026-09-06T13:07:32.175Z",
+          "changed": "2026-09-11T13:08:16.218Z",
+          "registrar": "NameCheap, Inc.",
+          "nameservers": [
+            "dns1.registrar-servers.com",
+            "dns2.registrar-servers.com"
+          ]
+        },
+        {
+          "domain": "coreaeternum.com",
+          "status": 200,
+          "created": "2013-08-28T20:25:58Z",
+          "changed": "2025-08-29T18:36:25Z",
+          "registrar": "GoDaddy.com, LLC",
+          "nameservers": [
+            "NS33.DOMAINCONTROL.COM",
+            "NS34.DOMAINCONTROL.COM"
+          ]
+        },
+        {
+          "domain": "coreaeternum.org",
+          "status": 200,
+          "created": "2013-08-28T20:25:47.986Z",
+          "changed": "2026-10-12T20:26:21.656Z",
+          "registrar": "GoDaddy.com, LLC",
+          "nameservers": [
+            "ns77.domaincontrol.com",
+            "ns78.domaincontrol.com"
+          ]
+        }
+      ]
+    },
+    "verdict": "Unchanged vs. Dec 7: 4/60 core live (all pre-campaign false positives: coreaeternum.com/.org 2013-08-28, aeternumcore.com 2025-08-04, aeternumcore.io 2026-09-06), 0/24 council live, 31/35 RDAP 404."
+  },
+  "targeted_azrael_domains_and_ct": {
+    "trigger": "New keyword 'Protocol: Azrael has been invoked.' decoded from [TRANSMISSION // 7A-16].",
+    "bases_8": [
+      "azraelaeternum",
+      "azrael-aeternum",
+      "aeternumazrael",
+      "aeternum-azrael",
+      "protocolazrael",
+      "protocol-azrael",
+      "azraelprotocol",
+      "azrael-protocol"
+    ],
+    "dns": {
+      "total": 96,
+      "live_count": 0,
+      "live": {}
+    },
+    "rdap": {
+      "total": 40,
+      "unregistered_404": 40,
+      "entries": []
+    },
+    "certspotter_all_dec10": [
+      {
+        "domain": "aeternumsecret.com",
+        "status": 200,
+        "issuances": 0,
+        "latest_not_before": null
+      },
+      {
+        "domain": "arcanaaeternum.com",
+        "status": 200,
+        "issuances": 0,
+        "latest_not_before": null
+      },
+      {
+        "domain": "coreaeternum.com",
+        "status": 200,
+        "issuances": 0,
+        "latest_not_before": null
+      },
+      {
+        "domain": "coreaeternum.xyz",
+        "status": 200,
+        "issuances": 0,
+        "latest_not_before": null
+      },
+      {
+        "domain": "coreaeternum.org",
+        "status": 200,
+        "issuances": 6,
+        "latest_not_before": "2026-10-31T00:35:49Z"
+      },
+      {
+        "domain": "coreaeternum.io",
+        "status": 200,
+        "issuances": 0,
+        "latest_not_before": null
+      },
+      {
+        "domain": "aeternumcouncil.com",
+        "status": 200,
+        "issuances": 0,
+        "latest_not_before": null
+      },
+      {
+        "domain": "aeternuminitiation.com",
+        "status": 200,
+        "issuances": 0,
+        "latest_not_before": null
+      },
+      {
+        "domain": "azraelaeternum.com",
+        "status": 200,
+        "issuances": 0
+      },
+      {
+        "domain": "azraelaeternum.xyz",
+        "status": 200,
+        "issuances": 0
+      },
+      {
+        "domain": "protocolazrael.com",
+        "status": 429,
+        "error": "HTTP 429"
+      }
+    ],
+    "certspotter_note": "10/10 queried domains returned HTTP 200 (0 issuances on 9 campaign candidates; 6 issuances on positive control coreaeternum.org latest 2026-10-31T00:35:49Z); 11th query protocolazrael.com hit HTTP 429 Too Many Requests and stopped cleanly with zero retry bypass."
+  },
+  "multi_chain_tokens_extra": {
+    "dexscreener": {
+      "core.aeternum": {
+        "status": 200,
+        "pairs_count": 0,
+        "sample": []
+      },
+      "coreaeternum": {
+        "status": 200,
+        "pairs_count": 0,
+        "sample": []
+      },
+      "aeternumcouncil": {
+        "status": 200,
+        "pairs_count": 0,
+        "sample": []
+      },
+      "7A-15": {
+        "status": 200,
+        "pairs_count": 0,
+        "sample": []
+      },
+      "7A-16": {
+        "status": 200,
+        "pairs_count": 0,
+        "sample": []
+      },
+      "azrael aeternum": {
+        "status": 200,
+        "pairs_count": 1,
+        "sample": [
+          {
+            "chainId": "solana",
+            "name": "Arcana.Aeternum",
+            "symbol": "ARCANA",
+            "address": "EQZnKtDjDEjPDm98W7cW11mTojv2tiaW21hY35Ktmoon",
+            "created": "2026-11-29"
+          }
+        ]
+      },
+      "protocol azrael": {
+        "status": 200,
+        "pairs_count": 30,
+        "sample": [
+          {
+            "chainId": "robinhood",
+            "name": "WALL3",
+            "symbol": "WALL3",
+            "address": "0xc31d45f8A4F319553bB019fD042dfE375bd7d243",
+            "created": "2026-08-18"
+          },
+          {
+            "chainId": "robinhood",
+            "name": "RAXOL",
+            "symbol": "RAXOL",
+            "address": "0xf44702b17d9abD53815F703e772F35E9c71A53af",
+            "created": "2026-07-02"
+          },
+          {
+            "chainId": "robinhood",
+            "name": "ProjectVex",
+            "symbol": "VEX",
+            "address": "0x8Ff92566f2e81BDd68EDfAa8cde73942A723796b",
+            "created": "2026-07-03"
+          },
+          {
+            "chainId": "robinhood",
+            "name": "Virtuals Protocol",
+            "symbol": "VIRTUAL",
+            "address": "0xc6911796042b15d7Fa4F6CDe69e245DdCd3d9c31",
+            "created": "2026-07-02"
+          },
+          {
+            "chainId": "robinhood",
+            "name": "Virtuals Protocol",
+            "symbol": "VIRTUAL",
+            "address": "0xc6911796042b15d7Fa4F6CDe69e245DdCd3d9c31",
+            "created": "2026-07-04"
+          }
+        ]
+      },
+      "azrael.aeternum": {
+        "status": 200,
+        "pairs_count": 0,
+        "sample": []
+      }
+    },
+    "jupiter_lite": {
+      "core.aeternum": {
+        "status": 200,
+        "count": 0
+      },
+      "coreaeternum": {
+        "status": 200,
+        "count": 0
+      },
+      "aeternumcouncil": {
+        "status": 200,
+        "count": 0
+      },
+      "7A-15": {
+        "status": 200,
+        "count": 0
+      },
+      "7A-16": {
+        "status": 200,
+        "count": 0
+      },
+      "azrael.aeternum": {
+        "status": 200,
+        "count": 0
+      },
+      "azraelaeternum": {
+        "status": 200,
+        "count": 0
+      },
+      "protocol azrael": {
+        "status": 200,
+        "count": 0
+      }
+    },
+    "verdict": "Zero new campaign tokens for core.aeternum, coreaeternum, aeternumcouncil, 7A-15, 7A-16, or Azrael across DexScreener and Solana Jupiter Lite API."
+  },
+  "solana_unofficial_arcana_tx8_audit": {
+    "mint": "EQZnKtDjDEjPDm98W7cW11mTojv2tiaW21hY35Ktmoon",
+    "classification": "unofficial_ticker_squat_no_endorsement",
+    "privacy_note": "Retail seller wallet and ATA omitted per on-chain minimization rules; only public mint, bonding-curve pool, USDC mint, and protocol program/vault addresses retained.",
+    "checked_utc": "2026-12-10T14:04:37Z",
+    "rpc_slot_account_info": 479826500,
+    "lifetime_tx_count": 8,
+    "baseline_dec7_tx_count": 7,
+    "tx8_details": {
+      "signature": "HZqmorLWsKJnJtaBAhuJ32mFcyngCwZhN83ZM6aRYrhjSHHANTohrKPKTRCZJB9moHn7wXXQUbNhgVPWbMxib9J",
+      "block_time_utc": "2026-12-10T08:51:28Z",
+      "slot": 479738860,
+      "status": "ok",
+      "fee_lamports": 62215,
+      "route": "Jupiter v6 (JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4) -> Meteora DBC (dbcij3LWUppWqq96dh6gJWwBifmcGfLSB5D4DuSMaqN)",
+      "bonding_curve_pool": "EMtgGErzCbYxBPedzmGG6KWEa4dG2SetzsrPxEtsveZi",
+      "arcana_sold_ui": 2775411.440918,
+      "arcana_sold_pct_of_supply": 0.277541,
+      "curve_arcana_vault_before": 994619710.182683,
+      "curve_arcana_vault_after": 997395121.623601,
+      "remaining_circulating_outside_curve_ui": 2604878.376399,
+      "remaining_circulating_outside_curve_pct": 0.260488,
+      "usdc_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "curve_usdc_vault_before": 27.226631,
+      "curve_usdc_vault_after": 13.308571,
+      "gross_curve_usdc_outflow": 13.91806,
+      "seller_net_usdc_received": 12.928061,
+      "protocol_fee_usdc": 0.989999,
+      "seller_token_account_closed": true
+    },
+    "aggregator_snapshot": {
+      "jupiter_holders": 4,
+      "jupiter_holders_delta_vs_dec7": -1,
+      "jupiter_usd_price": 5.03894728017391e-06,
+      "jupiter_mcap": 5038.94728017391,
+      "jupiter_reported_liquidity_usd": 27.040730236775897,
+      "jupiter_liquidity_staleness_note": "Jupiter Lite API still displays stale liquidity=$27.04 (unchanged from Dec 7) and topHoldersPercentage=0.538% despite indexing tx #8 priceBlockId=479738860, holderCount=4, and stats24h sellVolume=$13.99; authoritative Solana RPC confirms actual curve USDC reserve fell -51.1% from 27.226631 to 13.308571 USDC.",
+      "jupiter_stats24h": {
+        "sellVolume": 13.985151931577308,
+        "numSells": 1,
+        "numTraders": 1
+      },
+      "dexscreener_pair": {
+        "dexId": "meteoradbc",
+        "pairAddress": "EMtgGErzCbYxBPedzmGG6KWEa4dG2SetzsrPxEtsveZi",
+        "priceUsd": "0.000005039",
+        "fdv": 5039.97,
+        "txns_h24": {
+          "buys": 0,
+          "sells": 1
+        },
+        "volume_h24": 13.98
+      }
+    }
+  },
+  "passive_copycat_and_azrael_handle_probes": {
+    "dec10_fraudulent_capture_context": "Forensic inspection of the user-captured Dec 10 fraudulent white-envelope video (18m 56.40s, MP4 creation_time 2026-12-10T05:00:48Z) found ZERO embedded @handle, Telegram URL, QR code, domain, checkout link, or wallet address; audio pairs a generic AI-TTS 'October 10th' Bitcoin script with a spliced $10,000 'DM me personally on TikTok / meet me on the other side' pitch.",
+    "tiktok_azrael_8": [
+      {
+        "handle": "@azrael.aeternum",
+        "exists": false,
+        "statusCode": 10221
+      },
+      {
+        "handle": "@aeternum.azrael",
+        "exists": false,
+        "statusCode": 10221
+      },
+      {
+        "handle": "@protocol.azrael",
+        "exists": false,
+        "statusCode": 10221
+      },
+      {
+        "handle": "@azrael.protocol",
+        "exists": false,
+        "statusCode": 10221
+      },
+      {
+        "handle": "@azraelaeternum",
+        "exists": false,
+        "statusCode": 10221
+      },
+      {
+        "handle": "@protocolazrael",
+        "exists": true,
+        "uid": "7481759631389344775",
+        "snowflake_utc": "2025-03-14T20:08:30Z",
+        "createTime_utc": "2025-04-20T02:06:16Z",
+        "followers": 499,
+        "following": 147,
+        "videos": 7,
+        "hearts": 352,
+        "classification": "pre_campaign_unrelated",
+        "note": "Pre-campaign 2025 Russian/Belarusian account (~19 months before Arcana Aeternum; display name, bio, and private Telegram invite omitted per OPSEC policy)."
+      },
+      {
+        "handle": "@protocol_azrael",
+        "exists": false,
+        "statusCode": 10221
+      },
+      {
+        "handle": "@azrael_aeternum",
+        "exists": false,
+        "statusCode": 10221
+      }
+    ],
+    "tiktok_dec10_white_oct10_16": [
+      {
+        "handle": "@alba.aeternum",
+        "exists": false,
+        "statusCode": 10221
+      },
+      {
+        "handle": "@solis.aeternum",
+        "exists": false,
+        "statusCode": 10221
+      },
+      {
+        "handle": "@aurora.aeternum",
+        "exists": false,
+        "statusCode": 10221
+      },
+      {
+        "handle": "@aeternum.white",
+        "exists": false,
+        "statusCode": 10221
+      },
+      {
+        "handle": "@white.envelope",
+        "exists": false,
+        "statusCode": 10221
+      },
+      {
+        "handle": "@the.white.envelope",
+        "exists": false,
+        "statusCode": 10221
+      },
+      {
+        "handle": "@dec10.aeternum",
+        "exists": false,
+        "statusCode": 10221
+      },
+      {
+        "handle": "@december10.aeternum",
+        "exists": false,
+        "statusCode": 10221
+      },
+      {
+        "handle": "@aeternum.dec10",
+        "exists": false,
+        "statusCode": 10221
+      },
+      {
+        "handle": "@aeternum.10dec",
+        "exists": false,
+        "statusCode": 10221
+      },
+      {
+        "handle": "@october10.secret",
+        "exists": false,
+        "statusCode": 10221
+      },
+      {
+        "handle": "@the.society.aeternum",
+        "exists": false,
+        "statusCode": 10221
+      },
+      {
+        "handle": "@aeternum.init",
+        "exists": false,
+        "statusCode": 10221
+      },
+      {
+        "handle": "@aeternum.initiation10",
+        "exists": false,
+        "statusCode": 10221
+      },
+      {
+        "handle": "@stella.aeternum",
+        "exists": false,
+        "statusCode": 10221
+      },
+      {
+        "handle": "@aeternum.lux",
+        "exists": true,
+        "uid": "7008042198295348226",
+        "snowflake_utc": "2021-09-15T06:22:55Z",
+        "createTime_utc": "2026-09-29T00:25:23Z",
+        "followers": 3,
+        "following": 3,
+        "videos": 0,
+        "hearts": 0,
+        "classification": "pre_campaign_unrelated",
+        "note": "Pre-campaign empty account (created 2026-09-29, 0 videos, empty bio)."
+      }
+    ],
+    "telegram_azrael_10": [
+      {
+        "handle": "@azraelaeternum",
+        "exists": false,
+        "classification": "unregistered"
+      },
+      {
+        "handle": "@azrael_aeternum",
+        "exists": false,
+        "classification": "unregistered"
+      },
+      {
+        "handle": "@aeternumazrael",
+        "exists": false,
+        "classification": "unregistered"
+      },
+      {
+        "handle": "@aeternum_azrael",
+        "exists": false,
+        "classification": "unregistered"
+      },
+      {
+        "handle": "@protocolazrael",
+        "exists": false,
+        "classification": "unregistered"
+      },
+      {
+        "handle": "@protocol_azrael",
+        "exists": false,
+        "classification": "unregistered"
+      },
+      {
+        "handle": "@azraelprotocol",
+        "exists": false,
+        "classification": "unregistered"
+      },
+      {
+        "handle": "@azrael_protocol",
+        "exists": false,
+        "classification": "unregistered"
+      },
+      {
+        "handle": "@protocolazrael_bot",
+        "exists": false,
+        "classification": "unregistered"
+      },
+      {
+        "handle": "@azraelaeternum_bot",
+        "exists": false,
+        "classification": "unregistered"
+      }
+    ],
+    "telegram_dec10_white_oct10_14": [
+      {
+        "handle": "@white_envelope",
+        "exists": false,
+        "classification": "unregistered"
+      },
+      {
+        "handle": "@thewhiteenvelope",
+        "exists": false,
+        "classification": "unregistered"
+      },
+      {
+        "handle": "@dec10initiation",
+        "exists": false,
+        "classification": "unregistered"
+      },
+      {
+        "handle": "@december10initiation",
+        "exists": false,
+        "classification": "unregistered"
+      },
+      {
+        "handle": "@aeternumdec10",
+        "exists": false,
+        "classification": "unregistered"
+      },
+      {
+        "handle": "@aeternum_dec10",
+        "exists": false,
+        "classification": "unregistered"
+      },
+      {
+        "handle": "@societydec10",
+        "exists": false,
+        "classification": "unregistered"
+      },
+      {
+        "handle": "@society_dec10",
+        "exists": false,
+        "classification": "unregistered"
+      },
+      {
+        "handle": "@october10secret",
+        "exists": false,
+        "classification": "unregistered"
+      },
+      {
+        "handle": "@october10th",
+        "exists": true,
+        "entity_type": "personal_account",
+        "classification": "unrelated_personal_account",
+        "note": "Empty-description personal account (display name redacted per privacy rules; 0 campaign indicators)."
+      },
+      {
+        "handle": "@solaeternum",
+        "exists": false,
+        "classification": "unregistered"
+      },
+      {
+        "handle": "@sol_aeternum",
+        "exists": false,
+        "classification": "unregistered"
+      },
+      {
+        "handle": "@theotherside10",
+        "exists": true,
+        "entity_type": "channel",
+        "extra": "2 subscribers",
+        "created_id1_utc": "2024-12-09T19:30:52Z",
+        "classification": "pre_campaign_unrelated",
+        "note": "2-subscriber empty channel created 2024-12-09 (2 years pre-campaign; display name redacted)."
+      },
+      {
+        "handle": "@aeternum10dec",
+        "exists": false,
+        "classification": "unregistered"
+      }
+    ],
+    "summary": {
+      "new_tiktok_handles_probed": 24,
+      "new_tiktok_campaign_matches": 0,
+      "cumulative_tiktok_handles_probed": 75,
+      "new_telegram_handles_probed": 24,
+      "new_telegram_campaign_matches": 0,
+      "cumulative_telegram_handles_probed": 168
+    }
+  },
+  "storefronts_and_directories_web_index": {
+    "checked_utc": "2026-12-10T14:11:00Z",
+    "storefronts_checked": [
+      "whop.com",
+      "linktr.ee",
+      "carrd.co",
+      "gumroad.com",
+      "skool.com",
+      "beacons.ai",
+      "patreon.com"
+    ],
+    "storefront_campaign_matches": 0,
+    "telegram_directories_checked": [
+      "tgstat.com",
+      "telemetr.io",
+      "combot.org",
+      "tlgrm.eu",
+      "lyzem.com"
+    ],
+    "telegram_directory_matches": 0
+  }
+}

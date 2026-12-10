@@ -1,0 +1,684 @@
+{
+  "audit_date_utc": "2026-12-10",
+  "subject": "Forensic audit of captured disavowed December 10 copycat video (white envelope / DM-bait prize pitch)",
+  "status_summary": {
+    "direct_file_forensics": "VERIFIED",
+    "knockoff_white_envelope_alignment": "CORROBORATED",
+    "source_account_handle_and_group_url": "UNVERIFIED",
+    "alleged_hidden_code_claim": "UNVERIFIED"
+  },
+  "raw_capture": {
+    "relative_path": "ignored/8d8db272-e4ea-4d9b-9027-1feed769414d.mp4",
+    "bytes": 101221358,
+    "sha256": "ad18a45a46f6c357cf19fb23a8e968c90afb20a3506c36a9e5cb569b8d6b564d",
+    "container": {
+      "major_brand": "mp42",
+      "compatible_brands": "isommp41mp42",
+      "top_level_atoms": [
+        {
+          "type": "ftyp",
+          "offset": 0,
+          "size": 28
+        },
+        {
+          "type": "mdat",
+          "offset": 28,
+          "size": 100518121
+        },
+        {
+          "type": "moov",
+          "offset": 100518149,
+          "size": 703209
+        }
+      ],
+      "trailing_bytes": 0,
+      "udta_meta_ilst_atoms": 0,
+      "total_atoms_parsed": 51,
+      "all_atoms_zero_unaccounted_bytes": true,
+      "mdat_header_bytes": 16,
+      "mdat_payload_bytes": 100518105,
+      "mdat_video_bytes": 98592617,
+      "mdat_audio_bytes": 1925488,
+      "mdat_unreferenced_gap_bytes": 0,
+      "mdat_overlap_bytes": 0,
+      "creation_time_utc": "2026-12-10T05:00:48Z",
+      "modification_time_utc": "2026-12-10T05:01:22Z",
+      "render_duration_seconds": 34,
+      "handlers": [
+        "Core Media Video",
+        "Core Media Audio"
+      ],
+      "duration_seconds": 1136.4,
+      "overall_bitrate_kbps": 712
+    },
+    "video_stream": {
+      "codec": "h264 (High)",
+      "pix_fmt": "yuv420p (tv, bt709)",
+      "width": 640,
+      "height": 480,
+      "aspect_ratio": "4:3",
+      "avg_fps": 22.4567,
+      "pre_splice_exact_fps": 20.0,
+      "post_splice_exact_fps": 24.0,
+      "tbr_fps": 30,
+      "bitrate_kbps": 694,
+      "total_frames_scanned": 25519,
+      "total_nal_units": 26402
+    },
+    "audio_stream": {
+      "codec": "aac (LC)",
+      "sample_rate_hz": 44100,
+      "channels": 1,
+      "bitrate_kbps": 13,
+      "bitrate_exact_avg_kbps": 13.55,
+      "esds_target_bitrate_bps": 32000,
+      "aac_frames": 48941,
+      "total_samples": 50113472,
+      "duration_seconds": 1136.3599
+    }
+  },
+  "visual_forensics": {
+    "countdown_segment": {
+      "time_range_s": [
+        0.0,
+        8.4
+      ],
+      "frames": "0-168",
+      "frame_count": 169,
+      "pre_splice_exact_fps": 20.0,
+      "digit_frame_counts_9_to_0": {
+        "9": 7,
+        "8": 19,
+        "7": 20,
+        "6": 20,
+        "5": 22,
+        "4": 19,
+        "3": 19,
+        "2": 20,
+        "1": 20,
+        "0": 3
+      },
+      "digit_0_tail": {
+        "frames": "166-168",
+        "frame_count": 3,
+        "pts_range_s": [
+          8.3,
+          8.4
+        ],
+        "duration_s": 0.1333
+      },
+      "description": "Silent monochrome vintage film-leader countdown from 9 down to 0 across frames 0-168 (0.000-8.400 s, including 3 frames / 0.133 s of digit '0' at frames 166-168 at exact 20.000 fps pre-splice) with sweeping radial clock wipe."
+    },
+    "envelope_segment": {
+      "time_range_s": [
+        8.4333,
+        1136.3333
+      ],
+      "frames": "169-25518",
+      "frame_count": 25350,
+      "post_15s_frame_count": 25219,
+      "envelope_color": "white / cream-parchment crinkled paper under pale cyan-white top spotlight on black background",
+      "wax_seal": {
+        "color": "dark burgundy / brown",
+        "emblem": "8-pointed starburst / sun-ray motif surrounding a central circle inside a circular border (NOT the official eye-in-a-triangle wax seal)",
+        "radial_bright_peaks_detected": 8,
+        "peak_angles_deg": [
+          29,
+          84,
+          137,
+          169,
+          216,
+          254,
+          284,
+          327
+        ]
+      },
+      "envelope_ever_opens": false,
+      "timeline_splice_frame": 8768,
+      "timeline_splice_s": 438.4,
+      "post_splice_exact_fps": 24.0,
+      "splice_border_artifact": {
+        "description": "1-pixel edge artifact along leftmost column x=0 (123 pixels, y=59..228) and rightmost column x=639 (4 pixels) appearing starting at t=438.400 s, aligned within 84 ms of the Voice 1 -> Voice 2 audio splice.",
+        "interior_mad_t100_vs_t500_excl_5px_border": 1.017,
+        "interior_max_diff_excl_5px_border": 18
+      },
+      "loop_periods_observed_s": {
+        "pre_splice_approx": 52,
+        "post_splice_exact": 135
+      }
+    },
+    "negative_layer_checks": {
+      "qr_codes_detected": 0,
+      "base64_transmission_overlays": 0,
+      "gold_masked_figure_overlay": 0,
+      "on_screen_handles_or_display_names": 0,
+      "on_screen_urls_or_telegram_links": 0,
+      "on_screen_wallets_or_checkout_links": 0,
+      "capture_client_ui_or_local_clocks": 0,
+      "post_15s_avg_bottom_border_max_luma": 27,
+      "post_15s_avg_top_border_max_luma": 78
+    }
+  },
+  "audio_forensics": {
+    "pre_speech_exact_zero_samples": 386730,
+    "pre_speech_silence_s": [
+      0.0,
+      8.7694
+    ],
+    "voice_1": {
+      "time_range_s": [
+        8.7694,
+        438.3163
+      ],
+      "duration_s": 429.547,
+      "voice_profile": "Synthetic-sounding American-accented male narrator (AI TTS cadence)",
+      "rms_linear": 0.05738,
+      "rms_dbfs": -24.82,
+      "peak_linear": 0.7241,
+      "clipped_samples": 0,
+      "psd_peak_db": -53.5,
+      "psd_minus_35db_max_freq_hz": 3607,
+      "band_power_db": {
+        "0.1_to_3k": -59.4,
+        "3_to_6k": -85.7,
+        "6_to_10k": -108.2,
+        "10_to_16k": -143.6
+      },
+      "word_count": 1022
+    },
+    "inter_voice_exact_zero_splice": {
+      "time_range_s": [
+        438.3163,
+        439.7441
+      ],
+      "duration_s": 1.4278
+    },
+    "voice_2": {
+      "time_range_s": [
+        439.7441,
+        462.8896
+      ],
+      "duration_s": 23.146,
+      "voice_profile": "Distinct deeper male speaker with South Asian accent, +5.31 dB higher RMS and +9.3 dB higher peak PSD than Voice 1",
+      "rms_linear": 0.10578,
+      "rms_dbfs": -19.51,
+      "peak_linear": 1.0,
+      "clipped_samples": 19,
+      "psd_peak_db": -44.2,
+      "psd_minus_35db_max_freq_hz": 4414,
+      "band_power_db": {
+        "0.1_to_3k": -54.4,
+        "3_to_6k": -69.2,
+        "6_to_10k": -96.7,
+        "10_to_16k": -122.5
+      },
+      "word_count": 62
+    },
+    "post_speech_exact_zero_samples": 29700038,
+    "post_speech_silence_s": [
+      462.8896,
+      1136.3599
+    ],
+    "post_speech_silence_duration_s": 673.4702,
+    "post_speech_silence_percent_of_file": 59.27,
+    "spectrogram_negative_check": {
+      "effective_aac_ceiling_khz": 9.1,
+      "band_9_5_to_12khz_median_db": -147.2,
+      "band_12_to_16khz_median_db": -147.6,
+      "band_16_to_22khz_median_db": -148.0,
+      "hidden_image_or_text_detected": false
+    },
+    "official_sfx_cross_correlation": {
+      "reference_file": "ignored/Transmission-7A-17.m4v",
+      "reference_bytes": 3993726,
+      "reference_sha256": "440cf7ef80419b2810d9288015a4415a02968cf4a120aa6c836a9591aef39156",
+      "reference_window_s": [
+        20.5,
+        29.2
+      ],
+      "searched_window_s": [
+        0.0,
+        470.0
+      ],
+      "max_abs_r": 0.06181,
+      "signed_r_at_peak": -0.06181,
+      "peak_lag_s": 0.005,
+      "official_three_gate_baseline_r_range": [
+        0.698,
+        0.818
+      ],
+      "sfx_reuse_verdict": "NEGATIVE (noise floor; zero shared audio asset)"
+    }
+  },
+  "transcript_analysis": {
+    "official_campaign_keyword_hits": {
+      "aeternum": 0,
+      "arcana": 0,
+      "initium": 0,
+      "codex": 0,
+      "core": 0,
+      "society": 0,
+      "gate": 0,
+      "order": 0,
+      "december_10": 0,
+      "january_1": 0,
+      "telegram": 0,
+      "lucifer": 0,
+      "azrael": 0,
+      "6pm_or_8pm_gmt": 0
+    },
+    "notable_spoken_markers": {
+      "october_10th_mentions": 2,
+      "tiktok_dm_call_to_action": "DM me personally on TikTok",
+      "prize_bait_amount": "$10,000",
+      "other_numeric_claims": [
+        "2027",
+        "2028",
+        "3.125 BTC",
+        "1.5625 BTC",
+        "$5,000 BTC",
+        "$500,000 BTC"
+      ]
+    },
+    "acrostic_check": {
+      "voice_1_paragraph_initials": "WFSTFFI",
+      "voice_2_sentence_initials": "TIABYPET",
+      "readable_acrostic_detected": false
+    },
+    "voice_1_verbatim": [
+      "Welcome. The moment you have all been waiting for is finally here. You were told that the future was impossible to predict. You were told that the markets would keep growing, that artificial intelligence would change everything, and that the biggest opportunities had already passed. You were wrong to believe them. I am going to tell you what happens next. Remember these dates because when the world catches up, you will understand why I came back to tell you this.",
+      "First, artificial intelligence. The AI boom is not over, it is going to get bigger. More money will pour into AI companies, data centers, chips, robotics, and autonomous AI agents. Businesses will race to automate everything, and investors will pay extraordinary prices for anything connected to artificial intelligence. But here is the problem. The technology will advance faster than the profits. Companies will spend billions building infrastructure while investors demand returns that many businesses simply cannot deliver. By 2027, the market will begin asking one question: where is the money? And in early 2028, the correction will hit. Overvalued AI companies will lose a huge portion of their market value. Startups that looked unstoppable will disappear. Companies that survived on hype will be forced to prove that their technology can actually make money. The technology itself will not disappear. The fantasy surrounding its valuation will. And when that happens, the market will begin separating real innovation from expensive speculation.",
+      "Second, AI agents and robotics. Before the correction, autonomous AI agents will become a much bigger part of everyday business. Companies will use them to write software, manage customer service, analyze data, and automate entire workflows. Robotics will follow the same path. Investors will rush to fund machines that can perform real-world tasks. But remember this. A revolutionary technology does not automatically make every company selling it a revolutionary investment. Some businesses will survive the correction and emerge stronger. Others will never recover. The winners will be the companies with real customers, sustainable revenue, and technology people actually need.",
+      "Third, the meme coin and AI crypto frenzy. As the AI narrative grows, crypto projects will attach the words AI, agents, and automation to almost everything. New tokens will launch, influencers will promote them, online communities will promise extraordinary returns, and people will rush in because they are afraid of missing the next big thing. Then liquidity will disappear. The weakest projects will collapse first. Tokens with no real utility will struggle to survive. Some investors will watch their portfolios lose most of their value. Do not confuse a powerful narrative with a valuable asset. The next popular token is not guaranteed to be the next successful investment.",
+      "Fourth, Bitcoin. Now listen carefully because this is where the story becomes interesting. Bitcoin will remain at the center of the digital asset market, but it will not move in a straight line upward. The next Bitcoin halving is expected around 2028. At that event, the mining reward will fall from 3.125 Bitcoin to 1.5625 Bitcoin per block. That is how Bitcoin's supply schedule works. But a smaller supply of newly mined Bitcoin does not guarantee an immediate price increase. Markets can fall even when supply is becoming scarcer. In my story, Bitcoin will suffer a devastating crash, reaching a price of just $5,000 around the next halving cycle. People will call it the end of Bitcoin. Headlines will declare that digital assets have failed. Investors who bought at much higher prices will panic. And while everyone is arguing about whether Bitcoin is finished, the next chapter will begin. The recovery. In this future, Bitcoin eventually reaches $500,000. Not overnight, not without volatility, and not without years of doubt, fear, and uncertainty. The people who survive that journey will understand something the market repeatedly teaches. An asset's future depends on adoption, liquidity, regulation, demand, and the price you pay for it. A target of $500,000 is a prediction in this story, not a guaranteed outcome.",
+      "Fifth, the next technological shift. After the AI correction, attention will move away from companies that merely promise artificial intelligence and toward businesses that use it to produce measurable results. Energy infrastructure, computing capacity, cybersecurity, automation, and practical robotics will become increasingly important as the digital economy expands. The biggest opportunities will not necessarily belong to the loudest companies. They will belong to the businesses that solve real problems and survive when easy money disappears. And that is the pattern you need to understand. First comes the excitement, then comes the speculation, then comes the correction, and finally the market begins to distinguish what is real from what was never sustainable.",
+      "I am not telling you to put your life savings into AI stocks, Bitcoin, or some random token with AI in its name. No one can guarantee these outcomes, and anyone who tells you otherwise is selling you certainty that the market does not offer. I am telling you to pay attention, question the crowd, understand the risks, and never confuse urgency with evidence. Because the most expensive words in the financial world are these: this time it is different. You have heard my timeline: AI, the correction, the crypto frenzy, the Bitcoin halving, and the recovery that follows. You do not need to believe every word I have said today. Remember it. Watch what happens. And when the future arrives, compare my words with reality. October 10th was the beginning of the conversation. The rest of the story is still ahead. And remember one last thing. This knowledge, if you use it wisely, could be worth millions of dollars to you. The difference between those who build wealth and those who miss the opportunity is often preparation. Start saving now. Start learning. Start studying these markets before everyone else starts talking about them. Because when the opportunities arrive, you won't have time to learn everything from scratch. Prepare today. Position yourself for tomorrow. And when the world finally sees what is happening, make sure you are not the one asking: why didn't I see this coming? The future rewards those who prepare for it. October 10th. Remember the date."
+    ],
+    "voice_2_verbatim": "This video contains a secret code, hidden within the words I speak. If you can figure it out, DM me personally on TikTok. And if you're the one who gets it right, $10,000 could be yours. But that's not all. You'll have to meet me on the other side. Pay close attention. Every word matters. The answer is hidden in plain sight."
+  },
+  "official_network_comparison": {
+    "telegram_post_3_disavowal": "2026-12-06T16:15:49Z t.me/aeternumsecret Post 3 explicitly disavowed any 'Initiation on 10 December' as 'not affiliated with the Society' and 'fraudulent'.",
+    "divergences": [
+      "White/cream envelope vs. official Black (@arcana), Red (@initium), and Gold (@codex) envelopes.",
+      "8-pointed starburst wax seal vs. official eye-in-a-triangle wax seal (and Telegram gold pyramid-in-laurel emblem).",
+      "Landscape 4:3 (640x480) static sealed envelope that never opens vs. portrait 9:16 envelopes opening to 'JANUARY 1ST, 6PM GMT'.",
+      "Zero shared audio SFX (max |r| = 0.06181 vs. 0.698-0.818 across the three official gates) and zero audio spectrogram.",
+      "Spoken script never mentions Aeternum/Society/Dec 10/Jan 1, instead citing 'October 10th' twice inside a generic AI/Bitcoin prediction monologue.",
+      "Explicit cash-prize DM solicitation ('$10,000 could be yours' / 'DM me personally on TikTok'), directly contradicting @arcana.aeternum's bio positioning and official one-way broadcast structure."
+    ]
+  },
+  "deep_stego_and_cryptanalysis": {
+    "overall_verdict": "VERIFIED CONCLUSIVE NEGATIVE",
+    "positive_controls_passed": "21/21",
+    "hidden_payloads_detected": 0,
+    "scope": "Exhaustive cryptanalysis (83,232 tests), full native float32 audio & ISO/IEC 14496-3 raw AAC bitstream parse (48,941/48,941 frames), and byte-exact MP4 container, H.264 NAL/SEI bitstream, VFR cadence, 25,519-frame loop-residual, 8x wax-seal microscopy, and bitplane/PoV audit.",
+    "text_and_cryptanalysis": {
+      "verdict": "VERIFIED NEGATIVE",
+      "total_tests_executed": 83232,
+      "tests_by_corpus": {
+        "voice_1": 38157,
+        "combined": 39225,
+        "voice_2": 5850
+      },
+      "positive_controls_passed": "7/7",
+      "positive_controls": [
+        "TESTCODE (8-letter acrostic)",
+        "PASSWORD (8-letter ROT13 acrostic)",
+        "AETERNUM (8-letter Vigenere acrostic, key OCTOBER)",
+        "SECRETXZ (8-letter Baconian word-length)",
+        "TREASURE (8-letter word-skip k=13, off=4)",
+        "CIPHERED (8-letter letter-ELS k=27, off=11)",
+        "HIDDEN (6-letter 8-bit ASCII word-length parity)"
+      ],
+      "dictionary_words": 19451,
+      "ground_truth_audio_verification": {
+        "status": "VERIFIED",
+        "verbatim_match_pct": 100.0,
+        "audio_clips_listened": 6,
+        "audio_span_s": [
+          8.0,
+          464.0
+        ],
+        "whisper_tiny_en_segments": 100,
+        "whisper_tiny_en_tokens": 1090,
+        "raw_tiny_asr_diffs_adjudicated_against_audio": 6,
+        "omissions_or_whispers_or_homophones_or_stutters": 0,
+        "acoustic_pause_cipher_checks": {
+          "voice_1_pauses": 162,
+          "voice_2_pauses": 10,
+          "signal_detected": false
+        },
+        "october_10th_utterances": [
+          {
+            "window_s": [
+              391.92,
+              393.98
+            ],
+            "rms_dbfs": -25.16,
+            "spectral_centroid_hz": 1211.9
+          },
+          {
+            "window_s": [
+              436.38,
+              437.6
+            ],
+            "rms_dbfs": -24.22,
+            "spectral_centroid_hz": 1314.6
+          }
+        ]
+      },
+      "passive_script_provenance": {
+        "verdict_tag": "VERIFIED (0 verbatim web hits) / CORROBORATED (LLM-generated script + Oct 10 crypto trope)",
+        "web_queries_tested": 14,
+        "verbatim_matches_found": 0,
+        "llm_fingerprints": [
+          "Mid-monologue persona breaks into fictional framing ('In my story, Bitcoin will suffer a devastating crash...' and 'A target of $500,000 is a prediction in this story, not a guaranteed outcome')",
+          "Boilerplate financial-advice disclaimer and 5-part 'First..Fifth' outline structure",
+          "Paraphrase of John Templeton's 'this time it is different' adage",
+          "'October 10th' aligns with the October 10, 2025 ('10/10') crypto liquidation trope; Voice 2 mirrors TikTok cash-prize DM-harvesting bait"
+        ]
+      },
+      "cipher_families_tested": [
+        "Acrostics & telestics (1st/2nd/3rd/last/2nd-last/middle across paragraphs, sentences, clauses, words + spoken-number expansion)",
+        "Word-skips (k=2..50 first & last letters + whole-word skips)",
+        "Letter-ELS (k=2..100 forward & reversed)",
+        "Mathematical sequences (Fibonacci, primes, squares, cubes, powers of 2, triangular; 0- & 1-indexed)",
+        "Book ciphers (countdown 9..1, spoken numbers, First..Fifth, anchor-flanking)",
+        "Classical ciphers (25 Caesar shifts, Atbash, reversed, rail-fence 2..6, 25 Vigenere keys, Gronsfeld)",
+        "Binary, 7- & 8-bit ASCII, Baconian (24 & 26), Morse, word-length, punctuation, and acoustic pause-duration ciphers",
+        "Homophones, NATO phonetic, chemical elements, colors, Greek letters, lexical outliers, Voice 2 anagrams/bridges, and true cross-boundary straddling words (>=2 + >=2)"
+      ],
+      "null_distribution_p_values": {
+        "voice_1": {
+          "word_skip_first_max_len": 7,
+          "word_skip_first_p": 0.1667,
+          "word_skip_last_max_len": 7,
+          "word_skip_last_p": 0.4333,
+          "letter_els_max_len": 8,
+          "letter_els_p": 0.2667,
+          "straddling_ge6_observed": 5,
+          "straddling_ge6_null_mean": 4.58,
+          "straddling_ge6_p": 0.425
+        },
+        "combined": {
+          "word_skip_first_max_len": 7,
+          "word_skip_first_p": 0.1,
+          "word_skip_last_max_len": 7,
+          "word_skip_last_p": 0.4,
+          "letter_els_max_len": 8,
+          "letter_els_p": 0.4,
+          "straddling_ge6_observed": 6,
+          "straddling_ge6_null_mean": 4.78,
+          "straddling_ge6_p": 0.3
+        },
+        "voice_2": {
+          "word_skip_first_max_len": 0,
+          "word_skip_first_p": 1.0,
+          "letter_els_max_len": 6,
+          "letter_els_p": 0.8667,
+          "straddling_ge6_observed": 1,
+          "straddling_ge6_null_mean": 0.3,
+          "straddling_ge6_p": 0.225
+        }
+      },
+      "false_positive_adjudications": [
+        {
+          "candidate": "Voice 2 alpha-only word-skip k=3, off=1, last-letters -> 'OTNIUTEKEOTSTEEREDRN' ('steered', N=100 shuffle p=0.0)",
+          "verdict": "FALSE POSITIVE: formed solely by English's top-6 word-final letters flanked by 13 gibberish characters (bigram_logp=-5.77), disappears completely under raw tokenization keeping '$10,000' ('OTNIUTEKEOTESLTEYYENT'), and carries zero thematic meaning."
+        }
+      ],
+      "operator_private_intent_status": "UNVERIFIED (strictly passive; zero DMs sent per safety rules)"
+    },
+    "audio_and_aac_bitstream": {
+      "verdict": "VERIFIED CONCLUSIVE NEGATIVE",
+      "aac_frames_parsed": 48941,
+      "parse_errors": 0,
+      "parse_success_pct": 100.0,
+      "positive_controls_passed": "10/10",
+      "native_float32_silence_audit": {
+        "nan_or_inf_samples": 0,
+        "trailing_exact_zero_float32_samples": 29699072,
+        "trailing_float32_max_abs": 0.0,
+        "trailing_float32_time_range_s": [
+          462.911565,
+          1136.359909
+        ],
+        "trailing_identical_4byte_00d00007_frames": 29002,
+        "trailing_sub_lsb_mdct_tail_samples": 966,
+        "trailing_sub_lsb_mdct_tail_max_dbfs": -96.42,
+        "trailing_exact_zero_int16_samples": 29700038,
+        "pre_speech_exact_zero_float32_samples": 383936,
+        "pre_speech_identical_4byte_00d00007_frames": 377,
+        "pre_speech_sub_lsb_mdct_onset_ms": 63.356,
+        "pre_speech_sub_lsb_mdct_onset_max_dbfs": -96.86,
+        "inter_voice_exact_zero_float32_samples": 59392,
+        "inter_voice_identical_4byte_00d00007_frames": 55
+      },
+      "pause_microscopy_and_spectrograms": {
+        "quiet_pauses_ge_0p15s_audited_plus_60db": 160,
+        "voice_1_quiet_pauses": 149,
+        "voice_2_quiet_pauses": 11,
+        "interior_band_100_8500hz_tonal_hits": 0,
+        "max_interior_tonal_excess_db": 15.88,
+        "max_interior_tonal_freq_hz": 172.3,
+        "boosted_pauses_whisper_no_speech_prob": 0.833,
+        "multi_nfft_sizes": [
+          512,
+          1024,
+          2048,
+          4096,
+          8192
+        ],
+        "high_band_4_to_11khz_30s_panels_inspected": 16,
+        "spectrogram_glyphs_or_ultrasonic_hits": 0
+      },
+      "reversed_audio_audit": {
+        "intelligible_backward_speech_hits": 0,
+        "backward_masked_envelope_suspects": 0,
+        "forward_attack_decay_ratio_median": {
+          "voice_1": 1.3369,
+          "voice_2": 1.3839
+        },
+        "reversed_control_attack_decay_ratio_median": {
+          "voice_1": 0.6383,
+          "voice_2": 0.6574
+        },
+        "mirror_spectrogram_r_range": [
+          0.072,
+          0.2274
+        ]
+      },
+      "infrasound_dc_and_modulation": {
+        "infrasound_0p67_to_20hz_spikes": 0,
+        "band_20_to_50hz_spikes": 0,
+        "mains_hum_50_60hz_hits": 0,
+        "band_50_to_100hz_spikes_voice2_vocal_f0_only": 12,
+        "max_1s_abs_dc_dbfs": -65.02,
+        "dc_step_modulation_hits": 0,
+        "cw_morse_or_narrowband_carriers": 0,
+        "dtmf_events": 0,
+        "sstv_vis_headers": 0,
+        "sstv_max_1900hz_leader_ms": 40,
+        "fsk_detections": 0,
+        "pause_quantization_code_detected": false
+      },
+      "intra_voice1_continuity_and_two_source_proofs": {
+        "voice_1_active_1s_windows": 813,
+        "intra_voice1_splices_detected": 0,
+        "voice_1_mfcc_dist_median": 0.971,
+        "voice_2_mfcc_dist_median": 2.793,
+        "october_10th_mfcc_dist_to_v1": 0.987,
+        "october_10th_v1_percentile": 51.9,
+        "october_10th_cos_v1": [
+          0.987,
+          0.9887
+        ],
+        "october_10th_cos_v2": [
+          0.7628,
+          0.7734
+        ],
+        "voice_2_hard_gated_4byte_00d00007_frames": 104,
+        "voice_1_hard_gated_4byte_00d00007_frames": 0,
+        "total_identical_4byte_00d00007_frames": 29538,
+        "dc_polarity_flip_v1_to_v2": [
+          0.0001,
+          -0.0004
+        ]
+      },
+      "iso_14496_3_raw_bitstream": {
+        "id_sce_count": 48941,
+        "id_end_count": 48941,
+        "id_dse_count": 0,
+        "id_fil_count": 0,
+        "id_pce_count": 0,
+        "nonzero_post_id_end_pad_bit_frames": 0,
+        "extra_bytes_after_id_end_frames": 0,
+        "ics_reserved_nonzero_frames": 0,
+        "elst_media_time_priming_samples": 2112,
+        "esds_target_bitrate_bps": 32000,
+        "esds_audio_specific_config_hex": "1208",
+        "esds_trailing_bytes": 0
+      }
+    },
+    "visual_container_and_h264_bitstream": {
+      "verdict": "VERIFIED CONCLUSIVE NEGATIVE",
+      "file_bytes": 101221358,
+      "video_frames": 25519,
+      "positive_controls_passed": "4/4",
+      "positive_controls": [
+        "1%-opacity single-frame flash (alpha=0.01, max_diff=3/255, 8,731 px > 1)",
+        "16 B unreferenced mdat gap (16/16 B recovered verbatim)",
+        "Synthetic H.264 SEI payloadType=5 (100% recovered verbatim)",
+        "Synthetic non-0xFF H.264 Filler NAL type=12 (100% flagged & recovered)"
+      ],
+      "mp4_container_and_mdat_coverage": {
+        "atoms_parsed": 51,
+        "unaccounted_atom_or_slack_bytes": 0,
+        "trailing_file_bytes": 0,
+        "udta_meta_ilst_uuid_free_skip_boxes": 0,
+        "mdat_payload_bytes": 100518105,
+        "mdat_video_bytes": 98592617,
+        "mdat_audio_bytes": 1925488,
+        "mdat_coverage_pct": 100.0,
+        "mdat_unreferenced_gap_bytes": 0,
+        "mdat_overlap_bytes": 0,
+        "elst_vide_media_time_ticks": 80,
+        "elst_hidden_video_frames": 0,
+        "export_toolchain": "Apple CoreMedia / VideoToolbox",
+        "export_window_utc": [
+          "2026-12-10T05:00:48Z",
+          "2026-12-10T05:01:22Z"
+        ],
+        "export_render_duration_s": 34
+      },
+      "h264_nal_and_sei_bitstream": {
+        "total_nals_parsed": 26402,
+        "non_idr_type1_count": 24636,
+        "idr_type5_count": 883,
+        "stss_exact_match": true,
+        "sei_type6_count": 883,
+        "filler_type12_count": 0,
+        "inband_sps_pps_count": 0,
+        "nonstandard_nal_count": 0,
+        "leftover_or_truncated_or_forbidden_nals": 0,
+        "sei_all_apple_videotoolbox_uuid": "47564adc-5c4c-433f-94ef-c5113cd143a8",
+        "sei_frame0_target_bitrate_bps": 700000,
+        "sei_repeat_frames_29_to_25511_count": 882,
+        "sei_bad_stop_byte_or_leftover_count": 0
+      },
+      "vfr_exact_cadence_proof": {
+        "timescale": 600,
+        "pre_splice_frames": "0-8767",
+        "pre_splice_pattern_ticks": [
+          20,
+          40
+        ],
+        "pre_splice_exact_fps": 20.0,
+        "post_splice_frames": "8768-25518",
+        "post_splice_12frame_pattern_ticks": [
+          40,
+          20,
+          20,
+          40,
+          20,
+          20,
+          20,
+          20,
+          40,
+          20,
+          20,
+          20
+        ],
+        "post_splice_exact_fps": 24.0,
+        "deviations_across_all_25519_frames": 0
+      },
+      "loop_duplication_and_mote_periodicity": {
+        "splice_frame": 8768,
+        "splice_pts_s": 438.4,
+        "single_frame_flash_at_splice": false,
+        "pre_splice_envelope_frames": 8599,
+        "pre_splice_residual_mad_median": 0.0905,
+        "pre_splice_residual_mad_max": 1.0124,
+        "pre_splice_residual_max_pixel_diff": 22,
+        "post_splice_envelope_frames": 16751,
+        "post_splice_loop_period_s": 135.0,
+        "post_splice_loop_period_frames": 3240,
+        "post_splice_exact_nal_sha256_duplication": {
+          "cycle0_post_ramp_vs_cycle1": "3134/3134",
+          "cycle1_vs_cycle2": "3240/3240",
+          "cycle1_vs_cycle3": "3240/3240",
+          "cycle1_vs_cycle4_pre_f23245": "1517/1517",
+          "exact_zero_mad_decoded_frames_vs_cycle0": 10813
+        },
+        "post_splice_phase_jump_frame": 23245,
+        "post_splice_phase_jump_pts_s": 1041.633,
+        "post_splice_post_jump_frames": 2274,
+        "post_splice_post_jump_mad_median": 0.0046,
+        "post_splice_post_jump_mad_max": 0.2839,
+        "post_splice_post_jump_max_pixel_diff": 11,
+        "stock_mote_period_pre_splice_s": 4.0,
+        "stock_mote_period_post_splice_s": 5.0
+      },
+      "microscopy_and_bitplane_pov": {
+        "wax_seal_8x_crop_px": "96x96 -> 768x768 at (316, 266)",
+        "wax_seal_or_fold_or_margin_inscriptions": 0,
+        "pre_vs_post_500frame_mean_interior_mad": 0.6708,
+        "pre_vs_post_500frame_mean_interior_max": 10.631,
+        "margin_500frame_max_luma": {
+          "top_y0_50": 77,
+          "bottom_y420_480": 24,
+          "left_x5_90": 19,
+          "right_x550_635": 14
+        },
+        "rgb_lsb_pov_chi2_per_dof": {
+          "R": 1.7549,
+          "G": 4.0125,
+          "B": 3.7601
+        },
+        "bitplane_or_lsb_stego_detected": false
+      }
+    }
+  },
+  "committed_figures": {
+    "01_countdown_and_white_envelope.png": {
+      "bytes": 450182,
+      "sha256": "40af3809fd740d2423e8faefd4d82e7af15704cd85595e73da4b2ba9400abc2e"
+    },
+    "02_envelope_hidden_layer_negative_check.png": {
+      "bytes": 1117572,
+      "sha256": "546d8f250f281d147516b59e4044e1d68384105b7e0f2f6c96467064f7ec11fb"
+    },
+    "03_audio_timeline_and_spectrogram.png": {
+      "bytes": 1234187,
+      "sha256": "adcaa582b97d29be7afa8359e7b41f109ba5bb73f7f60b4bc7249a5e99ff1530"
+    },
+    "04_wax_seal_8x_microscopy_and_margins.png": {
+      "bytes": 1202184,
+      "sha256": "b17f9dbc2549b599be01f62b3afb4c10e9779c5f9d91d433c2ff9bce9f3d36ed"
+    },
+    "05_silence_and_aac_bitstream_audit.png": {
+      "bytes": 310860,
+      "sha256": "70f5dc207f3d1585ddbc99063c7b8e814180708da507a31568e65d36160556ce"
+    }
+  }
+}

@@ -3,15 +3,16 @@
 Baseline sweep: **2026-12-06 (`17:43–17:45 UTC`)**  
 Follow-up sweep (`--crtsh` + CertSpotter + passive copycat scans): **2026-12-06 (`20:21–20:34 UTC`)**  
 Targeted `@core.aeternum` & `aeternumcouncil` sweep: **2026-12-07 (`10:05–10:16 UTC`)**  
-Status: `VERIFIED` *(reproducible via `tools/infra_radar.py`; full logs in [OSINT-And-Radar/2026-12-06](../Evidence/OSINT-And-Radar/2026-12-06/README.md), [Accounts/TikTok-Gates](../Evidence/Accounts/TikTok-Gates/README.md), and [OSINT-And-Radar/2026-12-07](../Evidence/OSINT-And-Radar/2026-12-07/README.md))*
+December 10 milestone & `Azrael` sweep: **2026-12-10 (`14:04–14:14 UTC`)**  
+Status: `VERIFIED` *(reproducible via `tools/infra_radar.py`; full logs in [OSINT-And-Radar/2026-12-06](../Evidence/OSINT-And-Radar/2026-12-06/README.md), [Accounts/TikTok-Gates](../Evidence/Accounts/TikTok-Gates/README.md), [OSINT-And-Radar/2026-12-07](../Evidence/OSINT-And-Radar/2026-12-07/README.md), and [OSINT-And-Radar/2026-12-10](../Evidence/OSINT-And-Radar/2026-12-10/README.md))*
 
 ## Summary
 
-**No dedicated external campaign infrastructure was detected ahead of the Dec 15–20 "Representative" window.** Across **`312` cumulative candidate domains** (`228` baseline + `60` `coreaeternum` + `24` `aeternumcouncil`), **`115` authoritative RDAP lookups** (`80` baseline + `25` core + `10` council), exact-domain Certificate Transparency checks (`CertSpotter`), multi-chain DexScreener and Solana Jupiter queries, web-index storefront checks, **`51` passive TikTok handle probes**, and **`144` cumulative passive Telegram handle probes** (`119` Dec 6 + `25` Dec 7), **zero** active external domains, storefronts, bots, or fresh campaign tokens trace to Arcana Aeternum beyond the TikTok network, `t.me/aeternumsecret`, and the unofficial Nov 29 Moonshot ticker-squat (`EQZn...moon`).
+**No dedicated external campaign infrastructure was detected through the December 10 milestone ahead of the Dec 15–20 "Representative" window.** Across **`408` cumulative candidate domains** (`228` baseline + `60` `coreaeternum` + `24` `aeternumcouncil` + **`96` `Azrael`**), **`155` authoritative RDAP lookups** (`147 / 155` `HTTP 404`; all `8` registered are pre-campaign false positives), exact-domain Certificate Transparency checks (`CertSpotter`), multi-chain DexScreener and Solana Jupiter queries, web-index storefront checks, **`75` cumulative passive TikTok handle probes** (`51` Dec 6 + `24` Dec 10), and **`168` cumulative passive Telegram handle probes** (`119` Dec 6 + `25` Dec 7 + `24` Dec 10), **zero** active external domains, storefronts, bots, or fresh campaign tokens trace to Arcana Aeternum beyond the TikTok network, `t.me/aeternumsecret`, and the unofficial Nov 29 Moonshot ticker-squat (`EQZn...moon`).
 
-A full `python tools\infra_radar.py` baseline re-run at **`2026-12-07 10:05:55 UTC`** ([Dec 7 LF log](../Evidence/OSINT-And-Radar/2026-12-07/infra_radar_2026-12-07.txt); prior Dec 6 `20:21:12 UTC` log [here](../Evidence/OSINT-And-Radar/2026-12-06/infra_radar_2026-12-06.txt)) matched the Dec 6 baseline across all DNS (`4 / 228` live), RDAP (`76 / 80` unregistered `404`), and TLS (`4` certificates); the only baseline delta was a tiny 7th lifetime holder-exit transaction on unofficial `ARCANA` (`EQZn...moon`, see §6 & [On-Chain Audit](On-Chain-Audit.md)).
+A full `python tools\infra_radar.py` baseline re-run at **`2026-12-10 14:04:27 UTC`** ([Dec 10 LF log](../Evidence/OSINT-And-Radar/2026-12-10/infra_radar_2026-12-10.txt); prior [Dec 7](../Evidence/OSINT-And-Radar/2026-12-07/infra_radar_2026-12-07.txt) & [Dec 6](../Evidence/OSINT-And-Radar/2026-12-06/infra_radar_2026-12-06.txt) logs) matched the Dec 6–7 baseline across all DNS (`4 / 228` live) and RDAP (`76 / 80` unregistered `404`); the only deltas were the routine `2026-12-08` expiry of unrelated `codexaeternum.com`'s 90-day Let's Encrypt certificate and a second retail exit (tx #8) on unofficial `ARCANA` (`EQZn...moon`, see §7 & [On-Chain Audit](On-Chain-Audit.md)).
 
-This establishes a clean **before** snapshot to diff against as **Dec 10**, **Dec 15–20**, and **Jan 1, 2027** approach.
+This establishes a clean **before** snapshot to diff against as **Dec 15–20** and **Jan 1, 2027** approach.
 
 ---
 
@@ -112,6 +113,22 @@ Triggered by `@arcana.aeternum` following 4th TikTok account **`@core.aeternum`*
 
 ---
 
+## 7. December 10 Milestone & `Azrael` Sweep — `2026-12-10 (14:04–14:14 UTC)` (`VERIFIED`)
+
+Triggered by the disavowed December 10 milestone and the new `[TRANSMISSION // 7A-16]` keyword **`Azrael`** (`Protocol: Azrael has been invoked.`). Full structured data: [targeted_infra_and_copycat_2026-12-10.json](../Evidence/OSINT-And-Radar/2026-12-10/targeted_infra_and_copycat_2026-12-10.json) and [Dec 10 OSINT README](../Evidence/OSINT-And-Radar/2026-12-10/README.md).
+
+- **Baseline `228` DNS / `80` RDAP (`14:04:27 UTC`):** **Unchanged** (`4 / 228` live pre-campaign false positives, `76 / 80` RDAP `404`; [infra_radar_2026-12-10.txt](../Evidence/OSINT-And-Radar/2026-12-10/infra_radar_2026-12-10.txt)). Only TLS delta: unrelated `codexaeternum.com`'s 90-day Let's Encrypt cert (`2026-09-09`) expired on `2026-12-08`.
+- **Re-checked `coreaeternum` (`60` DNS / `25` RDAP) & `aeternumcouncil` (`24` DNS / `10` RDAP):** Unchanged (`4 / 60` pre-campaign false positives on `core`; `0 / 24` live and `10 / 10` `404` on `council`).
+- **NEW `Azrael` / `protocolazrael` sweep (`96` DNS / `40` RDAP):** `8` bases (`azraelaeternum`, `azrael-aeternum`, `aeternumazrael`, `aeternum-azrael`, `protocolazrael`, `protocol-azrael`, `azraelprotocol`, `azrael-protocol`) × `12` TLDs (RDAP on `.com`/`.net`/`.org`/`.io`/`.xyz`) — **`0 / 96` live (`100%` NXDOMAIN)** and **`40 / 40` RDAP `404`**. Cumulative coverage across all sweeps: **`408` domains (`8` live, all pre-campaign)** and **`155` RDAP (`147` `404`)**.
+- **Exact-domain CertSpotter CT (`10 / 10` `HTTP 200`, clean stop at `HTTP 429` on #11):** **`0` issuances** on `9` candidate domains (`aeternumsecret.com`, `arcanaaeternum.com`, `coreaeternum.com`, `coreaeternum.xyz`, `coreaeternum.io`, `aeternumcouncil.com`, `aeternuminitiation.com`, `azraelaeternum.com`, `azraelaeternum.xyz`); **`6` issuances** on positive control **`coreaeternum.org`** (latest `not_before` `2026-10-31T00:35:49Z`, unchanged). Query #11 (`protocolazrael.com`) returned `HTTP 429 Too Many Requests` and probing halted cleanly without bypass.
+- **New passive handle probes (`24` TikTok + `24` Telegram — cumulative `75` TikTok / `168` Telegram, `0` campaign matches):**
+  - **TikTok (`24` new: `8` Azrael + `16` Dec 10 / white-envelope / Oct 10):** `22` not found (`statusCode: 10221`), **`2` pre-campaign unrelated** — `@protocolazrael` (created `2025-04-20T02:06:16Z`, `499` fol, `7` videos; personal bio & invite omitted) and `@aeternum.lux` (created `2026-09-29T00:25:23Z`, `3` fol, `0` videos, empty bio).
+  - **Telegram (`24` new: `10` Azrael + `14` Dec 10 / white-envelope / Oct 10):** `10 / 10` Azrael unregistered; `12 / 14` Dec 10/Oct 10 unregistered; **`2` existing unrelated** — `@october10th` (empty-description personal account, display name redacted) and `@theotherside10` (`2`-sub channel created `2024-12-09T19:30:52Z`, 2 years pre-campaign).
+- **Storefronts & Telegram directories (`14:11 UTC`):** **`0`** indexed pages matching `aeternumsecret`, `core.aeternum`, `arcana.aeternum`, or `protocol azrael` across `whop.com`, `linktr.ee`, `carrd.co`, `gumroad.com`, `skool.com`, `beacons.ai`, and `patreon.com`; **`0`** directory listings on TGStat, Telemetr, Combot, TLGRM, or Lyzem.
+- **Multi-chain tokens:** **`0` new campaign tokens** across DexScreener (`core.aeternum`, `coreaeternum`, `aeternumcouncil`, `7A-15`, `7A-16`, `azrael.aeternum`, `azrael aeternum`, `protocol azrael`) and Solana Jupiter Lite API. Unofficial Nov 29 Moonshot mint `EQZn...moon` logged lifetime **tx #8** on `2026-12-10T08:51:28Z` (second full retail exit cutting real curve USDC reserve `-51.1%` to `13.31 USDC`, holders `5 -> 4`; details in [On-Chain Audit](On-Chain-Audit.md)).
+
+---
+
 ## Re-Running Future Sweeps
 
 ```powershell
@@ -123,4 +140,4 @@ python tools\infra_radar.py
 python tools\infra_radar.py --crtsh
 ```
 
-Recommended re-check dates: **Dec 10**, **Dec 14**, **Dec 15–20** (Representative window), and **Dec 30 – Jan 1**.
+Recommended re-check dates: **Dec 14**, **Dec 15–20** (Representative window), and **Dec 30 – Jan 1**.

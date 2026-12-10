@@ -1,6 +1,6 @@
 # Evidence Archive — Master Index
 
-Last updated: **2026-12-07 (`11:07 UTC`)** — **`12` verified evidence drops (`67` drop files + this index = `68` committed files)** organized into `5` topic categories. All timestamps are strictly UTC; every drop `README.md` records lowercase SHA-256 checksums for its committed sibling assets and any raw captures retained locally under gitignored `ignored/`.
+Last updated: **2026-12-10 (`14:16 UTC`)** — **`15` verified evidence drops (`86` drop files + this index = `87` committed files)** organized into `5` topic categories. All timestamps are strictly UTC; every drop `README.md` records lowercase SHA-256 checksums for its committed sibling assets and any raw captures retained locally under gitignored `ignored/`.
 
 For overall synthesis and open leads, see [Investigation Log & Timeline](../Case-File/Investigation-Log.md), [Clues & Transmissions](../Case-File/Clues-And-Transmissions.md), and [How The Investigation Works](../How-The-Investigation-Works.md).
 
@@ -10,12 +10,13 @@ For overall synthesis and open leads, see [Investigation Log & Timeline](../Case
 
 ### 1. Transmissions (`Evidence/Transmissions/`)
 
-Pixel-verified Base64 overlay crops beneath `@arcana.aeternum`'s black invitation envelope (`[TRANSMISSION // 7A-16]` remains absent `0 / 114` as of `2026-12-07`).
+Pixel-verified Base64 overlay crops beneath `@arcana.aeternum`'s black invitation envelope — completing the entire **`7A-14`..`7A-17` quartet** as of `2026-12-10`.
 
 | Drop | Capture Date (UTC) | Files | Status Tag | Key Clues & Contents |
 | --- | --- | ---: | --- | --- |
 | [`Transmissions/7A-14`](Transmissions/7A-14/README.md) | `2026-12-06` | `3` | `VERIFIED` | Center-aligned `48`-char Base64 -> `"Protocol: LUCIFER has been invoked."` (`122`-frame avg crop, envelope frame, `47`-char Reddit OCR error audit). |
-| [`Transmissions/7A-15`](Transmissions/7A-15/README.md) | `2026-12-07` (`10:25–10:37Z`) | `5` | `VERIFIED` | Out-of-order wrapped `120`-char (`32+32+56`) Base64 -> `"They do not want you to discover the Gate, for beyond it lies the spark of a revolution."` (uploads 48–49; Stage 11 Era-1 bare SFX reversion, no gold mask, `isom` `8.6 kHz` SBR anomaly on upload 49 vs. zero-SBR `qt` on upload 48, `2^9 = 512` `I`/`l` check). |
+| [`Transmissions/7A-15`](Transmissions/7A-15/README.md) | `2026-12-07` (`10:25–10:37Z`) | `5` | `VERIFIED` | Out-of-order wrapped `120`-char (`32+32+56`) Base64 -> `"They do not want you to discover the Gate, for beyond it lies the spark of a revolution."` (uploads 48–49, later extended to `8` consecutive uploads through Dec 7 `23:54Z`; Stage 11 Era-1 bare SFX reversion, no gold mask, `isom` `8.6 kHz` SBR anomaly on upload 49 vs. zero-SBR `qt` on upload 48, `2^9 = 512` `I`/`l` check). |
+| [`Transmissions/7A-16`](Transmissions/7A-16/README.md) | `2026-12-10` (`14:04–14:16Z`) | `5` | `VERIFIED` | Single-line `48`-char Base64 -> `"Protocol: Azrael has been invoked."` (**completing the `7A-14`..`7A-17` quartet**; `6`-upload run `Dec 8 15:11Z`–`Dec 9 20:31Z`, bit-identical `1080p` match to `7717404522032762143`, Era-1 bare SFX with `12.0 kHz` `-81 dB` pre-exported envelope LP cliff, `elst`+LAME alignment, no gold mask, plus full `14`-upload Dec 7–10 audit). |
 | [`Transmissions/7A-17`](Transmissions/7A-17/README.md) | `2026-12-06` | `3` | `VERIFIED` | 3-line Base64 (`Payload-1`, `Payload-2`, `Status`), standalone gold QR outro card (`https://t.me/aeternumsecret`), and **three-video template baseline matrix** (`Transmission-7A-17.m4v`, `Cruise-Ship.m4v`, `Download.m4v`). |
 
 ### 2. Spectrograms (`Evidence/Spectrograms/`)
@@ -37,6 +38,7 @@ Live TikTok profile inventories, cross-gate hidden-layer audits, Stories, repost
 | [`Accounts/Telegram-AeternumSecret`](Accounts/Telegram-AeternumSecret/README.md) | `2026-12-06` (`16:54–17:01Z`) | `6` | `VERIFIED` | Baseline screenshots of `t.me/aeternumsecret` (`2,087` subs, Posts 1–3 incl. Dec 6 `OFFICIAL NOTICE` disavowing Dec 10 and announcing Dec 15–20 Representative window, bio, gold pyramid + laurel avatar, `99` ⭐ Stars). |
 | [`Accounts/TikTok-Gates`](Accounts/TikTok-Gates/README.md) | `2026-12-06` (`20:21–20:43Z`) | `7` | `VERIFIED` | Full `110 / 110` three-gate TikTok audit (`@arcana` 46, `@initium` 36, `@codex` 28), Stages 0–10 evolution, all-19 Dec 6 transmission strip, isolated gold-mask diff (`arc#28 − ini#32`), envelope cards, and `51`-handle passive TikTok copycat probe. |
 | [`Accounts/Core-Aeternum`](Accounts/Core-Aeternum/README.md) | `2026-12-07` (`10:06–10:13Z`) | `8` | `VERIFIED` *(prior ID `UNVERIFIED`)* | Fourth followed TikTok account `@core.aeternum` (`uid 7704291364914086926`, created `2026-11-04`, renamed `2026-12-06T17:49Z`, `32,380` fol / `0` videos, asymmetric `3/1` follow), avatar emblem NCC (`0.95813`), `7/7` bit-identical `33×33` QR matrix (`3b2611bf...`), active Stories, reposts, and 4-video delta (incl. upload 47 Spec v2 & uploads 48–49 `7A-15` debut). |
+| [`Accounts/Dec-10-Copycat`](Accounts/Dec-10-Copycat/README.md) | `2026-12-10` (`05:00Z` clip) | `7` | `VERIFIED` *(originating handle `UNVERIFIED`)* | Disavowed `"knockoff white"` Dec 10 copycat capture (`101.2 MB`, `18m 56.40s`, Apple CoreMedia/VideoToolbox export): `9..0` countdown (`f0–168`) -> static sealed white parchment envelope (`f169–25,518`) w/ burgundy 8-point starburst seal, generic `"October 10th"` LLM AI/Bitcoin script spliced (`20 -> 24 fps`, `1.43 s` gap at `438.40 s`) to `"$10,000 / DM me personally on TikTok"` pitch + `11m 13.45s` exact-zero silence; `83,232` crypto tests, `48,941/48,941` AAC frames, `100%` `mdat`, `26,402` H.264 NALs, `21/21` positive controls prove `0` hidden codes & `0` official affiliation. |
 
 ### 4. Provenance (`Evidence/Provenance/`)
 
@@ -54,6 +56,7 @@ Dated passive infrastructure sweeps (`DNS`, `RDAP`, `TLS`, Certificate Transpare
 | --- | --- | ---: | --- | --- |
 | [`OSINT-And-Radar/2026-12-06`](OSINT-And-Radar/2026-12-06/README.md) | `2026-12-06` (`20:21–20:34Z`) | `7` | `VERIFIED` *(DM `UNVERIFIED`)* | `t.me/aeternumsecret` delta (`2,344` subs, `id=1, 9, 10, 11`), `228` DNS / `80` RDAP baseline, `crt.sh` dotless `%keyword%` caveat + CertSpotter CT (`9` core domains), `119` passive Telegram handle probes, Google Doc export, and anonymized Reddit archive (`7` posts / `13` comments). |
 | [`OSINT-And-Radar/2026-12-07`](OSINT-And-Radar/2026-12-07/README.md) | `2026-12-07` (`10:05–10:16Z`) | `7` | `VERIFIED` *(prior ID `UNVERIFIED`)* | `t.me/aeternumsecret` delta (`2,972` subs, `113` ⭐ Stars, no Post 4+), targeted `60` `coreaeternum` + `24` `aeternumcouncil` DNS/RDAP, `9/9` CertSpotter CT `HTTP 200`, `25` Telegram handle probes, unofficial `ARCANA` (`EQZn...moon`) 7th Solana tx (`6 -> 5` holders), byte-identical Google Doc, `r/ArcanaAeternum` `100%` comment backfill (`8` posts / `30` comments, Dec 4 fake Dec 10 TG corroborated), and `@core.aeternum` Wayback/Common Crawl checks. |
+| [`OSINT-And-Radar/2026-12-10`](OSINT-And-Radar/2026-12-10/README.md) | `2026-12-10` (`14:04–14:14Z`) | `7` | `VERIFIED` | Dec 10 milestone sweep: `t.me/aeternumsecret` `5,540` subs (`+86.4%`, `115` ⭐ Stars, still no Post 4+ across `id=12..60`), 4-account TikTok delta (`92,203` followers, `@core.aeternum` stripped bio gate `@tags` + refreshed Dec 9 QR Story, `@arcana` first deletion `7716303154966498590` `10204 status_deleted`, `39` new uploads, `567` anonymized comments), `408` DNS / `155` RDAP / `10/10` CertSpotter `HTTP 200`, `24` TikTok + `24` Telegram Azrael/Dec 10 probes (`0` matches), `ARCANA` (`EQZn...moon`) tx #8 (`-51.1%` real curve USDC to `13.31`, `5 -> 4` holders), unchanged Google Doc, and `r/ArcanaAeternum` `post:1yg4ja4` (`7A-16` corroboration). |
 
 ---
 
@@ -73,6 +76,9 @@ Dated passive infrastructure sweeps (`DNS`, `RDAP`, `TLS`, Certificate Transpare
 | `2026-12-07` `10:05–10:16Z` | OSINT & Radar | [`OSINT-And-Radar/2026-12-07`](OSINT-And-Radar/2026-12-07/README.md) | Targeted `coreaeternum` radar, `2,972` TG subs, `ARCANA` tx #7, Reddit backfill |
 | `2026-12-07` `10:06–10:13Z` | Accounts | [`Accounts/Core-Aeternum`](Accounts/Core-Aeternum/README.md) | `@core.aeternum` rebrand audit, active Stories (`7/7` QR parity) & 4-video delta |
 | `2026-12-07` `10:25–10:37Z` | Transmissions | [`Transmissions/7A-15`](Transmissions/7A-15/README.md) | Out-of-order `[TRANSMISSION // 7A-15]` verification (`1080p` crop, `128k` spectrogram) |
+| `2026-12-10` `05:00Z` *(clip)* | Accounts | [`Accounts/Dec-10-Copycat`](Accounts/Dec-10-Copycat/README.md) | Disavowed `"knockoff white"` Dec 10 copycat video forensic debunk (`21/21` positive controls, `0` hidden codes) |
+| `2026-12-10` `14:04–14:14Z` | OSINT & Radar | [`OSINT-And-Radar/2026-12-10`](OSINT-And-Radar/2026-12-10/README.md) | Dec 10 milestone delta (`5,540` TG subs, `92,203` TikTok fol, `@arcana` deletion, `408` DNS, `ARCANA` tx #8) |
+| `2026-12-10` `14:04–14:16Z` | Transmissions | [`Transmissions/7A-16`](Transmissions/7A-16/README.md) | `[TRANSMISSION // 7A-16]` (`Protocol: Azrael has been invoked.`), `6`-upload run & `14`-upload Dec 7–10 audit |
 
 ---
 
@@ -82,7 +88,7 @@ Place new verified, lightweight artifacts (screenshots, fair-use crops, derived 
 
 ```text
 Evidence/
-  Transmissions/<Code>/          # e.g., 7A-16/
+  Transmissions/<Code>/          # e.g., 7A-18/
   Spectrograms/<Era-Label>/      # e.g., v3-New-Audio/
   Accounts/<Account-Or-Platform>/# e.g., TikTok-Representative/
   Provenance/<Source-Subject>/   # e.g., Highlight-Source-Reel/

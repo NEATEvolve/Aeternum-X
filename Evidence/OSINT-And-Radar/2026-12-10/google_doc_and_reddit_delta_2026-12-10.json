@@ -1,0 +1,344 @@
+{
+  "audit_utc": "2026-12-10T14:07:04Z",
+  "privacy_note": "All r/ArcanaAeternum contributor handles are anonymized via a verified 1-to-1 bijection (contrib_1..contrib_7) preserving the exact Dec 6 and Dec 7 assignments. Third-party Discord invite codes and third-party Google Drive links are redacted.",
+  "google_doc_public_tracker": {
+    "url": "https://docs.google.com/document/d/1bPOiOtBF1lrZr5570UOKRvy3fn6n8svYB46zPEFbK44/edit",
+    "status_tag": "VERIFIED",
+    "txt_export": {
+      "fetched_utc": "2026-12-10T14:06:18Z",
+      "http_status": 200,
+      "error": null,
+      "bytes": 5758,
+      "sha256": "22c55bf893480c091a424f1dcd2edb1235b0b05abbf7cff0a098c94a3ecda8d5",
+      "has_utf8_bom": true,
+      "has_crlf": true,
+      "raw_char_len": 5752,
+      "lf_no_bom_char_len": 5677,
+      "line_count": 75,
+      "matches_dec6_dec7_baseline_sha256": true,
+      "first_line": "Arcana Aeternum / \"Accept or Regret\" TikTok mystery: what we know so far (as of Dec 4)"
+    },
+    "html_export": {
+      "fetched_utc": "2026-12-10T14:06:19Z",
+      "http_status": 200,
+      "error": null,
+      "bytes": 19459,
+      "sha256": "3bfb58480d472c27b69514900d218ab297a605bd8efc5862070a83075830f68a",
+      "href_count": 0,
+      "img_count": 0,
+      "comment_anchor_count": 0
+    },
+    "delta_vs_dec6_and_dec7": "Unchanged byte-for-byte in TXT export (5,758 B, SHA-256 22c55bf8...a3ecda8d5, 0-char delta; still titled as of Dec 4). HTML export differs by +24 B vs. Dec 7 solely from dynamic server-side CSS class renumbering; 0 href, 0 img, 0 comments."
+  },
+  "direct_reddit_access": {
+    "checked_utc": "2026-12-10T14:06:20Z",
+    "new_json_status": 403,
+    "rss_status": 404,
+    "note": "Direct unauthenticated Reddit endpoints remain blocked (HTTP 403 new.json, HTTP 404 .rss); zero bypass attempted."
+  },
+  "arctic_shift_r_ArcanaAeternum": {
+    "api_base": "https://arctic-shift.photon-reddit.com/api/",
+    "baseline_dec7_posts": 8,
+    "current_dec10_posts": 9,
+    "new_posts_count": 1,
+    "baseline_dec7_comments": 30,
+    "current_dec10_comments": 31,
+    "new_comments_count": 1,
+    "metadata_num_comments_sum": 31,
+    "archive_comment_coverage_pct": 100.0,
+    "unique_contributors_count": 7,
+    "contributor_labels": [
+      "contrib_1",
+      "contrib_2",
+      "contrib_3",
+      "contrib_4",
+      "contrib_5",
+      "contrib_6",
+      "contrib_7"
+    ],
+    "contributor_activity_totals": {
+      "contrib_1": 3,
+      "contrib_2": 13,
+      "contrib_3": 6,
+      "contrib_4": 10,
+      "contrib_5": 1,
+      "contrib_6": 4,
+      "contrib_7": 3
+    },
+    "subreddit_subscribers_latest_observed": 15,
+    "key_delta_highlights": [
+      {
+        "item": "post:1yg4ja4",
+        "created_utc": "2026-12-08T18:28:40Z",
+        "retrieved_on_utc": "2026-12-08T18:28:52Z",
+        "author_anonymized": "contrib_3",
+        "title": "Newest transmission 7a-16",
+        "selftext": "Translates to protocol Azreal has been invoked",
+        "significance": "Independently corroborates that [TRANSMISSION // 7A-16] ('Protocol: Azrael has been invoked.') debuted on 2026-12-08 (matching the 2026-12-08T15:22:53Z TikTok comment on 7716950907560283422; note community typo 'Azreal').",
+        "evidence_tag": "VERIFIED (archive record) / CORROBORATED (community decode)"
+      },
+      {
+        "item": "cmt:19trrmies17ol",
+        "created_utc": "2026-12-07T16:13:09Z",
+        "retrieved_on_utc": "2026-12-07T21:29:29Z",
+        "author_anonymized": "contrib_1",
+        "thread_id": "1yel9hd",
+        "body": "Pinned!",
+        "significance": "Subreddit founder contrib_1 pinned contrib_7's unofficial community Discord thread (1yel9hd now stickied=true; invite code redacted; server not joined).",
+        "evidence_tag": "VERIFIED"
+      }
+    ],
+    "keyword_scan_matrix_all_40_items": {
+      "7A-16": {
+        "hit_count": 1,
+        "matching_ids": [
+          "post:1yg4ja4"
+        ]
+      },
+      "Azrael / Azreal": {
+        "hit_count": 1,
+        "matching_ids": [
+          "post:1yg4ja4"
+        ]
+      },
+      "7A-15": {
+        "hit_count": 0,
+        "matching_ids": []
+      },
+      "core.aeternum / coreaeternum": {
+        "hit_count": 0,
+        "matching_ids": []
+      },
+      "10 December / December 10 / Dec 10": {
+        "hit_count": 1,
+        "matching_ids": [
+          "cmt:19tmq5xd9bb1e"
+        ]
+      },
+      "October 10 / $10,000 / white envelope": {
+        "hit_count": 0,
+        "matching_ids": []
+      },
+      "Bund der Perfektibilisten": {
+        "hit_count": 0,
+        "matching_ids": []
+      },
+      "Instagram / IG riddle": {
+        "hit_count": 4,
+        "matching_ids": [
+          "cmt:19tmwx9x1t8ps",
+          "cmt:19tmx4hb5h275",
+          "cmt:19tmx685a9pb9",
+          "post:1yd01ql"
+        ]
+      },
+      "DM screenshot / veil": {
+        "hit_count": 1,
+        "matching_ids": [
+          "cmt:19ton7bzvrurl"
+        ]
+      },
+      "discord": {
+        "hit_count": 3,
+        "matching_ids": [
+          "cmt:19tqdffqyep37",
+          "cmt:19tqdfsmub5gl",
+          "post:1yel9hd"
+        ]
+      }
+    },
+    "posts_all_9": [
+      {
+        "id": "1y8qq4n",
+        "delta_status": "in_dec7_baseline",
+        "created_utc": "2026-11-29T21:59:29Z",
+        "retrieved_on_utc": "2026-11-29T21:59:48Z",
+        "author_anonymized": "contrib_1",
+        "title": "What is known so far",
+        "selftext": "The TikTok page arcana aeternum started podding videos these Videos start as popular videos fade to an envelope alluding to an event Jan 1\n\nThis is your official invitatin January 1st, Spm GIMT  \nFew are called to seeke.  \nFewer still shall enter\n\nStarting yesterday \n\nHad the following text at the bottom \n\n\\[TRANSMISSION // 7A-14\\]  \nUHJvdG9jb2w6lExVQ0|GRVlgaGFz|GJZW4gaW52b2tIZC4=  \nI/END OF TRANSMISSION\n\nThe main account follows two smaller accounts   \nInitium.Aeternum  \nCodex.Aeternum",
+        "url": "https://www.reddit.com/r/ArcanaAeternum/comments/1y8qq4n/what_is_known_so_far/",
+        "permalink": "https://www.reddit.com/r/ArcanaAeternum/comments/1y8qq4n/what_is_known_so_far/",
+        "num_comments_meta": 12,
+        "score": 2,
+        "stickied": false,
+        "subreddit_subscribers_at_capture": 1,
+        "removed_by_category": null
+      },
+      {
+        "id": "1ycyvvc",
+        "delta_status": "in_dec7_baseline",
+        "created_utc": "2026-12-04T20:43:55Z",
+        "retrieved_on_utc": "2026-12-04T20:44:08Z",
+        "author_anonymized": "contrib_2",
+        "title": "What I know as of 12-4-26",
+        "selftext": "[removed]",
+        "url": "https://www.reddit.com/gallery/1ycyvvc",
+        "permalink": "https://www.reddit.com/r/ArcanaAeternum/comments/1ycyvvc/what_i_know_as_of_12426/",
+        "num_comments_meta": 0,
+        "score": 1,
+        "stickied": false,
+        "subreddit_subscribers_at_capture": 6,
+        "removed_by_category": "reddit"
+      },
+      {
+        "id": "1yd01ql",
+        "delta_status": "in_dec7_baseline",
+        "created_utc": "2026-12-04T21:32:51Z",
+        "retrieved_on_utc": "2026-12-04T21:33:06Z",
+        "author_anonymized": "contrib_3",
+        "title": "Latest image",
+        "selftext": "The latest image that they released along with their QR code in the highlights on The tick tock page is from a Instagram account the title of the AI piece is a video called secrets of Giza made with higgsfield AI and the artist name on Instagram aras4rt ",
+        "url": "https://i.redd.it/8r3amoiv2m5i1.png",
+        "permalink": "https://www.reddit.com/r/ArcanaAeternum/comments/1yd01ql/latest_image/",
+        "num_comments_meta": 7,
+        "score": 3,
+        "stickied": false,
+        "subreddit_subscribers_at_capture": 6,
+        "removed_by_category": null
+      },
+      {
+        "id": "1yd1co2",
+        "delta_status": "in_dec7_baseline",
+        "created_utc": "2026-12-04T22:29:16Z",
+        "retrieved_on_utc": "2026-12-04T22:29:23Z",
+        "author_anonymized": "contrib_2",
+        "title": "What I know so far",
+        "selftext": "[removed]",
+        "url": "https://www.reddit.com/r/ArcanaAeternum/comments/1yd1co2/what_i_know_so_far/",
+        "permalink": "https://www.reddit.com/r/ArcanaAeternum/comments/1yd1co2/what_i_know_so_far/",
+        "num_comments_meta": 0,
+        "score": 1,
+        "stickied": false,
+        "subreddit_subscribers_at_capture": 6,
+        "removed_by_category": "reddit"
+      },
+      {
+        "id": "1yd1fa5",
+        "delta_status": "in_dec7_baseline",
+        "created_utc": "2026-12-04T22:32:30Z",
+        "retrieved_on_utc": "2026-12-04T22:32:37Z",
+        "author_anonymized": "contrib_2",
+        "title": "I keep trying to post but reddit filters keep deleting my stuff",
+        "selftext": "So I compiled everything into a google doc: [https://docs.google.com/document/d/1bPOiOtBF1lrZr5570UOKRvy3fn6n8svYB46zPEFbK44/edit?usp=sharing](https://docs.google.com/document/d/1bPOiOtBF1lrZr5570UOKRvy3fn6n8svYB46zPEFbK44/edit?usp=sharing)",
+        "url": "https://www.reddit.com/r/ArcanaAeternum/comments/1yd1fa5/i_keep_trying_to_post_but_reddit_filters_keep/",
+        "permalink": "https://www.reddit.com/r/ArcanaAeternum/comments/1yd1fa5/i_keep_trying_to_post_but_reddit_filters_keep/",
+        "num_comments_meta": 6,
+        "score": 3,
+        "stickied": false,
+        "subreddit_subscribers_at_capture": 6,
+        "removed_by_category": null
+      },
+      {
+        "id": "1yeds6s",
+        "delta_status": "in_dec7_baseline",
+        "created_utc": "2026-12-06T16:16:08Z",
+        "retrieved_on_utc": "2026-12-06T16:16:17Z",
+        "author_anonymized": "contrib_4",
+        "title": "Latest Spectrogram",
+        "selftext": "Maybe someone else can do what I'm too ignorant to accomplish, but here's what I've got so far.\n\nAudio file below. ",
+        "url": "https://i.redd.it/py6xt547sy5i1.png",
+        "permalink": "https://www.reddit.com/r/ArcanaAeternum/comments/1yeds6s/latest_spectrogram/",
+        "num_comments_meta": 0,
+        "score": 1,
+        "stickied": false,
+        "subreddit_subscribers_at_capture": 11,
+        "removed_by_category": null
+      },
+      {
+        "id": "1yedxam",
+        "delta_status": "in_dec7_baseline",
+        "created_utc": "2026-12-06T16:22:04Z",
+        "retrieved_on_utc": "2026-12-06T16:22:17Z",
+        "author_anonymized": "contrib_4",
+        "title": "2nd Spectrogram",
+        "selftext": "Maybe someone else can do what I'm too ignorant to accomplish, but here's what I've got so far.\n\nAudio file:\n\n[REDACTED_GOOGLE_DRIVE_URL]",
+        "url": "https://i.redd.it/yx54lfb9ty5i1.png",
+        "permalink": "https://www.reddit.com/r/ArcanaAeternum/comments/1yedxam/2nd_spectrogram/",
+        "num_comments_meta": 5,
+        "score": 3,
+        "stickied": false,
+        "subreddit_subscribers_at_capture": 11,
+        "removed_by_category": null
+      },
+      {
+        "id": "1yel9hd",
+        "delta_status": "in_dec7_baseline",
+        "created_utc": "2026-12-06T21:28:57Z",
+        "retrieved_on_utc": "2026-12-06T21:29:07Z",
+        "author_anonymized": "contrib_7",
+        "title": "Discord server: discord.gg/[REDACTED]",
+        "selftext": "We are building a community with all the people interested in the arcana thing, please join so we can discuss what it could be",
+        "url": "https://www.reddit.com/r/ArcanaAeternum/comments/1yel9hd/",
+        "permalink": "https://www.reddit.com/r/ArcanaAeternum/comments/1yel9hd/",
+        "num_comments_meta": 1,
+        "score": 1,
+        "stickied": true,
+        "subreddit_subscribers_at_capture": 11,
+        "removed_by_category": null
+      },
+      {
+        "id": "1yg4ja4",
+        "delta_status": "new_since_dec7_1016z",
+        "created_utc": "2026-12-08T18:28:40Z",
+        "retrieved_on_utc": "2026-12-08T18:28:52Z",
+        "author_anonymized": "contrib_3",
+        "title": "Newest transmission 7a-16",
+        "selftext": "Translates to protocol Azreal has been invoked",
+        "url": "https://www.reddit.com/r/ArcanaAeternum/comments/1yg4ja4/newest_transmission_7a16/",
+        "permalink": "https://www.reddit.com/r/ArcanaAeternum/comments/1yg4ja4/newest_transmission_7a16/",
+        "num_comments_meta": 0,
+        "score": 4,
+        "stickied": false,
+        "subreddit_subscribers_at_capture": 15,
+        "removed_by_category": null
+      }
+    ],
+    "new_comments_since_dec7_1": [
+      {
+        "id": "19trrmies17ol",
+        "thread_id": "1yel9hd",
+        "parent_id": "t3_1yel9hd",
+        "delta_category": "new_since_dec7_1016z",
+        "created_utc": "2026-12-07T16:13:09Z",
+        "retrieved_on_utc": "2026-12-07T21:29:29Z",
+        "author_anonymized": "contrib_1",
+        "score": 1,
+        "edited": false,
+        "body": "Pinned!",
+        "note": "Posted by subreddit founder/moderator (contrib_1) pinning contrib_7's unofficial community Discord post 1yel9hd (stickied=true)."
+      }
+    ]
+  },
+  "arctic_shift_r_ARG_delta": {
+    "posts_since_dec7_1016z": {
+      "count": 14,
+      "earliest_created_utc": "2026-12-07T13:39:13Z",
+      "latest_created_utc": "2026-12-10T03:51:06Z",
+      "latest_retrieved_on_utc": "2026-12-10T03:51:17Z",
+      "campaign_hits": 0,
+      "disambiguated_false_positive": "1yg18h3 ('The Snagged Hunt' lighthouse keeper $15,000 hunt mentioning 'Dec 10' — unrelated ARG)"
+    },
+    "comments_since_dec7_1016z": {
+      "count": 19,
+      "earliest_created_utc": "2026-12-07T13:39:13Z",
+      "latest_created_utc": "2026-12-10T03:15:58Z",
+      "latest_retrieved_on_utc": "2026-12-10T06:39:07Z",
+      "campaign_hits": 0
+    },
+    "thread_1yd1od6_num_comments": 4,
+    "thread_1yd1od6_unchanged_vs_dec7": true
+  },
+  "arctic_shift_timeout_transparency": {
+    "note": "Unfiltered / full-history subreddit scans and body-keyword queries (r/ArcanaAeternum sort=asc without narrow bounds, r/ARG body=aeternum/Perfektibilisten/7A-16, r/InternetMysteries query=aeternum) returned HTTP 422 ('Timeout. Maybe slow down a bit'). Respected cleanly without aggressive retries; full r/ArcanaAeternum post inventory (9/9) was retrieved via sort=desc&limit=15 (HTTP 200) and post-Dec-7 comments via after=1796638560 (HTTP 200), corroborated by /api/posts/ids on all 8 baseline posts + 1yd1od6 (HTTP 200)."
+  },
+  "web_index_checks_dec10": {
+    "queries_run": 8,
+    "findings": [
+      "site:reddit.com/r/ArcanaAeternum confirmed only existing baseline threads + new post 1yg4ja4 ('Protocol Azreal has been invoked'); zero unarchived hidden posts discovered.",
+      "Queries for 'white envelope' + 'December 10'/'October 10'/'10,000'/'DM me personally on TikTok'/'meet me on the other side' returned zero indexed handle/URL for the Dec 10 fraudulent white-envelope video (disambiguated from TikTok 100-Envelope $10,000 cash-stuffing challenge, boy band 'December 10', and generic giveaway-scam warnings).",
+      "Queries for 'Protocol: Azrael' / 'Azrael has been invoked' returned zero external campaign pages (disambiguated from DC Batman Knightfall lore).",
+      "Queries for 'Bund der Perfektibilisten' + aeternum/arcana/tiktok returned only historical Bavarian Illuminati (1776, Adam Weishaupt) references — zero campaign-linked hits.",
+      "Storefront & Telegram directory searches returned 0 indexed matches."
+    ]
+  }
+}
