@@ -1,0 +1,140 @@
+{
+  "audit_utc": "2026-12-11T11:39:44Z",
+  "baseline_reference_utc": "2026-12-10T14:14:00Z",
+  "privacy_note": "All r/ArcanaAeternum contributor handles remain anonymized via the verified 1-to-1 bijection (contrib_1..contrib_7) matching Dec 6, Dec 7, and Dec 10 audits. Zero raw Reddit u/ handles, unredacted Discord invite codes, or third-party Google Drive links committed.",
+  "google_doc_public_tracker": {
+    "url": "https://docs.google.com/document/d/1bPOiOtBF1lrZr5570UOKRvy3fn6n8svYB46zPEFbK44/edit",
+    "status_tag": "VERIFIED",
+    "txt_export": {
+      "fetched_utc": "2026-12-11T11:39:27Z",
+      "http_status": 200,
+      "error": null,
+      "bytes": 5758,
+      "sha256": "22c55bf893480c091a424f1dcd2edb1235b0b05abbf7cff0a098c94a3ecda8d5",
+      "has_utf8_bom": true,
+      "has_crlf": true,
+      "lf_no_bom_char_len": 5677,
+      "line_count": 75,
+      "matches_dec6_dec7_dec10_baseline_sha256": true,
+      "first_line": "Arcana Aeternum / \"Accept or Regret\" TikTok mystery: what we know so far (as of Dec 4)"
+    },
+    "html_export": {
+      "fetched_utc": "2026-12-11T11:39:28Z",
+      "http_status": 200,
+      "error": null,
+      "bytes": 19418,
+      "sha256": "ccf1f62b143b2efb1085abb3ad0f30522812ba4ea6ab1205f8e4b965409ff718",
+      "href_count": 0,
+      "img_count": 0,
+      "comment_anchor_count": 0
+    },
+    "delta_vs_dec10": "Unchanged byte-for-byte in TXT export (5,758 B, exact SHA-256 22c55bf8...a3ecda8d5, 0-char delta since Dec 4). HTML export differs by -41 B vs. Dec 10 solely from dynamic server-side CSS class renumbering; 0 href, 0 img, 0 comments."
+  },
+  "direct_reddit_access": {
+    "checked_utc": "2026-12-11T11:39:28Z",
+    "new_json_status": 403,
+    "rss_status": 404,
+    "note": "Direct unauthenticated Reddit endpoints remain blocked (HTTP 403 new.json, HTTP 404 .rss); zero bypass attempted."
+  },
+  "arctic_shift_r_ArcanaAeternum": {
+    "api_base": "https://arctic-shift.photon-reddit.com/api/",
+    "baseline_dec10_posts": 9,
+    "current_dec11_posts": 9,
+    "new_posts_since_dec10_1414z": 0,
+    "baseline_dec10_comments": 31,
+    "current_dec11_comments": 31,
+    "new_comments_since_dec10_1414z": 0,
+    "metadata_num_comments_sum": 31,
+    "archive_comment_coverage_pct": 100.0,
+    "unique_contributors_count": 7,
+    "contributor_labels": [
+      "contrib_1",
+      "contrib_2",
+      "contrib_3",
+      "contrib_4",
+      "contrib_5",
+      "contrib_6",
+      "contrib_7"
+    ],
+    "contributor_activity_totals": {
+      "contrib_1": 3,
+      "contrib_2": 13,
+      "contrib_3": 6,
+      "contrib_4": 10,
+      "contrib_5": 1,
+      "contrib_6": 4,
+      "contrib_7": 3
+    },
+    "subreddit_subscribers_latest_observed": 15,
+    "delta_summary": "Zero new posts and zero new comments archived on r/ArcanaAeternum between 2026-12-10T14:14Z and 2026-12-11T11:39Z (verified via sort=desc&limit=25 posts [HTTP 200, 9 items], after=2026-12-10T00:00Z comments [HTTP 200, 0 items], and /api/posts/ids across all 9 baseline threads [HTTP 200, unchanged num_comments sum = 31]). Zero Reddit posts yet discussing @core.aeternum Transmission 001 or Telegram Posts 4–5."
+  },
+  "arctic_shift_r_ARG_delta": {
+    "posts_since_dec10_1414z": {
+      "http_status": 200,
+      "count": 6,
+      "campaign_hits": 0,
+      "disambiguated_false_positives": [
+        "1yhraef & 1yhquwr ('Looking for a masked riddle guy on Instagram (cash prize, St. Mark's Church in Zagreb)') — unrelated local cash-prize Instagram riddle in Croatia, not connected to Arcana Aeternum."
+      ],
+      "posts": [
+        {
+          "id": "1yi8m4d",
+          "created_utc": "2026-12-11T10:46:44Z",
+          "num_comments": 0,
+          "title": "Pokemon Monomyth",
+          "campaign_hit": false
+        },
+        {
+          "id": "1yi5o51",
+          "created_utc": "2026-12-11T07:28:56Z",
+          "num_comments": 0,
+          "title": "I am looking for an ARG which took place in 2022-2024",
+          "campaign_hit": false
+        },
+        {
+          "id": "1yhtpru",
+          "created_utc": "2026-12-10T21:11:12Z",
+          "num_comments": 1,
+          "title": "COLD WIRE a browser terminal and phone QR thriller prototype",
+          "campaign_hit": false
+        },
+        {
+          "id": "1yhraef",
+          "created_utc": "2026-12-10T19:28:52Z",
+          "num_comments": 0,
+          "title": "Looking for a masked riddle guy on Instagram (cash prize, St. Mark's Church in Zagreb)",
+          "campaign_hit": false
+        },
+        {
+          "id": "1yhquwr",
+          "created_utc": "2026-12-10T19:10:54Z",
+          "num_comments": 0,
+          "title": "Looking for a masked riddle guy on Instagram (cash prize, St. Mark's Church in Zagreb)",
+          "campaign_hit": false
+        },
+        {
+          "id": "1yhq6qv",
+          "created_utc": "2026-12-10T18:42:34Z",
+          "num_comments": 5,
+          "title": "I found a weird \"Kids\" Channel that seems to be an ARG (Kids Fun Playtime TV",
+          "campaign_hit": false
+        }
+      ]
+    },
+    "comments_since_dec10_1414z": {
+      "http_status": 422,
+      "retry_limit_25_http_status": 422,
+      "note": "Arctic Shift returned HTTP 422 ('Timeout. Maybe slow down a bit') on broad r/ARG comment queries; respected cleanly without aggressive retries."
+    },
+    "thread_1yd1od6_num_comments": 4,
+    "thread_1yd1od6_unchanged_vs_dec10": true
+  },
+  "web_index_checks_dec11": {
+    "queries_run": 3,
+    "findings": [
+      "site:reddit.com/r/ArcanaAeternum returned no unarchived post referencing Transmission 001 or Telegram Posts 4–5.",
+      "Public web search for '\"THE LIGHT BRINGER SHALL BRING THE SPARK\" OR \"CODENAME AZRAEL\" aeternum' returned zero campaign-linked external pages (disambiguated from Pierce Brown's Red Rising 'Light Bringer', DC Batman 'Azrael', and Amazon's 'New World: Aeternum').",
+      "Public web search for '\"REPRESENTATIVE TRANSMISSION\" \"core.aeternum\" OR \"aeternumsecret\"' returned zero campaign-linked external pages (disambiguated from unrelated cybersecurity threat-intel articles mentioning an unrelated 'Aeternum' malware loader)."
+    ]
+  }
+}

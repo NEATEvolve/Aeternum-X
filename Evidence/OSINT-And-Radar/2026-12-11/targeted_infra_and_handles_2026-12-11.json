@@ -1,0 +1,605 @@
+{
+  "checked_utc_window": "2026-12-11T11:43:17Z to 2026-12-11T11:44:54Z",
+  "scope_note": "Targeted sweep triggered by Transmission 001 Morse keywords ('CODENAME AZRAEL', 'THE LIGHT BRINGER SHALL BRING THE SPARK'), caption ('REPRESENTATIVE TRANSMISSION•001'), and Telegram Post 5 canonizing @core.aeternum. User confirmed '@core.aeternlum' was a typo for @core.aeternum, so typosquat probes were intentionally omitted.",
+  "baseline_228_rerun_summary": {
+    "checked_utc": "2026-12-11T11:39:01Z",
+    "dns_live": 4,
+    "dns_total": 228,
+    "rdap_unregistered_404": 76,
+    "rdap_total": 80,
+    "delta_vs_dec10": "DNS (4/228) and RDAP (76/80 404) unchanged. Only TLS delta: unrelated pre-campaign domain codexaeternum.com (created 2025-02-13, Hostinger) renewed its expired Let's Encrypt certificate on 2026-12-10T19:16:26Z (valid through 2027-03-10, SANs include anamensis.uba.codexaeternum.com). Zero campaign domains."
+  },
+  "targeted_dns": {
+    "t001_new_bases_13_x_12_tlds": {
+      "checked_count": 156,
+      "live_count": 3,
+      "live": {
+        "thelightbringer.com": [
+          "13.223.25.84",
+          "54.243.117.197"
+        ],
+        "thelightbringer.org": [
+          "15.197.225.128",
+          "3.33.251.168"
+        ],
+        "bringthespark.com": [
+          "15.197.225.128",
+          "3.33.251.168"
+        ]
+      }
+    },
+    "recheck_core_azrael_council_8_x_12_tlds": {
+      "checked_count": 96,
+      "live_count": 4,
+      "live": {
+        "coreaeternum.com": [
+          "15.197.142.173",
+          "3.33.152.147"
+        ],
+        "coreaeternum.org": [
+          "199.34.228.59"
+        ],
+        "aeternumcore.com": [
+          "47.76.45.78"
+        ],
+        "aeternumcore.io": [
+          "162.255.119.90"
+        ]
+      }
+    },
+    "combined_dec11_dns_checked": 480,
+    "combined_dec11_live_all_pre_campaign": 11,
+    "campaign_matches": 0
+  },
+  "targeted_rdap": {
+    "checked_count": 73,
+    "unregistered_404": 66,
+    "registered_count": 7,
+    "campaign_matches": 0,
+    "registered_pre_campaign_entries": [
+      {
+        "domain": "aeternumcore.com",
+        "status": "registered",
+        "registration": "2025-08-04T13:01:01Z",
+        "last_changed": "2026-09-13T14:22:26Z",
+        "registrar": "Dynadot Inc",
+        "nameservers": [
+          "DNS.SHARKNAMES.COM",
+          "FASTDNS.SHARKNAMES.COM",
+          "NS1.ALIDNS.COM"
+        ]
+      },
+      {
+        "domain": "aeternumcore.io",
+        "status": "registered",
+        "registration": "2026-09-06T13:07:32.175Z",
+        "last_changed": "2026-09-11T13:08:16.218Z",
+        "registrar": "NameCheap, Inc.",
+        "nameservers": [
+          "dns1.registrar-servers.com",
+          "dns2.registrar-servers.com"
+        ]
+      },
+      {
+        "domain": "bringthespark.com",
+        "status": "registered",
+        "registration": "2013-04-24T04:38:31Z",
+        "last_changed": "2026-04-24T16:57:01Z",
+        "registrar": "GoDaddy.com, LLC",
+        "nameservers": [
+          "NS45.DOMAINCONTROL.COM",
+          "NS46.DOMAINCONTROL.COM"
+        ]
+      },
+      {
+        "domain": "coreaeternum.com",
+        "status": "registered",
+        "registration": "2013-08-28T20:25:58Z",
+        "last_changed": "2025-08-29T18:36:25Z",
+        "registrar": "GoDaddy.com, LLC",
+        "nameservers": [
+          "NS33.DOMAINCONTROL.COM",
+          "NS34.DOMAINCONTROL.COM"
+        ]
+      },
+      {
+        "domain": "coreaeternum.org",
+        "status": "registered",
+        "registration": "2013-08-28T20:25:47.986Z",
+        "last_changed": "2026-10-12T20:26:21.656Z",
+        "registrar": "GoDaddy.com, LLC",
+        "nameservers": [
+          "ns77.domaincontrol.com",
+          "ns78.domaincontrol.com"
+        ]
+      },
+      {
+        "domain": "thelightbringer.com",
+        "status": "registered",
+        "registration": "2012-06-25T18:20:11Z",
+        "last_changed": "2026-06-26T08:37:37Z",
+        "registrar": "TurnCommerce, Inc. DBA NameBright.com",
+        "nameservers": [
+          "DOMAIN-FOR-SALE.HUGEDOMAINSDNS.COM",
+          "FORSALE.HUGEDOMAINSDNS.COM"
+        ]
+      },
+      {
+        "domain": "thelightbringer.org",
+        "status": "registered",
+        "registration": "2026-02-23T05:06:11.368Z",
+        "last_changed": "2026-08-12T07:45:24.24Z",
+        "registrar": "GoDaddy.com, LLC",
+        "nameservers": [
+          "ns31.domaincontrol.com",
+          "ns32.domaincontrol.com"
+        ]
+      }
+    ],
+    "combined_dec11_rdap_checked": 153,
+    "combined_dec11_rdap_404": 142
+  },
+  "certspotter_ct": {
+    "queries_run": 10,
+    "http_200_count": 10,
+    "stopped_on_429": false,
+    "candidate_campaign_issuances": 0,
+    "positive_control": "coreaeternum.org (6 issuances, latest not_before 2026-10-31T00:35:49Z, unchanged)",
+    "queries": [
+      {
+        "domain": "codenameazrael.com",
+        "http_status": 200,
+        "issuance_count": 0,
+        "latest_not_before": null
+      },
+      {
+        "domain": "codenameazrael.xyz",
+        "http_status": 200,
+        "issuance_count": 0,
+        "latest_not_before": null
+      },
+      {
+        "domain": "lightbringeraeternum.com",
+        "http_status": 200,
+        "issuance_count": 0,
+        "latest_not_before": null
+      },
+      {
+        "domain": "transmission001.com",
+        "http_status": 200,
+        "issuance_count": 0,
+        "latest_not_before": null
+      },
+      {
+        "domain": "aeternumtransmission.com",
+        "http_status": 200,
+        "issuance_count": 0,
+        "latest_not_before": null
+      },
+      {
+        "domain": "aeternumrepresentative.com",
+        "http_status": 200,
+        "issuance_count": 0,
+        "latest_not_before": null
+      },
+      {
+        "domain": "coreaeternum.com",
+        "http_status": 200,
+        "issuance_count": 0,
+        "latest_not_before": null
+      },
+      {
+        "domain": "coreaeternum.xyz",
+        "http_status": 200,
+        "issuance_count": 0,
+        "latest_not_before": null
+      },
+      {
+        "domain": "aeternumsecret.com",
+        "http_status": 200,
+        "issuance_count": 0,
+        "latest_not_before": null
+      },
+      {
+        "domain": "coreaeternum.org",
+        "http_status": 200,
+        "issuance_count": 6,
+        "latest_not_before": "2026-10-31T00:35:49Z"
+      }
+    ]
+  },
+  "passive_telegram_handle_probes": {
+    "probed_count": 16,
+    "unregistered_count": 13,
+    "existing_unrelated_count": 3,
+    "campaign_matches": 0,
+    "rows": [
+      {
+        "handle": "codenameazrael",
+        "http_status": 200,
+        "exists": false
+      },
+      {
+        "handle": "codename_azrael",
+        "http_status": 200,
+        "exists": false
+      },
+      {
+        "handle": "azrael001",
+        "http_status": 200,
+        "exists": true,
+        "kind": "personal_or_bot",
+        "extra": "@azrael001",
+        "assessment": "Unrelated personal/bot handle (display name, bio, and avatar omitted per OPSEC policy)"
+      },
+      {
+        "handle": "lightbringeraeternum",
+        "http_status": 200,
+        "exists": false
+      },
+      {
+        "handle": "aeternumlightbringer",
+        "http_status": 200,
+        "exists": false
+      },
+      {
+        "handle": "thelightbringer",
+        "http_status": 200,
+        "exists": true,
+        "kind": "personal_or_bot",
+        "extra": "@thelightbringer",
+        "assessment": "Unrelated personal/bot handle (display name, bio, and avatar omitted per OPSEC policy)"
+      },
+      {
+        "handle": "bringthespark",
+        "http_status": 200,
+        "exists": false
+      },
+      {
+        "handle": "transmission001",
+        "http_status": 200,
+        "exists": true,
+        "kind": "channel_or_group",
+        "extra": "2 members",
+        "id1_datetime": "2023-11-23T18:13:44+00:00",
+        "assessment": "Pre-campaign unrelated group/channel (created 2023-11-23, >3 yr pre-campaign)"
+      },
+      {
+        "handle": "transmission_001",
+        "http_status": 200,
+        "exists": false
+      },
+      {
+        "handle": "representative001",
+        "http_status": 200,
+        "exists": false
+      },
+      {
+        "handle": "aeternumtransmission",
+        "http_status": 200,
+        "exists": false
+      },
+      {
+        "handle": "aeternumrepresentative",
+        "http_status": 200,
+        "exists": false
+      },
+      {
+        "handle": "aeternum_001",
+        "http_status": 200,
+        "exists": false
+      },
+      {
+        "handle": "coreaeternum",
+        "http_status": 200,
+        "exists": false
+      },
+      {
+        "handle": "core_aeternum",
+        "http_status": 200,
+        "exists": false
+      },
+      {
+        "handle": "aeternumcore",
+        "http_status": 200,
+        "exists": false
+      }
+    ]
+  },
+  "passive_tiktok_handle_probes": {
+    "probed_count": 10,
+    "not_found_count": 9,
+    "existing_unrelated_count": 1,
+    "campaign_matches": 0,
+    "rows": [
+      {
+        "handle": "codename.azrael",
+        "http_status": 200,
+        "statusCode": 10221,
+        "exists": false
+      },
+      {
+        "handle": "codenameazrael",
+        "http_status": 200,
+        "statusCode": 0,
+        "exists": true,
+        "createTime_utc": "2020-06-25T18:33:18Z",
+        "followers": "2",
+        "videos": "2",
+        "assessment": "Pre-campaign unrelated account (created 2020-06-25, >6 yr pre-campaign; display name, bio, and UID omitted per OPSEC policy)"
+      },
+      {
+        "handle": "codename_azrael",
+        "http_status": 200,
+        "statusCode": 10221,
+        "exists": false
+      },
+      {
+        "handle": "lightbringer.aeternum",
+        "http_status": 200,
+        "statusCode": 10221,
+        "exists": false
+      },
+      {
+        "handle": "thelightbringer.aeternum",
+        "http_status": 200,
+        "statusCode": 10221,
+        "exists": false
+      },
+      {
+        "handle": "spark.aeternum",
+        "http_status": 200,
+        "statusCode": 10221,
+        "exists": false
+      },
+      {
+        "handle": "representative.aeternum",
+        "http_status": 200,
+        "statusCode": 10221,
+        "exists": false
+      },
+      {
+        "handle": "transmission.001",
+        "http_status": 200,
+        "statusCode": 10221,
+        "exists": false
+      },
+      {
+        "handle": "transmission001",
+        "http_status": 200,
+        "statusCode": 10221,
+        "exists": false
+      },
+      {
+        "handle": "aeternum.transmission",
+        "http_status": 200,
+        "statusCode": 10221,
+        "exists": false
+      }
+    ]
+  },
+  "token_and_solana_eqzn_audit": {
+    "dexscreener_targeted": [
+      {
+        "query": "core.aeternum",
+        "http_status": 200,
+        "pairs_count": 0,
+        "campaign_matches": 0,
+        "top_pairs_sample": []
+      },
+      {
+        "query": "codename azrael",
+        "http_status": 200,
+        "pairs_count": 0,
+        "campaign_matches": 0,
+        "top_pairs_sample": []
+      },
+      {
+        "query": "codenameazrael",
+        "http_status": 200,
+        "pairs_count": 0,
+        "campaign_matches": 0,
+        "top_pairs_sample": []
+      },
+      {
+        "query": "light bringer aeternum",
+        "http_status": 200,
+        "pairs_count": 30,
+        "campaign_matches": 0,
+        "top_pairs_sample": [
+          {
+            "chainId": "robinhood",
+            "name": "Bitcoin Ethereum Tether USDt BNB USDC XRP Solana TRON Hyperliquid Dogecoin Ra...",
+            "symbol": "BTCETHUSDTBNBUSDCXRPSOLTRXH...",
+            "address": "0xAE2Df3c1749daEE721c1BFcbbFDde5D61ae7cb99",
+            "liquidity_usd": 26042.44,
+            "created_utc": "2026-07-19T02:17:28Z"
+          },
+          {
+            "chainId": "robinhood",
+            "name": "Lighthouse",
+            "symbol": "LLL",
+            "address": "0xfC5A5c521C80d8e1d6B5Aee6454B8C9483C91BFf",
+            "liquidity_usd": 56268.03,
+            "created_utc": "2026-10-14T12:08:04Z"
+          },
+          {
+            "chainId": "robinhood",
+            "name": "The Lighter Liger",
+            "symbol": "LIGER",
+            "address": "0x420393B70a34d6AEf855EF56E87d4d4161F27C27",
+            "liquidity_usd": 14482.86,
+            "created_utc": "2026-07-08T06:58:25Z"
+          }
+        ]
+      },
+      {
+        "query": "bring the spark",
+        "http_status": 200,
+        "pairs_count": 30,
+        "campaign_matches": 0,
+        "top_pairs_sample": [
+          {
+            "chainId": "robinhood",
+            "name": "Bitcoin Ethereum Tether USDt BNB USDC XRP Solana TRON Hyperliquid Dogecoin Ra...",
+            "symbol": "BTCETHUSDTBNBUSDCXRPSOLTRXH...",
+            "address": "0xAE2Df3c1749daEE721c1BFcbbFDde5D61ae7cb99",
+            "liquidity_usd": 26042.44,
+            "created_utc": "2026-07-19T02:17:28Z"
+          },
+          {
+            "chainId": "base",
+            "name": "SPARK",
+            "symbol": "SPARK",
+            "address": "0x0FB07c88Bc6d195c196279523957C004eb868248",
+            "liquidity_usd": 39701.3,
+            "created_utc": "2026-05-18T15:59:49Z"
+          },
+          {
+            "chainId": "base",
+            "name": "UPLAND",
+            "symbol": "SPARKLET",
+            "address": "0x9CD44ecA3D1E0ADa6FbDaF5793031C3a500089B1",
+            "liquidity_usd": 17324.65,
+            "created_utc": "2025-04-01T00:00:31Z"
+          }
+        ]
+      },
+      {
+        "query": "transmission 001",
+        "http_status": 200,
+        "pairs_count": 30,
+        "campaign_matches": 0,
+        "top_pairs_sample": [
+          {
+            "chainId": "bsc",
+            "name": "EverGrow Coin",
+            "symbol": "EGC",
+            "address": "0xc65De44591906abC4ee66A228432caeFbb4d7777",
+            "liquidity_usd": 43444.61,
+            "created_utc": "2026-12-10T12:02:35Z"
+          },
+          {
+            "chainId": "robinhood",
+            "name": "SCHIFFY",
+            "symbol": "SCHIFFY",
+            "address": "0x42aFA2124ca5a2B83898E46B2dA9a190995b1E18",
+            "liquidity_usd": 240901.48,
+            "created_utc": "2026-08-29T18:24:23Z"
+          },
+          {
+            "chainId": "robinhood",
+            "name": "Packed",
+            "symbol": "PACKD",
+            "address": "0x853E1A36876Cc4538BE636B78E7b2BD0aABC0dEd",
+            "liquidity_usd": 29617.66,
+            "created_utc": "2026-09-10T18:30:51Z"
+          }
+        ]
+      },
+      {
+        "query": "representative transmission",
+        "http_status": 200,
+        "pairs_count": 2,
+        "campaign_matches": 0,
+        "top_pairs_sample": [
+          {
+            "chainId": "base",
+            "name": "United States Trade Representative",
+            "symbol": "USTR",
+            "address": "0x952715b509F3BDBa0B6b52b49C19dcc8268e6F71",
+            "liquidity_usd": 229710.56,
+            "created_utc": "2026-03-17T16:19:07Z"
+          },
+          {
+            "chainId": "solana",
+            "name": "The Lost Transmission ",
+            "symbol": "IRIS",
+            "address": "5JfshPXvJoGQ3W4whm8HUzu9QwZJ9GwDwKGQdgv1pump",
+            "liquidity_usd": null,
+            "created_utc": "2026-10-28T04:19:27Z"
+          }
+        ]
+      }
+    ],
+    "jupiter_targeted": [
+      {
+        "query": "core.aeternum",
+        "http_status": 200,
+        "total": 0,
+        "recent_count": 0,
+        "recent": []
+      },
+      {
+        "query": "codename azrael",
+        "http_status": 200,
+        "total": 0,
+        "recent_count": 0,
+        "recent": []
+      },
+      {
+        "query": "codenameazrael",
+        "http_status": 200,
+        "total": 0,
+        "recent_count": 0,
+        "recent": []
+      },
+      {
+        "query": "light bringer",
+        "http_status": 200,
+        "total": 0,
+        "recent_count": 0,
+        "recent": []
+      },
+      {
+        "query": "bring the spark",
+        "http_status": 200,
+        "total": 0,
+        "recent_count": 0,
+        "recent": []
+      },
+      {
+        "query": "transmission 001",
+        "http_status": 200,
+        "total": 0,
+        "recent_count": 0,
+        "recent": []
+      }
+    ],
+    "eqzn_moon_dec11_status": {
+      "mint": "EQZnKtDjDEjPDm98W7cW11mTojv2tiaW21hY35Ktmoon",
+      "official_status": "UNOFFICIAL third-party Moonshot/Meteora DBC ticker-squat — explicitly disavowed by Telegram Post 4 ('OFFICIAL DISCLAIMER', 2026-12-10T14:23:43Z).",
+      "rpc_lifetime_tx_count": 8,
+      "new_tx_since_dec10_1414z": false,
+      "latest_tx_number": 8,
+      "latest_tx_utc": "2026-12-10T08:51:28Z",
+      "latest_tx_slot": 479738860,
+      "latest_tx_signature": "HZqmorLWsKJnJtaBAhuJ32mFcyngCwZhN83ZM6aRYrhjSHHANTohrKPKTRCZJB9moHn7wXXQUbNhgVPWbMxib9J",
+      "on_chain_curve_usdc_reserve_unchanged": 13.308571,
+      "jupiter_holders": 4,
+      "jupiter_usdPrice": null,
+      "jupiter_mcap": null,
+      "jupiter_liquidity": null,
+      "jupiter_updatedAt": "0001-01-01T00:00:00Z",
+      "dexscreener_v1_pairs_count": 0,
+      "aggregator_staleness_delta": "After >24 h with zero trades since tx #8 (2026-12-10T08:51:28Z), both DexScreener (empty [] array) and Jupiter Lite API (usdPrice=null, mcap=null, liquidity=null) aged out their cached market metrics, resolving Dec 10's stale $27.04 Jupiter liquidity readout. Authoritative Solana RPC confirms 0 new transactions and 4 holders unchanged (retail wallet addresses omitted per OPSEC policy).",
+      "raw_captures": {
+        "solana_eqzn_sigs": {
+          "file": "solana_eqzn_sigs.json",
+          "bytes": 1823,
+          "sha256": "37a5da66f74c3456dbf3fabce9f57c04748809f1cbeb9202aaeaa283092fc704"
+        },
+        "dex_eqzn_raw": {
+          "file": "dex_eqzn_raw.json",
+          "bytes": 2,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "jup_eqzn_raw": {
+          "file": "jup_eqzn_raw.json",
+          "bytes": 943,
+          "sha256": "df2df59cca5aa7701cf4fd0a724c8bf4411530271b59f6c6d6baea8ae1420bb1"
+        }
+      }
+    }
+  }
+}

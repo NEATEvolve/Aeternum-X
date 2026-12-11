@@ -1,0 +1,379 @@
+{
+  "preview_checked_utc": "2026-12-11T11:38:40Z",
+  "card_fetch_utc": "2026-12-11T11:38:40Z",
+  "embed_probe_start_utc": "2026-12-11T11:38:42Z",
+  "embed_probe_end_utc": "2026-12-11T11:39:25Z",
+  "channel_handle": "aeternumsecret",
+  "channel_display_name": "Aeternum Secret",
+  "display_name_changed_vs_dec10": false,
+  "channel_numeric_id": 5756838303,
+  "preview_feed_url": "https://t.me/s/aeternumsecret",
+  "preview_feed_http_status": 302,
+  "preview_feed_redirect_location": "https://t.me/aeternumsecret",
+  "channel_description": "This channel serves as the official source for announcements, Society updates, and information regarding upcoming events.\n\nAll official notices, invitations, event schedules, and important communications will be published here first.",
+  "description_changed_vs_dec10": false,
+  "avatar_check": {
+    "visual_description": "Solid gold triangular pyramid surrounded by symmetrical gold laurel wreath on pure black background.",
+    "byte_identical_to_dec7_and_dec10": true,
+    "cdn_host": "cdn5.telesco.pe",
+    "raw_file": "telegram_avatar_raw.jpg",
+    "raw_bytes": 14051,
+    "raw_sha256": "a101b2c0612ce3a3887ea5f79e1e4abe0e9a697ead5bb1cfecb93e48cf358163",
+    "signed_url_note": "Rotating signed telesco.pe og:image URL excluded per OPSEC policy."
+  },
+  "primary_source_screenshot": {
+    "committed_redacted_png": {
+      "file": "01_telegram_posts_4_and_5_2026-12-10.png",
+      "bytes": 612349,
+      "sha256": "499a796f8de01fd1a3e2f849ae9b769a85c8cc746235759ab17f32401295cb57"
+    },
+    "raw_unredacted_jpg_gitignored": {
+      "file": "raw_telegram_posts_4_5.jpg",
+      "bytes": 129535,
+      "sha256": "a1ea34cd379ce2e9b1460585fbc3dbc211147cb6cff8d88760a829353f8c0e69"
+    },
+    "redactions_applied": [
+      "Top Telegram local date divider pill ('December 10') masked with solid black rectangle.",
+      "Post 4 capture-client local wall-clock timestamp masked with solid black rectangle (exact view count 2568 and all reactions preserved).",
+      "Post 5 capture-client local wall-clock timestamp masked with solid black rectangle (exact view count 1957 and all reactions preserved).",
+      "PNG stripped strictly to [IHDR, IDAT..., IEND] with valid CRC-32 and 0 trailing bytes."
+    ]
+  },
+  "subscribers": {
+    "dec4_afternoon_community_reported": 156,
+    "dec6_1701z_verified": 2087,
+    "dec6_2022z_verified": 2344,
+    "dec7_1008z_verified": 2972,
+    "dec10_1405z_verified_baseline": 5540,
+    "dec11_1138z_verified_current": 5848,
+    "raw_display_string": "5 848 subscribers",
+    "delta_vs_dec10_1405z": 308,
+    "pct_change_vs_dec10_1405z": 5.56,
+    "elapsed_hours_vs_dec10_1405z": 21.55,
+    "avg_subs_per_hour_since_dec10_1405z": 14.3,
+    "growth_multiple_vs_dec4": 37.49
+  },
+  "paid_stars": {
+    "dec6_2024z_total": 99,
+    "dec7_1008z_total": 113,
+    "dec10_1405z_baseline_total": 115,
+    "dec11_1138z_total": 123,
+    "delta_vs_dec10_1405z": 8,
+    "per_post_breakdown": {
+      "post_1_id_9": {
+        "dec10_1405z": 55,
+        "dec11_1138z": 55,
+        "delta_vs_dec10": 0
+      },
+      "post_2_id_10": {
+        "dec10_1405z": 47,
+        "dec11_1138z": 48,
+        "delta_vs_dec10": 1
+      },
+      "post_3_id_11": {
+        "dec10_1405z": 13,
+        "dec11_1138z": 13,
+        "delta_vs_dec10": 0
+      },
+      "post_4_id_12": {
+        "dec10_1405z": null,
+        "dec11_1138z": 4,
+        "delta_vs_dec10": 4
+      },
+      "post_5_id_13": {
+        "dec10_1405z": null,
+        "dec11_1138z": 3,
+        "delta_vs_dec10": 3
+      }
+    }
+  },
+  "message_id_range_probed": "1..65",
+  "probe_error_count": 0,
+  "existing_message_ids": [
+    1,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "absent_message_ids_pre_post1": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "absent_message_ids_post5_to_65": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65
+  ],
+  "post_4_and_5_detected": true,
+  "post_6_or_higher_detected": false,
+  "card_raw_file": "telegram_aeternumsecret_raw.html",
+  "card_raw_bytes": 11680,
+  "card_raw_sha256": "7f8440be23d2e126034be8d6b826f1728fa017fe97548417720f4c39f1085cfa",
+  "continuity_findings": [
+    "TWO NEW OFFICIAL POSTS PUBLISHED ON 2026-12-10: Post 4 (id=12, 'OFFICIAL DISCLAIMER', 2026-12-10T14:23:43Z — 9 min after Dec 10 audit end) explicitly disavows all cryptocurrency/token/NFT/financial projects; Post 5 (id=13, 'OFFICIAL TRANSMISSION', 2026-12-10T21:12:50Z — +1h 02m 52s after @core.aeternum's first upload) formally canonizes @core.aeternum as 'The Society's official transmission page' while stating the primary Representative will appear between 15 and 20 December and no Initiation/early entry occurs before 1 January.",
+    "POST 2 (id=10) WAS EDITED BETWEEN 2026-12-10T14:05:37Z AND 2026-12-11T11:38:48Z: ?embed=1 HTML now displays literal 'edited &nbsp;' inside <span class='tgme_widget_message_meta'> (+13 B size shift 15,244 -> 15,257 B; absent in Dec 6, Dec 7, and Dec 10 captures). None of Posts 1, 3, 4, or 5 display an edit marker.",
+    "No Post 6+ published as of 2026-12-11T11:39:25Z (all 52 IDs 14..65 return 'Post not found', 0 HTTP errors).",
+    "Subscribers grew 5,540 -> 5,848 (+308 / +5.56% over 21.55 h, avg +14.3 subs/hr; 37.49x vs. Dec 4). Paid Stars rose 115 -> 123 (+8).",
+    "Channel display name, numeric ID (5756838303), description, /s/ HTTP 302 redirect, and avatar JPEG (14,051 B, exact Dec 7/10 SHA-256) remain unchanged."
+  ],
+  "posts": [
+    {
+      "message_id": 1,
+      "embed_url": "https://t.me/aeternumsecret/1?embed=1",
+      "fetched_utc": "2026-12-11T11:38:42Z",
+      "posted_utc": "2026-12-04T06:10:29Z",
+      "embed_body_label": "Please open Telegram to view this post",
+      "views_display": null,
+      "has_edited_badge_in_embed": false,
+      "reactions": {},
+      "raw_file": "tg_embed_1.html",
+      "raw_bytes": 14416,
+      "raw_sha256": "7bb6b39e28484c63dee808083ddf0ae93107660f1a8b460905041911e6ecf766",
+      "role": "channel_created_service_event"
+    },
+    {
+      "message_id": 9,
+      "visible_post_number": 1,
+      "embed_url": "https://t.me/aeternumsecret/9?embed=1",
+      "fetched_utc": "2026-12-11T11:38:47Z",
+      "posted_utc": "2026-12-04T06:43:39Z",
+      "embed_body_label": "Please open Telegram to view this post",
+      "views_display": "8.1K",
+      "baseline_dec10_1405z_views_display": "7.13K",
+      "has_edited_badge_in_embed": false,
+      "reactions": {
+        "stars_paid": 55,
+        "fire": 214,
+        "thumbs_up": 113,
+        "heart": 80,
+        "moai": 33
+      },
+      "baseline_dec10_1405z_reactions": {
+        "stars_paid": 55,
+        "fire": 207,
+        "thumbs_up": 107,
+        "heart": 79,
+        "moai": 32
+      },
+      "reaction_deltas_vs_dec10_1405z": {
+        "fire": 7,
+        "heart": 1,
+        "moai": 1,
+        "stars_paid": 0,
+        "thumbs_up": 6
+      },
+      "raw_file": "tg_embed_9.html",
+      "raw_bytes": 15236,
+      "raw_sha256": "7e07fbf513a242a16ccb7bc0e6ad025741fcb44708dddc26dbbed79d6bf84ec3"
+    },
+    {
+      "message_id": 10,
+      "visible_post_number": 2,
+      "embed_url": "https://t.me/aeternumsecret/10?embed=1",
+      "fetched_utc": "2026-12-11T11:38:48Z",
+      "posted_utc": "2026-12-04T09:50:26Z",
+      "embed_body_label": "Please open Telegram to view this post",
+      "views_display": "8.41K",
+      "baseline_dec10_1405z_views_display": "7.31K",
+      "has_edited_badge_in_embed": true,
+      "edited_badge_delta_vs_dec10_1405z": "NEWLY EDITED (absent in Dec 6, Dec 7, and Dec 10 14:05:37Z captures; literal 'edited &nbsp;' now appears in <span class='tgme_widget_message_meta'> alongside +13 B HTML size shift 15,244 -> 15,257 B)",
+      "reactions": {
+        "stars_paid": 48,
+        "thumbs_up": 402,
+        "heart": 94,
+        "fire": 50,
+        "moai": 30
+      },
+      "baseline_dec10_1405z_reactions": {
+        "stars_paid": 47,
+        "thumbs_up": 389,
+        "heart": 90,
+        "fire": 51,
+        "moai": 29
+      },
+      "reaction_deltas_vs_dec10_1405z": {
+        "fire": -1,
+        "heart": 4,
+        "moai": 1,
+        "stars_paid": 1,
+        "thumbs_up": 13
+      },
+      "raw_file": "tg_embed_10.html",
+      "raw_bytes": 15257,
+      "raw_sha256": "f17c142660ee785bb59ecd3172a1660d2d8546f9f0120eb08f9522e89332de6d",
+      "edit_check_note": "Confirms two facts: (1) Telegram DOES surface the 'edited' marker on content-protected ?embed=1 widgets, resolving the Dec 10 methodological caveat; (2) Post 2 (which originally stated 'No fourth official page exists.') was edited between 2026-12-10T14:05:37Z and 2026-12-11T11:38:48Z, coinciding with Post 5 canonizing @core.aeternum. Content protection still hides the edited body from passive web embeds; a fresh in-app screenshot of Post 2 is needed to archive the revised wording."
+    },
+    {
+      "message_id": 11,
+      "visible_post_number": 3,
+      "embed_url": "https://t.me/aeternumsecret/11?embed=1",
+      "fetched_utc": "2026-12-11T11:38:49Z",
+      "posted_utc": "2026-12-06T16:15:49Z",
+      "embed_body_label": "Please open Telegram to view this post",
+      "views_display": "7.09K",
+      "baseline_dec10_1405z_views_display": "5.7K",
+      "has_edited_badge_in_embed": false,
+      "reactions": {
+        "stars_paid": 13,
+        "thumbs_up": 504,
+        "heart": 93,
+        "fire": 27,
+        "neutral": 26
+      },
+      "baseline_dec10_1405z_reactions": {
+        "stars_paid": 13,
+        "thumbs_up": 484,
+        "heart": 92,
+        "fire": 26,
+        "neutral": 26
+      },
+      "reaction_deltas_vs_dec10_1405z": {
+        "fire": 1,
+        "heart": 1,
+        "neutral": 0,
+        "stars_paid": 0,
+        "thumbs_up": 20
+      },
+      "raw_file": "tg_embed_11.html",
+      "raw_bytes": 15244,
+      "raw_sha256": "a6e434d03f72a8296a4827b3c8f14655cf5ffc1663b752bae6704454e85d9f17"
+    },
+    {
+      "message_id": 12,
+      "visible_post_number": 4,
+      "status_vs_dec10_1405z": "NEW",
+      "title_line": "OFFICIAL DISCLAIMER",
+      "embed_url": "https://t.me/aeternumsecret/12?embed=1",
+      "fetched_utc": "2026-12-11T11:38:49Z",
+      "posted_utc": "2026-12-10T14:23:43Z",
+      "embed_body_label": "Please open Telegram to view this post",
+      "views_display_embed": "2.57K",
+      "views_exact_screenshot": 2568,
+      "has_edited_badge_in_embed": false,
+      "reactions_embed": {
+        "stars_paid": 4,
+        "thumbs_up": 189,
+        "heart": 69,
+        "fire": 17,
+        "party_popper": 8
+      },
+      "reactions_screenshot": {
+        "stars_paid": 4,
+        "thumbs_up": 189,
+        "heart": 69,
+        "fire": 17,
+        "party_popper": 8
+      },
+      "verbatim_text": "OFFICIAL DISCLAIMER\nThis invitation, and any invitation issued through or connected to this page, is not affiliated with any cryptocurrency, crypto coin, token, NFT, investment scheme, or financial project.\n\nAny other page or individual claiming otherwise is fraudulent and is not affiliated with the Society in any capacity.\n\nOfficial communications will never require the purchase or promotion of any cryptocurrency as a condition of entry.",
+      "bold_segments": [
+        "OFFICIAL DISCLAIMER",
+        "not affiliated with any cryptocurrency, crypto coin, token, NFT, investment scheme, or financial project.",
+        "Any other page or individual claiming otherwise is fraudulent and is not affiliated with the Society in any capacity."
+      ],
+      "raw_file": "tg_embed_12.html",
+      "raw_bytes": 15243,
+      "raw_sha256": "f99924536299a20e41b0a8b9511770d03dc26edf8449785c465cd79284a81ab4"
+    },
+    {
+      "message_id": 13,
+      "visible_post_number": 5,
+      "status_vs_dec10_1405z": "NEW",
+      "title_line": "OFFICIAL TRANSMISSION",
+      "embed_url": "https://t.me/aeternumsecret/13?embed=1",
+      "fetched_utc": "2026-12-11T11:38:50Z",
+      "posted_utc": "2026-12-10T21:12:50Z",
+      "embed_body_label": "Please open Telegram to view this post",
+      "views_display_embed": "1.96K",
+      "views_exact_screenshot": 1957,
+      "has_edited_badge_in_embed": false,
+      "reactions_embed": {
+        "stars_paid": 3,
+        "thumbs_up": 187,
+        "heart": 46,
+        "fire": 21,
+        "exploding_head": 6
+      },
+      "reactions_screenshot": {
+        "stars_paid": 3,
+        "thumbs_up": 187,
+        "heart": 46,
+        "fire": 21,
+        "exploding_head": 6
+      },
+      "verbatim_text": "OFFICIAL TRANSMISSION\nThe Society's official transmission page core.aeternum has released its first transmission.\n\nThe page exists solely for official transmissions issued by the Society.\n\nThe Society's primary Representative will appear between 15 and 20 December.\n\nThere will be no Initiation before 1 January.\n\nThere is no early access, no early entry, and no exceptions before 1 January.\n\nAny page or individual claiming otherwise is not affiliated with the Society and should be regarded as fraudulent.",
+      "bold_segments": [
+        "OFFICIAL TRANSMISSION",
+        "core.aeternum",
+        "first transmission.",
+        "between 15 and 20 December.",
+        "no Initiation before 1 January.",
+        "no early access, no early entry, and no exceptions",
+        "1 January."
+      ],
+      "style_notes": [
+        "Uses DMY date style ('15 and 20 December', '1 January') consistent with Post 3 and @arcana.aeternum bio.",
+        "Uses straight ASCII apostrophe (Society's) in contrast to curly apostrophes observed in Posts 2 and 3.",
+        "Posted +1h 02m 52s after @core.aeternum uploaded REPRESENTATIVE TRANSMISSION•001 (7717770120763936013 at 2026-12-10T20:09:58Z)."
+      ],
+      "raw_file": "tg_embed_13.html",
+      "raw_bytes": 15243,
+      "raw_sha256": "a71e1aaf38aa1b827fa7b84d8d85aefcc365839636a3a8f13fcd4f002273a1c7"
+    }
+  ]
+}

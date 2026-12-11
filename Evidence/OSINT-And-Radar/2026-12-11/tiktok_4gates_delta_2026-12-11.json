@@ -1,0 +1,1461 @@
+{
+  "checked_utc_window": "2026-12-11T11:38:29Z to 2026-12-11T11:39:17Z",
+  "baseline_reference_utc": "2026-12-10T14:06:14Z to 2026-12-10T14:06:42Z",
+  "handle_spelling_resolution": {
+    "queried_typo_handle": "@core.aeternlum",
+    "statusCode": 10221,
+    "exists": false,
+    "verdict": "Nonexistent (TikTok statusCode 10221); confirmed user spelling typo for @core.aeternum (matching the visible '@core.aeternum' TikTok watermark in Transmission-001.m4v and live upload 7717770120763936013).",
+    "raw_file": "core.aeternlum_profile.html",
+    "raw_bytes": 379622,
+    "raw_sha256": "929d55013767e823fa42ecc83852a632f624e80ae22df953f3178b239e40418b"
+  },
+  "transmission_001_provenance_match": {
+    "live_url": "https://www.tiktok.com/@core.aeternum/video/7717770120763936013",
+    "uploader": "@core.aeternum",
+    "uploader_uid": "7704291364914086926",
+    "upload_utc": "2026-12-10T20:09:58Z",
+    "caption_verbatim": "REPRESENTATIVE TRANSMISSION•001",
+    "vid_identifier_matched": "v12044gd0000dcdga8vog65l04ftpilg",
+    "music_id": "7717770136933600031",
+    "reposted_by": [
+      "@arcana.aeternum",
+      "@initium.aeternum"
+    ],
+    "story_amplified_by": [
+      {
+        "account": "@initium.aeternum",
+        "story_id": "7717771969566919975",
+        "posted_utc": "2026-12-10T20:17:03Z",
+        "delta_after_upload": "+7m 05s",
+        "shared_music_id": "7717770136933600031"
+      },
+      {
+        "account": "@arcana.aeternum",
+        "story_id": "7717773103593426206",
+        "posted_utc": "2026-12-10T20:21:26Z",
+        "delta_after_upload": "+11m 28s",
+        "shared_music_id": "7717770136933600031"
+      }
+    ],
+    "not_yet_amplified_by": [
+      "@codex.aeternum"
+    ]
+  },
+  "network_totals_dec11": {
+    "combined_4_accounts_followers": 95077,
+    "combined_4_accounts_followers_delta_vs_dec10": 2874,
+    "original_3_gates_followers": 62526,
+    "combined_4_accounts_hearts": 413537,
+    "live_videos_flat_playlist_sum": 163,
+    "live_videos_statsV2_sum": 164,
+    "new_uploads_since_dec10_1414z_total": 12
+  },
+  "follow_graph_status": {
+    "mutual_4_way_clique_achieved": false,
+    "major_dec11_shift": "@initium.aeternum FOLLOWED @core.aeternum BACK (following/friends 2/2 -> 3/3; @core.aeternum friendCount 1 -> 2), leaving only @codex.aeternum (2/2) outside a full 4-way mutual clique.",
+    "matrix_summary": {
+      "arcana.aeternum": {
+        "following": 3,
+        "friends": 3
+      },
+      "initium.aeternum": {
+        "following": 3,
+        "friends": 3
+      },
+      "core.aeternum": {
+        "following": 3,
+        "friends": 2
+      },
+      "codex.aeternum": {
+        "following": 2,
+        "friends": 2
+      }
+    }
+  },
+  "deleted_video_check": {
+    "account": "@initium.aeternum",
+    "video_id": "7716882756826893607",
+    "prior_upload_utc": "2026-12-08T10:46:34Z",
+    "prior_caption": "Accept or Regret.",
+    "prior_dec10_views": 3444,
+    "dec11_http_status": 200,
+    "dec11_webapp_video_detail_statusCode": 10204,
+    "dec11_webapp_video_detail_statusMsg": "item doesn't exist",
+    "raw_file": "initium_removed_7716882756826893607.html",
+    "raw_bytes": 384193,
+    "raw_sha256": "fd34c65a5f12b937ec97e11b0d47b3afa382dd0b86af46062ed37a3b24a0d9ee"
+  },
+  "accounts": {
+    "core.aeternum": {
+      "fetched_utc": "2026-12-11T11:38:31Z",
+      "uid": "7704291364914086926",
+      "uniqueId": "core.aeternum",
+      "nickname": "Core.Aeternum",
+      "signature": "The page is officially owned by the Aeternum now.",
+      "bio_changed_vs_dec10": false,
+      "bioLink": null,
+      "verified": false,
+      "privateAccount": false,
+      "followingVisibility": 2,
+      "snowflake_utc": "2026-11-04T12:25:17Z",
+      "createTime_utc": "2026-11-04T12:25:33Z",
+      "nickNameModifyTime_utc": "2026-12-06T17:49:20Z",
+      "uniqueIdModifyTime_utc": "2026-12-06T17:49:44Z",
+      "avatar_bucket": "tos-useast8-avt-0068-tx2",
+      "UserStoryStatus": 0,
+      "statsV2_dec11": {
+        "followerCount": 32551,
+        "followingCount": 3,
+        "friendCount": 2,
+        "heartCount": 63188,
+        "videoCount": 1,
+        "likes_per_follower": 1.9412
+      },
+      "deltas_vs_dec10_1406z": {
+        "followerCount_delta": 205,
+        "followerCount_pct": 0.63,
+        "followingCount_delta": 0,
+        "friendCount_delta": 1,
+        "heartCount_delta": 285,
+        "videoCount_delta": 1,
+        "reposts_delta": 0
+      },
+      "story_api": {
+        "items_count": 0,
+        "items": []
+      },
+      "reposts_api": {
+        "hasMore": false,
+        "items_count": 6,
+        "items": [
+          {
+            "id": "7716643950903315715",
+            "author": "codex.aeternum",
+            "createTime_utc": "2026-12-07T19:19:46Z",
+            "desc": "Accept or regret."
+          },
+          {
+            "id": "7716674889645640974",
+            "author": "arcana.aeternum",
+            "createTime_utc": "2026-12-07T21:20:12Z",
+            "desc": "Accept or Regret."
+          },
+          {
+            "id": "7716670340641983777",
+            "author": "initium.aeternum",
+            "createTime_utc": "2026-12-07T21:02:07Z",
+            "desc": "Accept or Regret."
+          },
+          {
+            "id": "7716229799215107350",
+            "author": "codex.aeternum",
+            "createTime_utc": "2026-12-06T16:32:36Z",
+            "desc": "Accept or regret."
+          },
+          {
+            "id": "7716243478321122599",
+            "author": "initium.aeternum",
+            "createTime_utc": "2026-12-06T17:25:41Z",
+            "desc": "Accept or Regret."
+          },
+          {
+            "id": "7716235378859969823",
+            "author": "arcana.aeternum",
+            "createTime_utc": "2026-12-06T16:54:23Z",
+            "desc": "Accept or Regret the council is formed. Checkout the highlight and join to stay updated."
+          }
+        ]
+      },
+      "catalog_diff_vs_dec10": {
+        "dec10_flat_count": 0,
+        "dec11_flat_count": 1,
+        "removed_ids": [],
+        "added_ids": [
+          "7717770120763936013"
+        ]
+      },
+      "new_uploads_since_2026_12_10_1414z": [
+        {
+          "id": "7717770120763936013",
+          "url": "https://www.tiktok.com/@core.aeternum/video/7717770120763936013",
+          "author_uniqueId": "core.aeternum",
+          "author_uid": "7704291364914086926",
+          "createTime": 1796933398,
+          "createTime_utc": "2026-12-10T20:09:58Z",
+          "desc": "REPRESENTATIVE TRANSMISSION•001",
+          "duration": 32,
+          "width": 1280,
+          "height": 720,
+          "ratio": "720p",
+          "codecType": "h264",
+          "statsV2": {
+            "diggCount": "285",
+            "shareCount": "29",
+            "commentCount": "21",
+            "playCount": "3021",
+            "collectCount": "51",
+            "repostCount": "0"
+          },
+          "video_url_keys": [
+            "v12044gd0000dcdga8vog65l04ftpilg_bytevc1_1080p_1807349",
+            "v12044gd0000dcdga8vog65l04ftpilg_bytevc1_540p_411655",
+            "v12044gd0000dcdga8vog65l04ftpilg_bytevc1_720p_602218",
+            "v12044gd0000dcdga8vog65l04ftpilg_h264_720p_895003"
+          ],
+          "video_file_hashes": [
+            "7c4d797bf10acadd9ad1beb33f2bee7c",
+            "7dd1300b6999a14e8a8c6f8b17a68a40",
+            "cf80757c33016477a99e09ca8a1c550f",
+            "e6171b76f69af762b741c8089c7c7637"
+          ],
+          "music": {
+            "id": "7717770136933600031",
+            "title": "original sound",
+            "authorName": "Core.Aeternum",
+            "original": true,
+            "duration": 32,
+            "playUrl_present": true,
+            "playUrl_host": "v16m.tiktokcdn-us.com",
+            "playUrl_bucket": "tos-useast5-v-27dcd7-tx",
+            "signed_url_note": "Signed TikTok CDN playUrl omitted per OPSEC policy."
+          },
+          "raw_file": "core.aeternum_video_7717770120763936013.html",
+          "raw_bytes": 411624,
+          "raw_sha256": "16770f2d45bf0946de46028e4ce4378cf88b9deb79d47acf451deba6c6bc5910"
+        }
+      ],
+      "raw_captures": {
+        "profile_html": {
+          "file": "core.aeternum_profile.html",
+          "bytes": 384385,
+          "sha256": "03f9c4bc49155e6813bc57eb654f1060602ab4a4a199315b86e3d6502d38c1ee"
+        },
+        "story_json": {
+          "file": "core.aeternum_story.json",
+          "bytes": 333,
+          "sha256": "527310b43a869951a5677a2521841652ce6dc82a95570796d9a745c30614f925"
+        },
+        "reposts_json": {
+          "file": "core.aeternum_reposts.json",
+          "bytes": 157924,
+          "sha256": "7fd96dd39835fbf3a70ba6ae559c2f49a14c3f6847abd3d4cb81806ff37597bb"
+        },
+        "flat_jsonl": {
+          "file": "core.aeternum_flat.jsonl",
+          "bytes": 2934,
+          "sha256": "5f36d6f1e74922304a16f89ad63493078401e3eac67d537025e42f61da35b6e4"
+        }
+      }
+    },
+    "arcana.aeternum": {
+      "fetched_utc": "2026-12-11T11:38:38Z",
+      "uid": "7711064258562081805",
+      "uniqueId": "arcana.aeternum",
+      "nickname": "Arcana.Aeternum",
+      "signature": "New Order: 1 January\nNo Crypto. No Course. This is not a GAME.\nThose who remain will do so by choice. Those who enter will do so with intent. \nThe ORDER begins.",
+      "bio_changed_vs_dec10": false,
+      "bioLink": null,
+      "verified": false,
+      "privateAccount": false,
+      "followingVisibility": 1,
+      "snowflake_utc": "2026-11-22T18:27:34Z",
+      "createTime_utc": "2026-11-22T18:27:45Z",
+      "nickNameModifyTime_utc": "2026-11-22T18:28:18Z",
+      "uniqueIdModifyTime_utc": null,
+      "avatar_bucket": "tos-useast8-avt-0068-tx2",
+      "UserStoryStatus": 1,
+      "statsV2_dec11": {
+        "followerCount": 23546,
+        "followingCount": 3,
+        "friendCount": 3,
+        "heartCount": 121280,
+        "videoCount": 65,
+        "likes_per_follower": 5.1508
+      },
+      "deltas_vs_dec10_1406z": {
+        "followerCount_delta": 473,
+        "followerCount_pct": 2.05,
+        "followingCount_delta": 0,
+        "friendCount_delta": 0,
+        "heartCount_delta": 2430,
+        "videoCount_delta": 3,
+        "reposts_delta": 1
+      },
+      "story_api": {
+        "items_count": 2,
+        "items": [
+          {
+            "id": "7717773103593426206",
+            "createTime_utc": "2026-12-10T20:21:26Z",
+            "desc": "",
+            "statsV2": {
+              "collectCount": "0",
+              "commentCount": "0",
+              "diggCount": "13",
+              "playCount": "729",
+              "repostCount": "0",
+              "shareCount": "1"
+            },
+            "music_id": "7717770136933600031",
+            "music_title": "original sound",
+            "music_author": "Core.Aeternum",
+            "images": []
+          },
+          {
+            "id": "7717935858610998559",
+            "createTime_utc": "2026-12-11T06:53:37Z",
+            "desc": "",
+            "statsV2": {
+              "collectCount": "0",
+              "commentCount": "0",
+              "diggCount": "0",
+              "playCount": "104",
+              "repostCount": "0",
+              "shareCount": "0"
+            },
+            "music_id": "7670517313631946798",
+            "music_title": "The Ancient Chime",
+            "music_author": "Hollow River",
+            "images": [
+              {
+                "file": "arcana.aeternum_story1_img0.jpg",
+                "bytes": 373191,
+                "sha256": "e8776c549e064c26feda3bfd345e3a8742bfcfbbc2e651f2307208ef25f9e3ab",
+                "dimensions": "1440x2560",
+                "decoded_qr_url": "https://t.me/aeternumsecret",
+                "qr_module_matrix_shape": "33x33",
+                "qr_module_matrix_sha256": "3b2611bf4a0be5b55d248eed2c136e91c5d1bc978bda009bda0ae01c076c7316",
+                "matches_dec6_qr_matrix": true
+              }
+            ]
+          }
+        ]
+      },
+      "reposts_api": {
+        "hasMore": false,
+        "items_count": 2,
+        "items": [
+          {
+            "id": "7717770120763936013",
+            "author": "core.aeternum",
+            "createTime_utc": "2026-12-10T20:09:58Z",
+            "desc": "REPRESENTATIVE TRANSMISSION•001"
+          },
+          {
+            "id": "7717033592127507715",
+            "author": "codex.aeternum",
+            "createTime_utc": "2026-12-08T20:31:45Z",
+            "desc": "Now or never."
+          }
+        ]
+      },
+      "catalog_diff_vs_dec10": {
+        "dec10_flat_count": 62,
+        "dec11_flat_count": 65,
+        "removed_ids": [],
+        "added_ids": [
+          "7717711653034380575",
+          "7717737895280381215",
+          "7717842983248317709"
+        ]
+      },
+      "new_uploads_since_2026_12_10_1414z": [
+        {
+          "id": "7717842983248317709",
+          "url": "https://www.tiktok.com/@arcana.aeternum/video/7717842983248317709",
+          "author_uniqueId": "arcana.aeternum",
+          "author_uid": "7711064258562081805",
+          "createTime": 1796950375,
+          "createTime_utc": "2026-12-11T00:52:55Z",
+          "desc": "Accept or Regret.",
+          "duration": 29,
+          "width": 720,
+          "height": 1280,
+          "ratio": "720p",
+          "codecType": "h264",
+          "statsV2": {
+            "diggCount": "308",
+            "shareCount": "16",
+            "commentCount": "39",
+            "playCount": "5137",
+            "collectCount": "41",
+            "repostCount": "0"
+          },
+          "video_url_keys": [
+            "v12044gd0000dcdkignog65vtm9dpur0_bytevc1_1080p_594168",
+            "v12044gd0000dcdkignog65vtm9dpur0_bytevc1_540p_311645",
+            "v12044gd0000dcdkignog65vtm9dpur0_bytevc1_720p_420693",
+            "v12044gd0000dcdkignog65vtm9dpur0_h264_720p_773326"
+          ],
+          "video_file_hashes": [
+            "2377da82646324af990e9bfc31a6b4ec",
+            "3f68de70a1827b615863f973d4b8005b",
+            "4477bc1702ae63cabeccb514a019851b",
+            "d22e654c51f721331366a7f1ccc64eb2"
+          ],
+          "music": {
+            "id": "7717843094397258510",
+            "title": "original sound",
+            "authorName": "Arcana.Aeternum",
+            "original": true,
+            "duration": 29,
+            "playUrl_present": true,
+            "playUrl_host": "v16m.tiktokcdn-us.com",
+            "playUrl_bucket": "tos-useast5-v-27dcd7-tx",
+            "signed_url_note": "Signed TikTok CDN playUrl omitted per OPSEC policy."
+          },
+          "raw_file": "arcana.aeternum_video_7717842983248317709.html",
+          "raw_bytes": 411522,
+          "raw_sha256": "08956cc1ddc242d2f720dfbbf0f07c097418dc0c4480ba480be6982ff4a7900a"
+        },
+        {
+          "id": "7717737895280381215",
+          "url": "https://www.tiktok.com/@arcana.aeternum/video/7717737895280381215",
+          "author_uniqueId": "arcana.aeternum",
+          "author_uid": "7711064258562081805",
+          "createTime": 1796925892,
+          "createTime_utc": "2026-12-10T18:04:52Z",
+          "desc": "Accept or Regret the choice is yours.",
+          "duration": 29,
+          "width": 720,
+          "height": 1280,
+          "ratio": "720p",
+          "codecType": "h264",
+          "statsV2": {
+            "diggCount": "81",
+            "shareCount": "1",
+            "commentCount": "25",
+            "playCount": "1838",
+            "collectCount": "16",
+            "repostCount": "0"
+          },
+          "video_url_keys": [
+            "v15044gf0000dcdehgfog65v2bqt1ee0_bytevc1_1080p_742871",
+            "v15044gf0000dcdehgfog65v2bqt1ee0_bytevc1_540p_376028",
+            "v15044gf0000dcdehgfog65v2bqt1ee0_bytevc1_720p_503236",
+            "v15044gf0000dcdehgfog65v2bqt1ee0_h264_720p_764052"
+          ],
+          "video_file_hashes": [
+            "46902ada847db40f25ff00e22d2a4ce6",
+            "59fd925501219f9d2ddfe68d48e88070",
+            "8ca72bfac0dee822fc348e41bd9c299c",
+            "d91cdc06e297a20d8a2446661520bac6"
+          ],
+          "music": {
+            "id": "7717737911336160031",
+            "title": "original sound",
+            "authorName": "Arcana.Aeternum",
+            "original": true,
+            "duration": 29,
+            "playUrl_present": true,
+            "playUrl_host": "v16m.tiktokcdn-us.com",
+            "playUrl_bucket": "tos-useast8-v-27dcd7-tx2",
+            "signed_url_note": "Signed TikTok CDN playUrl omitted per OPSEC policy."
+          },
+          "raw_file": "arcana.aeternum_video_7717737895280381215.html",
+          "raw_bytes": 409291,
+          "raw_sha256": "f19dd83f5946961d9fabf37271c23cf6817aaad0bc6408096b339b38e32b1623"
+        },
+        {
+          "id": "7717711653034380575",
+          "url": "https://www.tiktok.com/@arcana.aeternum/video/7717711653034380575",
+          "author_uniqueId": "arcana.aeternum",
+          "author_uid": "7711064258562081805",
+          "createTime": 1796919786,
+          "createTime_utc": "2026-12-10T16:23:06Z",
+          "desc": "Accept or Regret.",
+          "duration": 29,
+          "width": 720,
+          "height": 1280,
+          "ratio": "720p",
+          "codecType": "h264",
+          "statsV2": {
+            "diggCount": "33",
+            "shareCount": "0",
+            "commentCount": "13",
+            "playCount": "673",
+            "collectCount": "4",
+            "repostCount": "0"
+          },
+          "video_url_keys": [
+            "v15044gf0000dcdcrhnog65skt44lfk0_bytevc1_1080p_1757003",
+            "v15044gf0000dcdcrhnog65skt44lfk0_bytevc1_540p_714947",
+            "v15044gf0000dcdcrhnog65skt44lfk0_bytevc1_720p_1015935",
+            "v15044gf0000dcdcrhnog65skt44lfk0_h264_720p_2214261"
+          ],
+          "video_file_hashes": [
+            "57bf7e6a73c6b0c6d485ce90ad57c285",
+            "76fed0a4838b1935955f8f81d41e1e6e",
+            "8831e94127b23abfac5c50e5fdcaa19e",
+            "a74dcede4ab12755cac3ade30ebdc146"
+          ],
+          "music": {
+            "id": "7717711691697507103",
+            "title": "original sound",
+            "authorName": "Arcana.Aeternum",
+            "original": true,
+            "duration": 29,
+            "playUrl_present": true,
+            "playUrl_host": "v16m.tiktokcdn-us.com",
+            "playUrl_bucket": "tos-useast8-v-27dcd7-tx2",
+            "signed_url_note": "Signed TikTok CDN playUrl omitted per OPSEC policy."
+          },
+          "raw_file": "arcana.aeternum_video_7717711653034380575.html",
+          "raw_bytes": 408968,
+          "raw_sha256": "aa6429908a15ea4422453ddcb43712f2bba3085493ae6246c79ccafecd6641e7"
+        }
+      ],
+      "raw_captures": {
+        "profile_html": {
+          "file": "arcana.aeternum_profile.html",
+          "bytes": 384943,
+          "sha256": "b0deee6f6ad6eb18f1fa84de9f2e6225a5974d6f0d7dddb9b103ceb6556febdc"
+        },
+        "story_json": {
+          "file": "arcana.aeternum_story.json",
+          "bytes": 29938,
+          "sha256": "99975f291196b60c0187f0f99fe83b41d791388cefd734ef3b74bed1546bd698"
+        },
+        "reposts_json": {
+          "file": "arcana.aeternum_reposts.json",
+          "bytes": 51605,
+          "sha256": "270d7f718881448aa51e4f484d799e66df7a6ab47e75850a94b819d74d5726ec"
+        },
+        "flat_jsonl": {
+          "file": "arcana.aeternum_flat.jsonl",
+          "bytes": 192773,
+          "sha256": "f8c346cce273e670b0798d2d2a1a0e476cb7371bb9b903ef3bf215a63dd8effa"
+        }
+      }
+    },
+    "initium.aeternum": {
+      "fetched_utc": "2026-12-11T11:38:52Z",
+      "uid": "7666949009932157985",
+      "uniqueId": "initium.aeternum",
+      "nickname": "Initium.Aeternum",
+      "signature": "",
+      "bio_changed_vs_dec10": false,
+      "bioLink": null,
+      "verified": false,
+      "privateAccount": false,
+      "followingVisibility": 1,
+      "snowflake_utc": "2026-07-26T21:17:52Z",
+      "createTime_utc": "2026-11-28T19:50:21Z",
+      "nickNameModifyTime_utc": "2026-11-28T19:50:56Z",
+      "uniqueIdModifyTime_utc": "2026-11-28T19:50:54Z",
+      "avatar_bucket": "tos-maliva-avt-0068",
+      "UserStoryStatus": 1,
+      "statsV2_dec11": {
+        "followerCount": 32719,
+        "followingCount": 3,
+        "friendCount": 3,
+        "heartCount": 206682,
+        "videoCount": 56,
+        "likes_per_follower": 6.3169
+      },
+      "deltas_vs_dec10_1406z": {
+        "followerCount_delta": 1960,
+        "followerCount_pct": 6.37,
+        "followingCount_delta": 1,
+        "friendCount_delta": 1,
+        "heartCount_delta": 11314,
+        "videoCount_delta": 4,
+        "reposts_delta": 1
+      },
+      "story_api": {
+        "items_count": 2,
+        "items": [
+          {
+            "id": "7717771969566919975",
+            "createTime_utc": "2026-12-10T20:17:03Z",
+            "desc": "",
+            "statsV2": {
+              "collectCount": "0",
+              "commentCount": "0",
+              "diggCount": "34",
+              "playCount": "2241",
+              "repostCount": "0",
+              "shareCount": "4"
+            },
+            "music_id": "7717770136933600031",
+            "music_title": "original sound",
+            "music_author": "Core.Aeternum",
+            "images": []
+          },
+          {
+            "id": "7717778253045337377",
+            "createTime_utc": "2026-12-10T20:41:29Z",
+            "desc": "",
+            "statsV2": {
+              "collectCount": "0",
+              "commentCount": "0",
+              "diggCount": "21",
+              "playCount": "1854",
+              "repostCount": "0",
+              "shareCount": "2"
+            },
+            "music_id": "7704607751683984148",
+            "music_title": "الصوت الأصلي",
+            "music_author": "شِّـين",
+            "images": [
+              {
+                "file": "initium.aeternum_story1_img0.jpg",
+                "bytes": 294384,
+                "sha256": "5f9b524a52bed3c719a4ab8d3c73a4809792d52e41a41fc4c1aac1df4386014e",
+                "dimensions": "720x1280",
+                "decoded_qr_url": "https://t.me/aeternumsecret",
+                "qr_module_matrix_shape": "33x33",
+                "qr_module_matrix_sha256": "3b2611bf4a0be5b55d248eed2c136e91c5d1bc978bda009bda0ae01c076c7316",
+                "matches_dec6_qr_matrix": true,
+                "byte_identical_to_dec6_and_dec10_initium_story": true
+              }
+            ]
+          }
+        ]
+      },
+      "reposts_api": {
+        "hasMore": false,
+        "items_count": 1,
+        "items": [
+          {
+            "id": "7717770120763936013",
+            "author": "core.aeternum",
+            "createTime_utc": "2026-12-10T20:09:58Z",
+            "desc": "REPRESENTATIVE TRANSMISSION•001"
+          }
+        ]
+      },
+      "catalog_diff_vs_dec10": {
+        "dec10_flat_count": 51,
+        "dec11_flat_count": 55,
+        "removed_ids": [
+          "7716882756826893607"
+        ],
+        "added_ids": [
+          "7717695669976272161",
+          "7717737922375535911",
+          "7717778322016587041",
+          "7717801293774851367",
+          "7717995864500882727"
+        ]
+      },
+      "new_uploads_since_2026_12_10_1414z": [
+        {
+          "id": "7717995864500882727",
+          "url": "https://www.tiktok.com/@initium.aeternum/video/7717995864500882727",
+          "author_uniqueId": "initium.aeternum",
+          "author_uid": "7666949009932157985",
+          "createTime": 1796985956,
+          "createTime_utc": "2026-12-11T10:45:56Z",
+          "desc": "Accept or Regret.",
+          "duration": 23,
+          "width": 576,
+          "height": 1024,
+          "ratio": "540p",
+          "codecType": "h264",
+          "statsV2": {
+            "diggCount": "134",
+            "shareCount": "7",
+            "commentCount": "16",
+            "playCount": "1499",
+            "collectCount": "9",
+            "repostCount": "0"
+          },
+          "video_url_keys": [
+            "v26044gc0000dcdt79vog65mgouojqcg_h264_540p_1053062",
+            "v26044gc0000dcdt79vog65mgouojqcg_h264_540p_618110"
+          ],
+          "video_file_hashes": [
+            "1724d579c7bffbfe690c3fa1b91054a9",
+            "f53133c60bf07f4e2a4d66918bcb7020"
+          ],
+          "music": {
+            "id": "7717995910139022113",
+            "title": "original sound",
+            "authorName": "Initium.Aeternum",
+            "original": true,
+            "duration": 23,
+            "playUrl_present": true,
+            "playUrl_host": "v19.tiktokcdn-us.com",
+            "playUrl_bucket": "tos-useast2a-v-2370-euttp",
+            "signed_url_note": "Signed TikTok CDN playUrl omitted per OPSEC policy."
+          },
+          "raw_file": "initium.aeternum_video_7717995864500882727.html",
+          "raw_bytes": 405965,
+          "raw_sha256": "ec9c3b05bfd9db4e8da6c2886aa67188e7592bf07fe06abfce43706193729261"
+        },
+        {
+          "id": "7717801293774851367",
+          "url": "https://www.tiktok.com/@initium.aeternum/video/7717801293774851367",
+          "author_uniqueId": "initium.aeternum",
+          "author_uid": "7666949009932157985",
+          "createTime": 1796940653,
+          "createTime_utc": "2026-12-10T22:10:53Z",
+          "desc": "Accept or Regret.",
+          "duration": 23,
+          "width": 576,
+          "height": 1024,
+          "ratio": "540p",
+          "codecType": "h264",
+          "statsV2": {
+            "diggCount": "63",
+            "shareCount": "0",
+            "commentCount": "10",
+            "playCount": "1939",
+            "collectCount": "8",
+            "repostCount": "0"
+          },
+          "video_url_keys": [
+            "v26044gc0000dcdi5qnog65m49ui72bg_bytevc1_1080p_420802",
+            "v26044gc0000dcdi5qnog65m49ui72bg_bytevc1_540p_256231",
+            "v26044gc0000dcdi5qnog65m49ui72bg_bytevc1_720p_293306",
+            "v26044gc0000dcdi5qnog65m49ui72bg_h264_540p_300408",
+            "v26044gc0000dcdi5qnog65m49ui72bg_h264_540p_479316"
+          ],
+          "video_file_hashes": [
+            "5d01435e980028850bcc7c8be8cbd761",
+            "65be1226c8b1b7d8101b90120116f74c",
+            "6cbf0cf74d0e820543273e4adeecc526",
+            "6f9fb9496b2efa36f29a1cb7b16b6505",
+            "f5ad7fe9ae14387b80da949bcbc9687b"
+          ],
+          "music": {
+            "id": "7717801333428226849",
+            "title": "original sound",
+            "authorName": "Initium.Aeternum",
+            "original": true,
+            "duration": 23,
+            "playUrl_present": true,
+            "playUrl_host": "v16m.tiktokcdn-us.com",
+            "playUrl_bucket": "tos-useast2a-v-2370-euttp",
+            "signed_url_note": "Signed TikTok CDN playUrl omitted per OPSEC policy."
+          },
+          "raw_file": "initium.aeternum_video_7717801293774851367.html",
+          "raw_bytes": 414326,
+          "raw_sha256": "26c3cb7b206563dd27b5ca28cac40c9f39768961f7f398cc94c453e41b0c5e5e"
+        },
+        {
+          "id": "7717778322016587041",
+          "url": "https://www.tiktok.com/@initium.aeternum/video/7717778322016587041",
+          "author_uniqueId": "initium.aeternum",
+          "author_uid": "7666949009932157985",
+          "createTime": 1796935306,
+          "createTime_utc": "2026-12-10T20:41:46Z",
+          "desc": "Accept or Regret.",
+          "duration": 23,
+          "width": 576,
+          "height": 1024,
+          "ratio": "540p",
+          "codecType": "h264",
+          "statsV2": {
+            "diggCount": "1042",
+            "shareCount": "45",
+            "commentCount": "153",
+            "playCount": "24000",
+            "collectCount": "176",
+            "repostCount": "0"
+          },
+          "video_url_keys": [
+            "v26044gc0000dcdgqjnog65rug65055g_bytevc1_1080p_817816",
+            "v26044gc0000dcdgqjnog65rug65055g_bytevc1_540p_401332",
+            "v26044gc0000dcdgqjnog65rug65055g_bytevc1_720p_454572",
+            "v26044gc0000dcdgqjnog65rug65055g_h264_540p_469532",
+            "v26044gc0000dcdgqjnog65rug65055g_h264_540p_792427"
+          ],
+          "video_file_hashes": [
+            "2d798534b2f8249ce6a8606255912ab0",
+            "376e84b912ff477f68c6a138470090ef",
+            "491932cee324ca9838d6698c9e9a4dbd",
+            "6360f1623b5273edc3978c180277cec3",
+            "f5cf4d8dd2034a36661c6298470a4f2b"
+          ],
+          "music": {
+            "id": "7717778365793159969",
+            "title": "original sound",
+            "authorName": "Initium.Aeternum",
+            "original": true,
+            "duration": 23,
+            "playUrl_present": true,
+            "playUrl_host": "v16m.tiktokcdn-us.com",
+            "playUrl_bucket": "tos-useast2a-v-2370-euttp",
+            "signed_url_note": "Signed TikTok CDN playUrl omitted per OPSEC policy."
+          },
+          "raw_file": "initium.aeternum_video_7717778322016587041.html",
+          "raw_bytes": 412421,
+          "raw_sha256": "ec2efbe6047a77018230f9e281668ff727af4b2938d5e03259c8e7441f6a6e02"
+        },
+        {
+          "id": "7717737922375535911",
+          "url": "https://www.tiktok.com/@initium.aeternum/video/7717737922375535911",
+          "author_uniqueId": "initium.aeternum",
+          "author_uid": "7666949009932157985",
+          "createTime": 1796925900,
+          "createTime_utc": "2026-12-10T18:05:00Z",
+          "desc": "Accept or Regret.",
+          "duration": 23,
+          "width": 576,
+          "height": 1024,
+          "ratio": "540p",
+          "codecType": "h264",
+          "statsV2": {
+            "diggCount": "71",
+            "shareCount": "2",
+            "commentCount": "7",
+            "playCount": "1539",
+            "collectCount": "8",
+            "repostCount": "0"
+          },
+          "video_url_keys": [
+            "v26044gc0000dcdegkvog65h9smgdqdg_bytevc1_1080p_617831",
+            "v26044gc0000dcdegkvog65h9smgdqdg_bytevc1_540p_344978",
+            "v26044gc0000dcdegkvog65h9smgdqdg_bytevc1_720p_383537",
+            "v26044gc0000dcdegkvog65h9smgdqdg_h264_540p_402217",
+            "v26044gc0000dcdegkvog65h9smgdqdg_h264_540p_651651"
+          ],
+          "video_file_hashes": [
+            "38e04152c30b7061849f94d7cca9dca5",
+            "6df3f14e2382993d5cddcabd677163e0",
+            "85f11e0d7d96242b0e49b2ee9cbaf92a",
+            "c6bc502a7d429bc0aaa8308cd0f9b85c",
+            "d6baaab395ad3ebb6dd171bfc9b8117b"
+          ],
+          "music": {
+            "id": "7717737967539735329",
+            "title": "original sound",
+            "authorName": "Initium.Aeternum",
+            "original": true,
+            "duration": 23,
+            "playUrl_present": true,
+            "playUrl_host": "v16m.tiktokcdn-us.com",
+            "playUrl_bucket": "tos-useast2a-v-2370-euttp",
+            "signed_url_note": "Signed TikTok CDN playUrl omitted per OPSEC policy."
+          },
+          "raw_file": "initium.aeternum_video_7717737922375535911.html",
+          "raw_bytes": 417184,
+          "raw_sha256": "f294e381ea7db5cde4439ef928431bd27e3fe36749e30e5375a79587abbcc60f"
+        },
+        {
+          "id": "7717695669976272161",
+          "url": "https://www.tiktok.com/@initium.aeternum/video/7717695669976272161",
+          "author_uniqueId": "initium.aeternum",
+          "author_uid": "7666949009932157985",
+          "createTime": 1796916063,
+          "createTime_utc": "2026-12-10T15:21:03Z",
+          "desc": "Accept or Regret.",
+          "duration": 23,
+          "width": 576,
+          "height": 1024,
+          "ratio": "540p",
+          "codecType": "h264",
+          "statsV2": {
+            "diggCount": "5040",
+            "shareCount": "175",
+            "commentCount": "324",
+            "playCount": "114700",
+            "collectCount": "805",
+            "repostCount": "0"
+          },
+          "video_url_keys": [
+            "v26044gc0000dcdc3o7og65mnu3g32vg_bytevc1_1080p_839144",
+            "v26044gc0000dcdc3o7og65mnu3g32vg_bytevc1_540p_420273",
+            "v26044gc0000dcdc3o7og65mnu3g32vg_bytevc1_720p_485996",
+            "v26044gc0000dcdc3o7og65mnu3g32vg_h264_540p_521583",
+            "v26044gc0000dcdc3o7og65mnu3g32vg_h264_540p_908660"
+          ],
+          "video_file_hashes": [
+            "1d081005eb0cad2dc8edbaa03c24369e",
+            "5cfd530716af8069b890a918e74c656d",
+            "7a39e79c545b126e2f525b8692e4537e",
+            "8290bb9b2960f6efbc86a1203076f53f",
+            "c06d18772a8dea19bef8c53987d1b775"
+          ],
+          "music": {
+            "id": "7717695708823948071",
+            "title": "original sound",
+            "authorName": "Initium.Aeternum",
+            "original": true,
+            "duration": 23,
+            "playUrl_present": true,
+            "playUrl_host": "v16m.tiktokcdn-us.com",
+            "playUrl_bucket": "tos-useast2a-v-2370-euttp",
+            "signed_url_note": "Signed TikTok CDN playUrl omitted per OPSEC policy."
+          },
+          "raw_file": "initium.aeternum_video_7717695669976272161.html",
+          "raw_bytes": 412639,
+          "raw_sha256": "d83e24efaa46399816216c000947a076ad17fce8e4701c8d354727b258bef450"
+        }
+      ],
+      "raw_captures": {
+        "profile_html": {
+          "file": "initium.aeternum_profile.html",
+          "bytes": 384582,
+          "sha256": "a41a0639cc360b0b9929ef92298db30670cc4692f7219bf816c1f87a875a6eef"
+        },
+        "story_json": {
+          "file": "initium.aeternum_story.json",
+          "bytes": 30428,
+          "sha256": "9ebb19f6569486f09e64366789c55427c98a1c1a5ca6aa4f1ef15dac71835a6f"
+        },
+        "reposts_json": {
+          "file": "initium.aeternum_reposts.json",
+          "bytes": 25790,
+          "sha256": "e6fa08031ef8ac50c90210ddc08f58d727d1f914813934ca8c177c8953d84ddf"
+        },
+        "flat_jsonl": {
+          "file": "initium.aeternum_flat.jsonl",
+          "bytes": 162093,
+          "sha256": "e715d91c9754f745c510c723a601006440288c72e13c68be9b21a67f259bb1b1"
+        }
+      }
+    },
+    "codex.aeternum": {
+      "fetched_utc": "2026-12-11T11:39:06Z",
+      "uid": "7713293957245273090",
+      "uniqueId": "codex.aeternum",
+      "nickname": "Codex.Aeternum",
+      "signature": "",
+      "bio_changed_vs_dec10": false,
+      "bioLink": null,
+      "verified": false,
+      "privateAccount": false,
+      "followingVisibility": 1,
+      "snowflake_utc": "2026-11-28T18:39:56Z",
+      "createTime_utc": "2026-11-28T18:40:26Z",
+      "nickNameModifyTime_utc": "2026-11-28T18:40:43Z",
+      "uniqueIdModifyTime_utc": "2026-11-28T18:40:45Z",
+      "avatar_bucket": "tos-maliva-avt-0068",
+      "UserStoryStatus": 0,
+      "statsV2_dec11": {
+        "followerCount": 6261,
+        "followingCount": 2,
+        "friendCount": 2,
+        "heartCount": 22387,
+        "videoCount": 42,
+        "likes_per_follower": 3.5756
+      },
+      "deltas_vs_dec10_1406z": {
+        "followerCount_delta": 236,
+        "followerCount_pct": 3.92,
+        "followingCount_delta": 0,
+        "friendCount_delta": 0,
+        "heartCount_delta": 783,
+        "videoCount_delta": 3,
+        "reposts_delta": 0
+      },
+      "story_api": {
+        "items_count": 0,
+        "items": []
+      },
+      "reposts_api": {
+        "hasMore": false,
+        "items_count": 11,
+        "items": [
+          {
+            "id": "7715917962963586334",
+            "author": "arcana.aeternum",
+            "createTime_utc": "2026-12-05T20:22:42Z",
+            "desc": "HEAR THE WIND. Follow to accept checkout highlight to stay updated."
+          },
+          {
+            "id": "7716639958391541031",
+            "author": "initium.aeternum",
+            "createTime_utc": "2026-12-07T19:04:12Z",
+            "desc": "Accept or Regret."
+          },
+          {
+            "id": "7715815978608692513",
+            "author": "initium.aeternum",
+            "createTime_utc": "2026-12-05T13:46:49Z",
+            "desc": "Accept or Regret."
+          },
+          {
+            "id": "7716235378859969823",
+            "author": "arcana.aeternum",
+            "createTime_utc": "2026-12-06T16:54:23Z",
+            "desc": "Accept or Regret the council is formed. Checkout the highlight and join to stay updated."
+          },
+          {
+            "id": "7716420027846544671",
+            "author": "arcana.aeternum",
+            "createTime_utc": "2026-12-07T04:50:59Z",
+            "desc": "Accept or Regret the choice is yours."
+          },
+          {
+            "id": "7716288732235681038",
+            "author": "arcana.aeternum",
+            "createTime_utc": "2026-12-06T20:21:27Z",
+            "desc": "Accept or Regret the choice is yours."
+          },
+          {
+            "id": "7716175877087776039",
+            "author": "initium.aeternum",
+            "createTime_utc": "2026-12-06T13:03:28Z",
+            "desc": "Accept or Regret."
+          },
+          {
+            "id": "7715814694346362126",
+            "author": "arcana.aeternum",
+            "createTime_utc": "2026-12-05T13:42:14Z",
+            "desc": "We Hear You. Follow to accept the invitation check highlight to join."
+          },
+          {
+            "id": "7714419640134389023",
+            "author": "arcana.aeternum",
+            "createTime_utc": "2026-12-01T19:28:22Z",
+            "desc": "Its now or never."
+          },
+          {
+            "id": "7713586831962475809",
+            "author": "initium.aeternum",
+            "createTime_utc": "2026-11-29T13:36:30Z",
+            "desc": "Accept or Regret."
+          },
+          {
+            "id": "7713641125629709599",
+            "author": "arcana.aeternum",
+            "createTime_utc": "2026-11-29T17:07:25Z",
+            "desc": "Accept or Regret the choice is yours."
+          }
+        ]
+      },
+      "catalog_diff_vs_dec10": {
+        "dec10_flat_count": 39,
+        "dec11_flat_count": 42,
+        "removed_ids": [],
+        "added_ids": [
+          "7717695125400325398",
+          "7717716558797098262",
+          "7717755711899421974"
+        ]
+      },
+      "new_uploads_since_2026_12_10_1414z": [
+        {
+          "id": "7717755711899421974",
+          "url": "https://www.tiktok.com/@codex.aeternum/video/7717755711899421974",
+          "author_uniqueId": "codex.aeternum",
+          "author_uid": "7713293957245273090",
+          "createTime": 1796930034,
+          "createTime_utc": "2026-12-10T19:13:54Z",
+          "desc": "Accept or regret.",
+          "duration": 24,
+          "width": 576,
+          "height": 1024,
+          "ratio": "540p",
+          "codecType": "h264",
+          "statsV2": {
+            "diggCount": "32",
+            "shareCount": "1",
+            "commentCount": "6",
+            "playCount": "796",
+            "collectCount": "6",
+            "repostCount": "0"
+          },
+          "video_url_keys": [
+            "v24044gl0000dcdfjq7og65u74s12640_bytevc1_1080p_737469",
+            "v24044gl0000dcdfjq7og65u74s12640_bytevc1_540p_384492",
+            "v24044gl0000dcdfjq7og65u74s12640_bytevc1_720p_473035",
+            "v24044gl0000dcdfjq7og65u74s12640_h264_540p_938954"
+          ],
+          "video_file_hashes": [
+            "113e64030eb8025a10b0ec1e8ba5def6",
+            "1c4c4f049f4df7f205dcadf04a74ae47",
+            "34c565659b81648f693bd4e0a8daf1a6",
+            "f711c742abef7e1ba79f68a07ff738f4"
+          ],
+          "music": {
+            "id": "7717755716430629654",
+            "title": "original sound",
+            "authorName": "Codex.Aeternum",
+            "original": true,
+            "duration": 24,
+            "playUrl_present": true,
+            "playUrl_host": "v16m.tiktokcdn-us.com",
+            "playUrl_bucket": "tos-no1a-v-2370-no",
+            "signed_url_note": "Signed TikTok CDN playUrl omitted per OPSEC policy."
+          },
+          "raw_file": "codex.aeternum_video_7717755711899421974.html",
+          "raw_bytes": 412016,
+          "raw_sha256": "ee1f1e070d18203a42c71e31d43c871d5955e68a7f2a60c54607dd1bcf3b868a"
+        },
+        {
+          "id": "7717716558797098262",
+          "url": "https://www.tiktok.com/@codex.aeternum/video/7717716558797098262",
+          "author_uniqueId": "codex.aeternum",
+          "author_uid": "7713293957245273090",
+          "createTime": 1796920919,
+          "createTime_utc": "2026-12-10T16:41:59Z",
+          "desc": "Accept or regret.",
+          "duration": 25,
+          "width": 576,
+          "height": 1024,
+          "ratio": "540p",
+          "codecType": "h264",
+          "statsV2": {
+            "diggCount": "78",
+            "shareCount": "2",
+            "commentCount": "8",
+            "playCount": "2203",
+            "collectCount": "11",
+            "repostCount": "0"
+          },
+          "video_url_keys": [
+            "v24044gl0000dcddcdnog65s1ts15png_bytevc1_1080p_639759",
+            "v24044gl0000dcddcdnog65s1ts15png_bytevc1_540p_359252",
+            "v24044gl0000dcddcdnog65s1ts15png_bytevc1_720p_435460",
+            "v24044gl0000dcddcdnog65s1ts15png_h264_540p_768979"
+          ],
+          "video_file_hashes": [
+            "3181fc082ed99b9c7bdfe3c89fa0a8d0",
+            "6c789763946366044590ec579132f695",
+            "7f5587674aaca4de362e830d4d4aa88d",
+            "fe46c9c6aefc98c290b6f561f378bdb5"
+          ],
+          "music": {
+            "id": "7717716582369233666",
+            "title": "original sound",
+            "authorName": "Codex.Aeternum",
+            "original": true,
+            "duration": 25,
+            "playUrl_present": true,
+            "playUrl_host": "v16m.tiktokcdn-us.com",
+            "playUrl_bucket": "tos-no1a-v-2370-no",
+            "signed_url_note": "Signed TikTok CDN playUrl omitted per OPSEC policy."
+          },
+          "raw_file": "codex.aeternum_video_7717716558797098262.html",
+          "raw_bytes": 413780,
+          "raw_sha256": "b4fc4716af1041ccd118577a9ad728ca04a042a26791d0bd19064efac07a6016"
+        },
+        {
+          "id": "7717695125400325398",
+          "url": "https://www.tiktok.com/@codex.aeternum/video/7717695125400325398",
+          "author_uniqueId": "codex.aeternum",
+          "author_uid": "7713293957245273090",
+          "createTime": 1796915928,
+          "createTime_utc": "2026-12-10T15:18:48Z",
+          "desc": "Accept or regret.",
+          "duration": 24,
+          "width": 576,
+          "height": 1024,
+          "ratio": "540p",
+          "codecType": "h264",
+          "statsV2": {
+            "diggCount": "49",
+            "shareCount": "1",
+            "commentCount": "8",
+            "playCount": "1109",
+            "collectCount": "7",
+            "repostCount": "0"
+          },
+          "video_url_keys": [
+            "v24044gl0000dcdc5j7og65rf2lr61p0_bytevc1_1080p_697649",
+            "v24044gl0000dcdc5j7og65rf2lr61p0_bytevc1_540p_380175",
+            "v24044gl0000dcdc5j7og65rf2lr61p0_bytevc1_720p_464519",
+            "v24044gl0000dcdc5j7og65rf2lr61p0_h264_540p_891601"
+          ],
+          "video_file_hashes": [
+            "731cd02334f413deaa94cbb5ee3a1d4c",
+            "7552d8e48708cb7205b82b30fe9f444c",
+            "828d2aa54150516f5c799f70a43feb26",
+            "f1f8041bb48257b515d6ddc71c7a2a2e"
+          ],
+          "music": {
+            "id": "7717695135869569814",
+            "title": "original sound",
+            "authorName": "Codex.Aeternum",
+            "original": true,
+            "duration": 24,
+            "playUrl_present": true,
+            "playUrl_host": "v16m.tiktokcdn-us.com",
+            "playUrl_bucket": "tos-no1a-v-2370-no",
+            "signed_url_note": "Signed TikTok CDN playUrl omitted per OPSEC policy."
+          },
+          "raw_file": "codex.aeternum_video_7717695125400325398.html",
+          "raw_bytes": 410421,
+          "raw_sha256": "4dd62acc2cf45d83fd21e711eef59d09c41f3ace457faefbafa8285d59eeddd4"
+        }
+      ],
+      "raw_captures": {
+        "profile_html": {
+          "file": "codex.aeternum_profile.html",
+          "bytes": 383846,
+          "sha256": "2331e8f7048b9c161895947c9fb6131a9b26951a4dad56628f6cb3e8efcf2a1f"
+        },
+        "story_json": {
+          "file": "codex.aeternum_story.json",
+          "bytes": 333,
+          "sha256": "5ef029821a2edee432cb36938094a3c9473e770e9512b91ef3423441a39b0e92"
+        },
+        "reposts_json": {
+          "file": "codex.aeternum_reposts.json",
+          "bytes": 286615,
+          "sha256": "df5aaaa28f2423a25b882d4b5bfb5088be4148c40edd36d7fc2f7caba5f30bce"
+        },
+        "flat_jsonl": {
+          "file": "codex.aeternum_flat.jsonl",
+          "bytes": 121744,
+          "sha256": "c6760c44b70ef68bb21092bfef0f68ceafa9f6a3c798cdbf4fb31116cada293c"
+        }
+      }
+    }
+  },
+  "anonymized_comment_scan_dec10_to_dec11": {
+    "scanned_utc": "2026-12-11T11:40:52Z",
+    "privacy_note": "Strictly aggregate counts and anonymized text excerpts; zero commenter handles, nicknames, UIDs, secUids, or CIDs saved. Unofficial fan Discord invite codes redacted as discord.gg/[REDACTED].",
+    "videos_scanned": 12,
+    "total_comments_scanned": 218,
+    "official_account_replies": 0,
+    "per_video_counts": [
+      {
+        "handle": "core.aeternum",
+        "vid": "7717770120763936013",
+        "expected": 21,
+        "fetched": 16,
+        "hits": 6
+      },
+      {
+        "handle": "arcana.aeternum",
+        "vid": "7717842983248317709",
+        "expected": 39,
+        "fetched": 33,
+        "hits": 0
+      },
+      {
+        "handle": "arcana.aeternum",
+        "vid": "7717737895280381215",
+        "expected": 25,
+        "fetched": 22,
+        "hits": 4
+      },
+      {
+        "handle": "arcana.aeternum",
+        "vid": "7717711653034380575",
+        "expected": 13,
+        "fetched": 11,
+        "hits": 0
+      },
+      {
+        "handle": "initium.aeternum",
+        "vid": "7717995864500882727",
+        "expected": 16,
+        "fetched": 14,
+        "hits": 1
+      },
+      {
+        "handle": "initium.aeternum",
+        "vid": "7717801293774851367",
+        "expected": 10,
+        "fetched": 10,
+        "hits": 1
+      },
+      {
+        "handle": "initium.aeternum",
+        "vid": "7717778322016587041",
+        "expected": 153,
+        "fetched": 47,
+        "hits": 2
+      },
+      {
+        "handle": "initium.aeternum",
+        "vid": "7717737922375535911",
+        "expected": 7,
+        "fetched": 6,
+        "hits": 0
+      },
+      {
+        "handle": "initium.aeternum",
+        "vid": "7717695669976272161",
+        "expected": 324,
+        "fetched": 42,
+        "hits": 4
+      },
+      {
+        "handle": "codex.aeternum",
+        "vid": "7717755711899421974",
+        "expected": 6,
+        "fetched": 5,
+        "hits": 1
+      },
+      {
+        "handle": "codex.aeternum",
+        "vid": "7717716558797098262",
+        "expected": 8,
+        "fetched": 8,
+        "hits": 0
+      },
+      {
+        "handle": "codex.aeternum",
+        "vid": "7717695125400325398",
+        "expected": 8,
+        "fetched": 4,
+        "hits": 0
+      }
+    ],
+    "core_transmission_001_comments_anonymized": [
+      {
+        "comment_utc": "2026-12-11T10:34:15Z",
+        "digg_count": 0,
+        "reply_comment_total": 0,
+        "is_official_author": false,
+        "text_sanitized": "okay, found you. You're the ones sending out the red envilopes right? What do we do now?"
+      },
+      {
+        "comment_utc": "2026-12-10T22:27:43Z",
+        "digg_count": 1,
+        "reply_comment_total": 1,
+        "is_official_author": false,
+        "text_sanitized": "so body turn those glowing red dots into morse code I think they mean something when they say \"those who see them find us\""
+      },
+      {
+        "comment_utc": "2026-12-10T20:27:01Z",
+        "digg_count": 14,
+        "reply_comment_total": 0,
+        "is_official_author": false,
+        "text_sanitized": "So,…abandon our authorities for your authority?"
+      },
+      {
+        "comment_utc": "2026-12-11T04:32:53Z",
+        "digg_count": 1,
+        "reply_comment_total": 0,
+        "is_official_author": false,
+        "text_sanitized": "CODENAME AZREAL. THE LIGHT BRINGER SHALL BRING THR SPARK"
+      },
+      {
+        "comment_utc": "2026-12-10T21:19:46Z",
+        "digg_count": 2,
+        "reply_comment_total": 0,
+        "is_official_author": false,
+        "text_sanitized": "The light bringer shall bring the spark"
+      },
+      {
+        "comment_utc": "2026-12-11T00:48:34Z",
+        "digg_count": 1,
+        "reply_comment_total": 0,
+        "is_official_author": false,
+        "text_sanitized": "It gave me chills"
+      },
+      {
+        "comment_utc": "2026-12-10T20:48:43Z",
+        "digg_count": 1,
+        "reply_comment_total": 0,
+        "is_official_author": false,
+        "text_sanitized": "how am i subscribed"
+      },
+      {
+        "comment_utc": "2026-12-10T20:16:38Z",
+        "digg_count": 0,
+        "reply_comment_total": 0,
+        "is_official_author": false,
+        "text_sanitized": "Woah I’m first to this shit"
+      },
+      {
+        "comment_utc": "2026-12-11T01:29:00Z",
+        "digg_count": 0,
+        "reply_comment_total": 0,
+        "is_official_author": false,
+        "text_sanitized": "I will do what I must"
+      },
+      {
+        "comment_utc": "2026-12-10T20:42:16Z",
+        "digg_count": 0,
+        "reply_comment_total": 0,
+        "is_official_author": false,
+        "text_sanitized": "hello, there."
+      },
+      {
+        "comment_utc": "2026-12-10T20:15:24Z",
+        "digg_count": 0,
+        "reply_comment_total": 0,
+        "is_official_author": false,
+        "text_sanitized": "highkey poetic"
+      },
+      {
+        "comment_utc": "2026-12-10T20:18:11Z",
+        "digg_count": 6,
+        "reply_comment_total": 3,
+        "is_official_author": false,
+        "text_sanitized": "There is a fan based discord for everyone to join. We discuss findings and help eachother out. Join here at\ndiscord.gg/[REDACTED]"
+      },
+      {
+        "comment_utc": "2026-12-10T20:17:47Z",
+        "digg_count": 0,
+        "reply_comment_total": 1,
+        "is_official_author": false,
+        "text_sanitized": "What happened to no transmission on the 10th?"
+      },
+      {
+        "comment_utc": "2026-12-10T21:51:49Z",
+        "digg_count": 0,
+        "reply_comment_total": 0,
+        "is_official_author": false,
+        "text_sanitized": "how do I cut my strings??"
+      },
+      {
+        "comment_utc": "2026-12-10T21:27:20Z",
+        "digg_count": 0,
+        "reply_comment_total": 0,
+        "is_official_author": false,
+        "text_sanitized": "Quite an accent. Interesting."
+      },
+      {
+        "comment_utc": "2026-12-10T20:16:50Z",
+        "digg_count": 0,
+        "reply_comment_total": 0,
+        "is_official_author": false,
+        "text_sanitized": "👍👍👍"
+      }
+    ],
+    "other_notable_anonymized_excerpts": [
+      {
+        "handle": "initium.aeternum",
+        "vid": "7717778322016587041",
+        "comment_utc": "2026-12-11T09:11:14Z",
+        "digg_count": 0,
+        "is_official_author": false,
+        "matched_keywords": [
+          "telegram"
+        ],
+        "text_sanitized": "I don't like using telegram tho"
+      },
+      {
+        "handle": "initium.aeternum",
+        "vid": "7717695669976272161",
+        "comment_utc": "2026-12-10T22:00:22Z",
+        "digg_count": 5,
+        "is_official_author": false,
+        "matched_keywords": [
+          "code"
+        ],
+        "text_sanitized": "u still haven't told me the dress code"
+      },
+      {
+        "handle": "initium.aeternum",
+        "vid": "7717695669976272161",
+        "comment_utc": "2026-12-11T09:45:04Z",
+        "digg_count": 0,
+        "is_official_author": false,
+        "matched_keywords": [
+          "mask"
+        ],
+        "text_sanitized": "sooo, are we going with suits or the classic cloak and mask"
+      },
+      {
+        "handle": "codex.aeternum",
+        "vid": "7717755711899421974",
+        "comment_utc": "2026-12-10T19:33:19Z",
+        "digg_count": 1,
+        "is_official_author": false,
+        "matched_keywords": [
+          "transmission"
+        ],
+        "text_sanitized": "It’s an audio file transmission i believe. We need to put it in a pictograph"
+      }
+    ],
+    "highlights": [
+      "Zero official-account/creator replies across all 218 scanned comments (12 Dec 10–11 uploads).",
+      "Independent public Morse decodes appeared on @core.aeternum/video/7717770120763936013 at 2026-12-10T21:19:46Z (+1h 09m 48s: 'The light bringer shall bring the spark') and 2026-12-11T04:32:53Z ('CODENAME AZREAL. THE LIGHT BRINGER SHALL BRING THR SPARK'), plus a 22:27:43Z comment explicitly flagging the glowing red dots as Morse code.",
+      "Commenters on 7717770120763936013 also asked 'how am i subscribed' (consistent with repurposed pre-existing @core.aeternum follower base) and 'What happened to no transmission on the 10th?' (reacting to Post 3's disavowal of a Dec 10 initiation).",
+      "An unofficial fan Discord invite link was posted at 2026-12-10T20:18:11Z (invite code redacted; server not joined)."
+    ]
+  }
+}

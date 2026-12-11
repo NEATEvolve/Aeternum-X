@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify Base64 transmissions and OCR discrepancies for Arcana Aeternum."""
+"""Verify Base64 transmissions, OCR discrepancies, and optical Morse for Arcana Aeternum."""
 
 from __future__ import annotations
 
@@ -88,6 +88,63 @@ TRANSMISSIONS = [
                 "Status: TRANSMISSION COMPLETE",
             ),
         ],
+    ),
+]
+
+# ITU-R M.1677-1 International Morse Code (A-Z, 0-9) for REPRESENTATIVE TRANSMISSION•001
+CHAR_TO_MORSE: dict[str, str] = {
+    "A": ".-",
+    "B": "-...",
+    "C": "-.-.",
+    "D": "-..",
+    "E": ".",
+    "F": "..-.",
+    "G": "--.",
+    "H": "....",
+    "I": "..",
+    "J": ".---",
+    "K": "-.-",
+    "L": ".-..",
+    "M": "--",
+    "N": "-.",
+    "O": "---",
+    "P": ".--.",
+    "Q": "--.-",
+    "R": ".-.",
+    "S": "...",
+    "T": "-",
+    "U": "..-",
+    "V": "...-",
+    "W": ".--",
+    "X": "-..-",
+    "Y": "-.--",
+    "Z": "--..",
+    "0": "-----",
+    "1": ".----",
+    "2": "..---",
+    "3": "...--",
+    "4": "....-",
+    "5": ".....",
+    "6": "-....",
+    "7": "--...",
+    "8": "---..",
+    "9": "----.",
+}
+MORSE_TO_CHAR: dict[str, str] = {code: ch for ch, code in CHAR_TO_MORSE.items()}
+
+T001_MORSE_CHANNELS = [
+    (
+        "Channel 1 (Bottom-Left Red LED, 2.067-28.633 s)",
+        "- .... . / .-.. .. --. .... - / -... .-. .. -. --. . .-. / "
+        "... .... .- .-.. .-.. / -... .-. .. -. --. / - .... . / ... .--. .- .-. -.-",
+        "THE LIGHT BRINGER SHALL BRING THE SPARK",
+        1,
+    ),
+    (
+        "Channel 2 (Top-Right Red LED, 2.067-24.733 s, x2 repeat)",
+        "-.-. --- -.. . -. .- -- . / .- --.. .-. .- . .-..",
+        "CODENAME AZRAEL",
+        2,
     ),
 ]
 
@@ -404,6 +461,72 @@ def verify_transmissions() -> bool:
     return ok
 
 
+def decode_morse(morse_seq: str) -> str:
+    """Decode ITU-R M.1677-1 Morse with spaces between letters and ' / ' between words."""
+    words: list[str] = []
+    for raw_word in morse_seq.split(" / "):
+        letters = []
+        for symbol in raw_word.split():
+            if symbol not in MORSE_TO_CHAR:
+                raise ValueError(f"Unknown Morse symbol: {symbol!r}")
+            letters.append(MORSE_TO_CHAR[symbol])
+        words.append("".join(letters))
+    return " ".join(words)
+
+
+def encode_morse(text: str) -> str:
+    """Encode uppercase ASCII alphanumeric text to ITU-R M.1677-1 Morse."""
+    words: list[str] = []
+    for word in text.split(" "):
+        symbols = []
+        for ch in word:
+            if ch not in CHAR_TO_MORSE:
+                raise ValueError(f"Unsupported Morse character: {ch!r}")
+            symbols.append(CHAR_TO_MORSE[ch])
+        words.append(" ".join(symbols))
+    return " / ".join(words)
+
+
+def verify_transmission_001_morse() -> bool:
+    ok = True
+    print("=== REPRESENTATIVE TRANSMISSION 001 OPTICAL MORSE CHANNELS ===")
+    for label, morse_seq, expected, passes in T001_MORSE_CHANNELS:
+        decoded = decode_morse(morse_seq)
+        reencoded = encode_morse(decoded)
+        roundtrip = reencoded == morse_seq
+        matched = decoded == expected
+        dots = morse_seq.count(".")
+        dashes = morse_seq.count("-")
+        sha256_hex = hashlib.sha256(decoded.encode("utf-8")).hexdigest()
+
+        full_morse = " / ".join([morse_seq] * passes)
+        full_decoded = decode_morse(full_morse)
+        full_expected = " ".join([expected] * passes)
+        full_roundtrip = encode_morse(full_decoded) == full_morse
+        full_matched = full_decoded == full_expected
+
+        if not (roundtrip and matched and full_roundtrip and full_matched):
+            ok = False
+
+        print(f"\n[{label}]")
+        print(
+            f"  pass_decode: len={len(decoded)} dots={dots} dashes={dashes} "
+            f"roundtrip={roundtrip} match={matched}"
+        )
+        print(f"    morse : {morse_seq}")
+        print(f"    text  : {decoded}")
+        print(f"    sha256: {sha256_hex}")
+        if passes > 1:
+            print(
+                f"  full_x{passes}    : total_dots={dots * passes} "
+                f"total_dashes={dashes * passes} "
+                f"roundtrip={full_roundtrip} match={full_matched}"
+            )
+            print(f"    text  : {full_decoded}")
+    print()
+    return ok
+
+
 def inspect_header_tags() -> None:
     print("=== HEADER TAG HEX INSPECTION ===")
     prefix = 0x7A
@@ -419,8 +542,9 @@ def main() -> int:
     ok_7a15 = audit_7a15_ambiguity()
     ok_7a16 = audit_7a16_ambiguity()
     ok_all = verify_transmissions()
+    ok_t001 = verify_transmission_001_morse()
     inspect_header_tags()
-    return 0 if (ok_7a15 and ok_7a16 and ok_all) else 1
+    return 0 if (ok_7a15 and ok_7a16 and ok_all and ok_t001) else 1
 
 
 if __name__ == "__main__":

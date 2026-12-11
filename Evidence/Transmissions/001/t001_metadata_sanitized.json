@@ -1,0 +1,1594 @@
+{
+  "schema_version": "1.0",
+  "evidence_drop": "Evidence/Transmissions/001",
+  "classification": "VERIFIED",
+  "capture_utc": "2026-12-11T11:38:00Z",
+  "tiktok_post": {
+    "url": "https://www.tiktok.com/@core.aeternum/video/7717770120763936013",
+    "video_id": "7717770120763936013",
+    "snowflake_unix": 1796933384,
+    "snowflake_utc": "2026-12-10T20:09:44Z",
+    "create_time_unix": 1796933398,
+    "create_time_utc": "2026-12-10T20:09:58Z",
+    "snowflake_to_create_delta_s": 14,
+    "caption_exact": "REPRESENTATIVE TRANSMISSION•001",
+    "hashtags": [],
+    "author": {
+      "unique_id": "core.aeternum",
+      "nickname": "Core.Aeternum",
+      "uid": "7704291364914086926",
+      "verified": false,
+      "signature": "The page is officially owned by the Aeternum now.",
+      "stats_video_detail_capture": {
+        "follower_count": 32600,
+        "following_count": 3,
+        "heart_count": 63200,
+        "video_count": 1,
+        "digg_count": 22,
+        "friend_count_reported": 0
+      }
+    },
+    "video_stats_at_capture": {
+      "rehydration_utc": "2026-12-11T11:38:37Z",
+      "play_count": 3021,
+      "digg_count": 285,
+      "comment_count": 21,
+      "share_count": 29,
+      "collect_count": 51,
+      "repost_count": 0,
+      "yt_dlp_view_count": 3027
+    },
+    "music": {
+      "id": "7717770136933600031",
+      "snowflake_unix": 1796933388,
+      "snowflake_utc": "2026-12-10T20:09:48Z",
+      "delta_before_create_time_s": 10,
+      "title": "original sound",
+      "author_name": "Core.Aeternum",
+      "original": true,
+      "duration_s": 32
+    },
+    "watermark_handle_verified": "@core.aeternum",
+    "typosquat_clarification": "Initial handle spelling '@core.aeternlum' was a typo for '@core.aeternum'; both visible download-tier watermarks and live platform metadata confirm '@core.aeternum'."
+  },
+  "container_and_stream_audit": {
+    "shared_mp4_udta_meta": {
+      "major_brand": "isom",
+      "minor_version": 512,
+      "aigc_info": "{\"aigc_label_type\":0}",
+      "comment": "vid:v12044gd0000dcdga8vog65l04ftpilg",
+      "vid_md5": "6a9bd1cea07b54d3f5e1ec03aa5d032d",
+      "encoder": "Lavf58.76.100",
+      "creation_time_utc": null,
+      "trak_count": 2,
+      "decoded_video_frames": 983,
+      "fps": 30.0,
+      "video_duration_s": 32.767,
+      "decoded_audio_samples_44100hz": 1435772,
+      "audio_duration_s": 32.557188,
+      "trailing_bytes": 0
+    },
+    "local_m4v_matches_live_download_byte_for_byte": true,
+    "tiers": [
+      {
+        "tier": "download",
+        "local_path": "ignored/Transmission-001.m4v",
+        "live_copy_path": "ignored/2026-12-11_transmission_001/7717770120763936013_download.mp4",
+        "watermarked": true,
+        "watermark_handle": "@core.aeternum",
+        "bytes": 3584092,
+        "sha256": "ee45c07940f34188bc0c1e52bf7848bf82eea972c548fd674d4115f3a528a364",
+        "md5": "45bc4150b413946d7d1a6ed42fb7e6f4",
+        "top_level_boxes": [
+          [
+            "ftyp",
+            32
+          ],
+          [
+            "moov",
+            28204
+          ],
+          [
+            "free",
+            8
+          ],
+          [
+            "mdat",
+            3555848
+          ]
+        ],
+        "video": {
+          "codec": "avc1",
+          "profile": "High",
+          "width": 1024,
+          "height": 576,
+          "fps": 30.0,
+          "bitrate_kbps": 836
+        },
+        "audio": {
+          "codec": "HE-AACv2",
+          "sample_rate_hz": 44100,
+          "channels": 2,
+          "esds_avg_bitrate_bps": 32046,
+          "esds_asc_hex": "eb8a0800"
+        },
+        "elst_audio_media_time_samples": 7106,
+        "elst_video_media_time": 1024
+      },
+      {
+        "tier": "h264_720p_895003",
+        "live_copy_path": "ignored/2026-12-11_transmission_001/7717770120763936013_h264_720p.mp4",
+        "watermarked": false,
+        "bytes": 3665821,
+        "sha256": "c4b752ce2c5e900a7f2425fa1ce5b8a2adf163ad29f4eb36e9fc6ca1fd9e1804",
+        "md5": "7c4d797bf10acadd9ad1beb33f2bee7c",
+        "top_level_boxes": [
+          [
+            "ftyp",
+            32
+          ],
+          [
+            "moov",
+            28111
+          ],
+          [
+            "free",
+            8
+          ],
+          [
+            "mdat",
+            3637670
+          ]
+        ],
+        "video": {
+          "codec": "avc1",
+          "profile": "High",
+          "width": 1280,
+          "height": 720,
+          "fps": 30.0,
+          "bitrate_kbps": 823
+        },
+        "audio": {
+          "codec": "HE-AACv2",
+          "sample_rate_hz": 44100,
+          "channels": 2,
+          "esds_avg_bitrate_bps": 64005,
+          "esds_asc_hex": "eb8a0800"
+        },
+        "elst_audio_media_time_samples": 7106,
+        "elst_video_media_time": 1024
+      },
+      {
+        "tier": "bytevc1_1080p_1807349",
+        "live_copy_path": "ignored/2026-12-11_transmission_001/7717770120763936013_bytevc1_1080p.mp4",
+        "watermarked": false,
+        "bytes": 7402677,
+        "sha256": "9636f76608c5d6cd28ff2780b7233d79269a1463722f760838530522470774c3",
+        "md5": "7dd1300b6999a14e8a8c6f8b17a68a40",
+        "top_level_boxes": [
+          [
+            "ftyp",
+            28
+          ],
+          [
+            "moov",
+            28729
+          ],
+          [
+            "free",
+            8
+          ],
+          [
+            "mdat",
+            7373912
+          ]
+        ],
+        "video": {
+          "codec": "hvc1",
+          "profile": "Main",
+          "width": 1920,
+          "height": 1080,
+          "fps": 30.0,
+          "bitrate_kbps": 1752
+        },
+        "audio": {
+          "codec": "HE-AACv2",
+          "sample_rate_hz": 44100,
+          "channels": 2,
+          "esds_avg_bitrate_bps": 48023,
+          "esds_asc_hex": "eb8a0800"
+        },
+        "elst_audio_media_time_samples": 7106,
+        "elst_video_media_time": 2048
+      },
+      {
+        "tier": "music_playUrl_128k_mp3",
+        "live_copy_path": "ignored/2026-12-11_transmission_001/7717770120763936013_music.mp3",
+        "bytes": 524685,
+        "sha256": "0bb527281df6eb9f792ed21e50ce8574847bbffcf7b1b39ea959a2b016546ca4",
+        "md5": "b296f7190467becfd561be3a23db2e23",
+        "id3v2_version": "2.4.0",
+        "id3v2_header_bytes": 555,
+        "audio_byte_offset": 565,
+        "has_id3v1": false,
+        "audio": {
+          "codec": "MP3",
+          "sample_rate_hz": 44100,
+          "channels": 2,
+          "bitrate_kbps": 128,
+          "decoded_samples": 1444608,
+          "duration_s": 32.757551
+        },
+        "id3_tags": {
+          "major_brand": "qt  ",
+          "minor_version": "512",
+          "compatible_brands": "qt  ",
+          "Hw": "1",
+          "bitrate": "6912000",
+          "mdat_pos": "28",
+          "moov_pos": "65914817",
+          "maxrate": "0",
+          "source": "2",
+          "te_is_reencode": "1",
+          "writerType": "-1",
+          "com.apple.quicktime.copyright": "300d9ed7582535b85b9018b602949676",
+          "com.apple.quicktime.software": "{\"publicMode\":\"1\",\"TEEditor\":\"2\",\"isFastImport\":\"0\",\"alpha_split_type\":\"0\",\"transType\":\"2\",\"te_is_reencode\":\"1\",\"source\":\"2\"}",
+          "TSSE": "Lavf58.28.101"
+        },
+        "elst_plus_lame_alignment": {
+          "measured_lag_samples_vs_1080p": 8212,
+          "measured_lag_s": 0.186213,
+          "pearson_r_vs_1080p_2_10s": 0.999075,
+          "pearson_r_vs_download_2_10s": 0.998377,
+          "theoretical_elst_plus_lame_samples": 8211
+        }
+      }
+    ]
+  },
+  "scene_and_visual_audit": {
+    "footage_origin": "Original landscape live-action filming (zero borrowed third-party viral clips, zero black-envelope outro, zero invitation date card).",
+    "persona_description": "Real human figure in a dimly lit interior room with an open dark doorway behind their right shoulder, wearing a reflective gold front-face mask (no vertical forehead seam; natural hair, ears, and neck/jawline visible), black suit jacket, white collared shirt, and black tie. Visually distinct from the earlier @arcana.aeternum seated gold-helmet red-tie overlay.",
+    "timeline_segments": [
+      {
+        "frames": [
+          0,
+          26
+        ],
+        "time_s": [
+          0.0,
+          0.867
+        ],
+        "description": "Full-screen cyan/blue analog TV static snow (24 fps cadence in 30 fps container)."
+      },
+      {
+        "frames": [
+          27,
+          37
+        ],
+        "time_s": [
+          0.9,
+          1.233
+        ],
+        "description": "VHS horizontal scanline and glitch materialization into the dark room."
+      },
+      {
+        "frames": [
+          38,
+          950
+        ],
+        "time_s": [
+          1.267,
+          31.667
+        ],
+        "description": "Continuous single-shot monologue by the gold-masked speaker with 14 chromatic-glitch monospace subtitle cards and dual corner red-LED optical Morse transmissions."
+      },
+      {
+        "frames": [
+          951,
+          982
+        ],
+        "time_s": [
+          31.7,
+          32.733
+        ],
+        "description": "Hard cut back to full-screen analog TV static snow (with static-asset lens-flare spot at 1080p 1735,38)."
+      }
+    ],
+    "live_action_motion_1080p_f45_945": {
+      "frames_analyzed": 901,
+      "zero_motion_frames": 0,
+      "face_roi_mad_min": 0.557,
+      "face_roi_mad_median": 2.888,
+      "face_roi_mad_max": 11.063,
+      "mask_specular_centroid_x_span_px": 15.63,
+      "mask_specular_centroid_y_span_px": 67.14
+    },
+    "negative_checks": {
+      "qr_codes_decoded_raw_and_inverted": 0,
+      "base64_or_transmission_header_overlay": false,
+      "envelope_or_jan1_invitation_card": false,
+      "urls_domains_telegram_handles_wallets_in_video": [],
+      "top_left_corner_max_rg_1080p": 1,
+      "bottom_right_corner_max_rg_1080p": 2,
+      "dark_margin_max_luma_1080p_mean": {
+        "top_strip_y0_120": 28.94,
+        "bottom_strip_y1025_1080": 20.66,
+        "left_wall_x0_350": 20.35,
+        "right_wall_x1550_1920": 21.82
+      }
+    }
+  },
+  "dual_optical_morse_decode": {
+    "verification_stream": "1920x1080 watermark-free bytevc1_1080p (cross-checked identically on 1024x576 ignored/Transmission-001.m4v)",
+    "channels": [
+      {
+        "channel_name": "bottom_left_red_led",
+        "roi_1080p_xy": [
+          56,
+          1020
+        ],
+        "roi_576p_xy": [
+          30,
+          544
+        ],
+        "active_frames": [
+          62,
+          859
+        ],
+        "active_time_s": [
+          2.067,
+          28.633
+        ],
+        "rg_threshold": 50.0,
+        "off_max_rg": 22.39,
+        "on_min_rg": 123.03,
+        "bimodal_margin_rg": 100.64,
+        "unit_timing_30fps": {
+          "dot_count": 64,
+          "dot_frames_range": [
+            1,
+            4
+          ],
+          "dot_mean_frames": 2.67,
+          "dot_mean_ms": 89.1,
+          "dash_count": 26,
+          "dash_frames_range": [
+            7,
+            9
+          ],
+          "dash_mean_frames": 7.54,
+          "dash_mean_ms": 251.3,
+          "ambiguous_5_or_6_frame_pulses": 0,
+          "intra_gap_frames_range": [
+            1,
+            4
+          ],
+          "letter_gap_frames_range": [
+            7,
+            8
+          ],
+          "word_gap_frames": [
+            16,
+            18,
+            18,
+            18,
+            17,
+            17
+          ],
+          "dash_to_dot_ratio": 2.82
+        },
+        "morse_sequence": "- .... . / .-.. .. --. .... - / -... .-. .. -. --. . .-. / ... .... .- .-.. .-.. / -... .-. .. -. --. / - .... . / ... .--. .- .-. -.-",
+        "decoded_plaintext": "THE LIGHT BRINGER SHALL BRING THE SPARK",
+        "character_spans": [
+          {
+            "frame_start": 62,
+            "frame_end": 70,
+            "t_start_s": 2.067,
+            "t_end_s": 2.333,
+            "morse": "-",
+            "char": "T"
+          },
+          {
+            "frame_start": 78,
+            "frame_end": 95,
+            "t_start_s": 2.6,
+            "t_end_s": 3.167,
+            "morse": "....",
+            "char": "H"
+          },
+          {
+            "frame_start": 103,
+            "frame_end": 105,
+            "t_start_s": 3.433,
+            "t_end_s": 3.5,
+            "morse": ".",
+            "char": "E"
+          },
+          {
+            "frame_start": 106,
+            "frame_end": 121,
+            "t_start_s": 3.533,
+            "t_end_s": 4.033,
+            "morse": "/",
+            "char": " ",
+            "gap_frames": 16
+          },
+          {
+            "frame_start": 122,
+            "frame_end": 144,
+            "t_start_s": 4.067,
+            "t_end_s": 4.8,
+            "morse": ".-..",
+            "char": "L"
+          },
+          {
+            "frame_start": 152,
+            "frame_end": 160,
+            "t_start_s": 5.067,
+            "t_end_s": 5.333,
+            "morse": "..",
+            "char": "I"
+          },
+          {
+            "frame_start": 168,
+            "frame_end": 190,
+            "t_start_s": 5.6,
+            "t_end_s": 6.333,
+            "morse": "--.",
+            "char": "G"
+          },
+          {
+            "frame_start": 198,
+            "frame_end": 215,
+            "t_start_s": 6.6,
+            "t_end_s": 7.167,
+            "morse": "....",
+            "char": "H"
+          },
+          {
+            "frame_start": 223,
+            "frame_end": 229,
+            "t_start_s": 7.433,
+            "t_end_s": 7.633,
+            "morse": "-",
+            "char": "T"
+          },
+          {
+            "frame_start": 230,
+            "frame_end": 247,
+            "t_start_s": 7.667,
+            "t_end_s": 8.233,
+            "morse": "/",
+            "char": " ",
+            "gap_frames": 18
+          },
+          {
+            "frame_start": 248,
+            "frame_end": 270,
+            "t_start_s": 8.267,
+            "t_end_s": 9.0,
+            "morse": "-...",
+            "char": "B"
+          },
+          {
+            "frame_start": 278,
+            "frame_end": 294,
+            "t_start_s": 9.267,
+            "t_end_s": 9.8,
+            "morse": ".-.",
+            "char": "R"
+          },
+          {
+            "frame_start": 302,
+            "frame_end": 310,
+            "t_start_s": 10.067,
+            "t_end_s": 10.333,
+            "morse": "..",
+            "char": "I"
+          },
+          {
+            "frame_start": 318,
+            "frame_end": 330,
+            "t_start_s": 10.6,
+            "t_end_s": 11.0,
+            "morse": "-.",
+            "char": "N"
+          },
+          {
+            "frame_start": 338,
+            "frame_end": 360,
+            "t_start_s": 11.267,
+            "t_end_s": 12.0,
+            "morse": "--.",
+            "char": "G"
+          },
+          {
+            "frame_start": 368,
+            "frame_end": 370,
+            "t_start_s": 12.267,
+            "t_end_s": 12.333,
+            "morse": ".",
+            "char": "E"
+          },
+          {
+            "frame_start": 378,
+            "frame_end": 395,
+            "t_start_s": 12.6,
+            "t_end_s": 13.167,
+            "morse": ".-.",
+            "char": "R"
+          },
+          {
+            "frame_start": 396,
+            "frame_end": 413,
+            "t_start_s": 13.2,
+            "t_end_s": 13.767,
+            "morse": "/",
+            "char": " ",
+            "gap_frames": 18
+          },
+          {
+            "frame_start": 414,
+            "frame_end": 425,
+            "t_start_s": 13.8,
+            "t_end_s": 14.167,
+            "morse": "...",
+            "char": "S"
+          },
+          {
+            "frame_start": 433,
+            "frame_end": 450,
+            "t_start_s": 14.433,
+            "t_end_s": 15.0,
+            "morse": "....",
+            "char": "H"
+          },
+          {
+            "frame_start": 458,
+            "frame_end": 469,
+            "t_start_s": 15.267,
+            "t_end_s": 15.633,
+            "morse": ".-",
+            "char": "A"
+          },
+          {
+            "frame_start": 478,
+            "frame_end": 499,
+            "t_start_s": 15.933,
+            "t_end_s": 16.633,
+            "morse": ".-..",
+            "char": "L"
+          },
+          {
+            "frame_start": 508,
+            "frame_end": 529,
+            "t_start_s": 16.933,
+            "t_end_s": 17.633,
+            "morse": ".-..",
+            "char": "L"
+          },
+          {
+            "frame_start": 530,
+            "frame_end": 547,
+            "t_start_s": 17.667,
+            "t_end_s": 18.233,
+            "morse": "/",
+            "char": " ",
+            "gap_frames": 18
+          },
+          {
+            "frame_start": 548,
+            "frame_end": 570,
+            "t_start_s": 18.267,
+            "t_end_s": 19.0,
+            "morse": "-...",
+            "char": "B"
+          },
+          {
+            "frame_start": 578,
+            "frame_end": 594,
+            "t_start_s": 19.267,
+            "t_end_s": 19.8,
+            "morse": ".-.",
+            "char": "R"
+          },
+          {
+            "frame_start": 602,
+            "frame_end": 610,
+            "t_start_s": 20.067,
+            "t_end_s": 20.333,
+            "morse": "..",
+            "char": "I"
+          },
+          {
+            "frame_start": 618,
+            "frame_end": 630,
+            "t_start_s": 20.6,
+            "t_end_s": 21.0,
+            "morse": "-.",
+            "char": "N"
+          },
+          {
+            "frame_start": 638,
+            "frame_end": 660,
+            "t_start_s": 21.267,
+            "t_end_s": 22.0,
+            "morse": "--.",
+            "char": "G"
+          },
+          {
+            "frame_start": 661,
+            "frame_end": 677,
+            "t_start_s": 22.033,
+            "t_end_s": 22.567,
+            "morse": "/",
+            "char": " ",
+            "gap_frames": 17
+          },
+          {
+            "frame_start": 678,
+            "frame_end": 684,
+            "t_start_s": 22.6,
+            "t_end_s": 22.8,
+            "morse": "-",
+            "char": "T"
+          },
+          {
+            "frame_start": 692,
+            "frame_end": 709,
+            "t_start_s": 23.067,
+            "t_end_s": 23.633,
+            "morse": "....",
+            "char": "H"
+          },
+          {
+            "frame_start": 718,
+            "frame_end": 720,
+            "t_start_s": 23.933,
+            "t_end_s": 24.0,
+            "morse": ".",
+            "char": "E"
+          },
+          {
+            "frame_start": 721,
+            "frame_end": 737,
+            "t_start_s": 24.033,
+            "t_end_s": 24.567,
+            "morse": "/",
+            "char": " ",
+            "gap_frames": 17
+          },
+          {
+            "frame_start": 738,
+            "frame_end": 750,
+            "t_start_s": 24.6,
+            "t_end_s": 25.0,
+            "morse": "...",
+            "char": "S"
+          },
+          {
+            "frame_start": 758,
+            "frame_end": 785,
+            "t_start_s": 25.267,
+            "t_end_s": 26.167,
+            "morse": ".--.",
+            "char": "P"
+          },
+          {
+            "frame_start": 793,
+            "frame_end": 804,
+            "t_start_s": 26.433,
+            "t_end_s": 26.8,
+            "morse": ".-",
+            "char": "A"
+          },
+          {
+            "frame_start": 812,
+            "frame_end": 829,
+            "t_start_s": 27.067,
+            "t_end_s": 27.633,
+            "morse": ".-.",
+            "char": "R"
+          },
+          {
+            "frame_start": 838,
+            "frame_end": 859,
+            "t_start_s": 27.933,
+            "t_end_s": 28.633,
+            "morse": "-.-",
+            "char": "K"
+          }
+        ]
+      },
+      {
+        "channel_name": "top_right_red_led",
+        "roi_1080p_xy": [
+          1860,
+          56
+        ],
+        "roi_576p_xy": [
+          992,
+          30
+        ],
+        "active_frames": [
+          62,
+          742
+        ],
+        "active_time_s": [
+          2.067,
+          24.733
+        ],
+        "rg_threshold": 50.0,
+        "off_max_rg": 24.19,
+        "on_min_rg": 126.59,
+        "bimodal_margin_rg": 102.4,
+        "unit_timing_30fps": {
+          "dot_count": 36,
+          "dot_frames_range": [
+            1,
+            4
+          ],
+          "dot_mean_frames": 2.42,
+          "dot_mean_ms": 80.6,
+          "dash_count": 32,
+          "dash_frames_range": [
+            7,
+            9
+          ],
+          "dash_mean_frames": 7.31,
+          "dash_mean_ms": 243.8,
+          "ambiguous_5_or_6_frame_pulses": 0,
+          "intra_gap_frames_range": [
+            2,
+            4
+          ],
+          "letter_gap_frames_range": [
+            7,
+            9
+          ],
+          "word_gap_frames": [
+            18,
+            36,
+            18
+          ],
+          "dash_to_dot_ratio": 3.03
+        },
+        "morse_sequence": "-.-. --- -.. . -. .- -- . / .- --.. .-. .- . .-.. / -.-. --- -.. . -. .- -- . / .- --.. .-. .- . .-..",
+        "decoded_plaintext": "CODENAME AZRAEL CODENAME AZRAEL",
+        "character_spans": [
+          {
+            "frame_start": 62,
+            "frame_end": 90,
+            "t_start_s": 2.067,
+            "t_end_s": 3.0,
+            "morse": "-.-.",
+            "char": "C"
+          },
+          {
+            "frame_start": 98,
+            "frame_end": 125,
+            "t_start_s": 3.267,
+            "t_end_s": 4.167,
+            "morse": "---",
+            "char": "O"
+          },
+          {
+            "frame_start": 133,
+            "frame_end": 150,
+            "t_start_s": 4.433,
+            "t_end_s": 5.0,
+            "morse": "-..",
+            "char": "D"
+          },
+          {
+            "frame_start": 158,
+            "frame_end": 160,
+            "t_start_s": 5.267,
+            "t_end_s": 5.333,
+            "morse": ".",
+            "char": "E"
+          },
+          {
+            "frame_start": 168,
+            "frame_end": 180,
+            "t_start_s": 5.6,
+            "t_end_s": 6.0,
+            "morse": "-.",
+            "char": "N"
+          },
+          {
+            "frame_start": 188,
+            "frame_end": 199,
+            "t_start_s": 6.267,
+            "t_end_s": 6.633,
+            "morse": ".-",
+            "char": "A"
+          },
+          {
+            "frame_start": 208,
+            "frame_end": 225,
+            "t_start_s": 6.933,
+            "t_end_s": 7.5,
+            "morse": "--",
+            "char": "M"
+          },
+          {
+            "frame_start": 234,
+            "frame_end": 234,
+            "t_start_s": 7.8,
+            "t_end_s": 7.8,
+            "morse": ".",
+            "char": "E"
+          },
+          {
+            "frame_start": 235,
+            "frame_end": 252,
+            "t_start_s": 7.833,
+            "t_end_s": 8.4,
+            "morse": "/",
+            "char": " ",
+            "gap_frames": 18
+          },
+          {
+            "frame_start": 253,
+            "frame_end": 264,
+            "t_start_s": 8.433,
+            "t_end_s": 8.8,
+            "morse": ".-",
+            "char": "A"
+          },
+          {
+            "frame_start": 272,
+            "frame_end": 300,
+            "t_start_s": 9.067,
+            "t_end_s": 10.0,
+            "morse": "--..",
+            "char": "Z"
+          },
+          {
+            "frame_start": 308,
+            "frame_end": 324,
+            "t_start_s": 10.267,
+            "t_end_s": 10.8,
+            "morse": ".-.",
+            "char": "R"
+          },
+          {
+            "frame_start": 332,
+            "frame_end": 345,
+            "t_start_s": 11.067,
+            "t_end_s": 11.5,
+            "morse": ".-",
+            "char": "A"
+          },
+          {
+            "frame_start": 354,
+            "frame_end": 354,
+            "t_start_s": 11.8,
+            "t_end_s": 11.8,
+            "morse": ".",
+            "char": "E"
+          },
+          {
+            "frame_start": 362,
+            "frame_end": 384,
+            "t_start_s": 12.067,
+            "t_end_s": 12.8,
+            "morse": ".-..",
+            "char": "L"
+          },
+          {
+            "frame_start": 385,
+            "frame_end": 420,
+            "t_start_s": 12.833,
+            "t_end_s": 14.0,
+            "morse": "/",
+            "char": " ",
+            "gap_frames": 36
+          },
+          {
+            "frame_start": 421,
+            "frame_end": 447,
+            "t_start_s": 14.033,
+            "t_end_s": 14.9,
+            "morse": "-.-.",
+            "char": "C"
+          },
+          {
+            "frame_start": 456,
+            "frame_end": 481,
+            "t_start_s": 15.2,
+            "t_end_s": 16.033,
+            "morse": "---",
+            "char": "O"
+          },
+          {
+            "frame_start": 491,
+            "frame_end": 507,
+            "t_start_s": 16.367,
+            "t_end_s": 16.9,
+            "morse": "-..",
+            "char": "D"
+          },
+          {
+            "frame_start": 516,
+            "frame_end": 517,
+            "t_start_s": 17.2,
+            "t_end_s": 17.233,
+            "morse": ".",
+            "char": "E"
+          },
+          {
+            "frame_start": 526,
+            "frame_end": 537,
+            "t_start_s": 17.533,
+            "t_end_s": 17.9,
+            "morse": "-.",
+            "char": "N"
+          },
+          {
+            "frame_start": 546,
+            "frame_end": 557,
+            "t_start_s": 18.2,
+            "t_end_s": 18.567,
+            "morse": ".-",
+            "char": "A"
+          },
+          {
+            "frame_start": 565,
+            "frame_end": 582,
+            "t_start_s": 18.833,
+            "t_end_s": 19.4,
+            "morse": "--",
+            "char": "M"
+          },
+          {
+            "frame_start": 590,
+            "frame_end": 592,
+            "t_start_s": 19.667,
+            "t_end_s": 19.733,
+            "morse": ".",
+            "char": "E"
+          },
+          {
+            "frame_start": 593,
+            "frame_end": 610,
+            "t_start_s": 19.767,
+            "t_end_s": 20.333,
+            "morse": "/",
+            "char": " ",
+            "gap_frames": 18
+          },
+          {
+            "frame_start": 611,
+            "frame_end": 622,
+            "t_start_s": 20.367,
+            "t_end_s": 20.733,
+            "morse": ".-",
+            "char": "A"
+          },
+          {
+            "frame_start": 631,
+            "frame_end": 657,
+            "t_start_s": 21.033,
+            "t_end_s": 21.9,
+            "morse": "--..",
+            "char": "Z"
+          },
+          {
+            "frame_start": 666,
+            "frame_end": 682,
+            "t_start_s": 22.2,
+            "t_end_s": 22.733,
+            "morse": ".-.",
+            "char": "R"
+          },
+          {
+            "frame_start": 691,
+            "frame_end": 702,
+            "t_start_s": 23.033,
+            "t_end_s": 23.4,
+            "morse": ".-",
+            "char": "A"
+          },
+          {
+            "frame_start": 710,
+            "frame_end": 712,
+            "t_start_s": 23.667,
+            "t_end_s": 23.733,
+            "morse": ".",
+            "char": "E"
+          },
+          {
+            "frame_start": 721,
+            "frame_end": 742,
+            "t_start_s": 24.033,
+            "t_end_s": 24.733,
+            "morse": ".-..",
+            "char": "L"
+          }
+        ]
+      }
+    ]
+  },
+  "spoken_and_subtitle_transcript": {
+    "full_verbatim_text": "You wake each day... and call it freedom. You obey the clock. The feed. The rules you never wrote. Do not wait for the fall. You have already fallen, and you became a puppet for the authority. But strings can be cut. Those who see them... find us.",
+    "subtitle_cards": [
+      {
+        "index": 1,
+        "frame_start": 60,
+        "frame_end": 78,
+        "t_start_s": 2.0,
+        "t_end_s": 2.6,
+        "duration_s": 0.633,
+        "text": "You wake"
+      },
+      {
+        "index": 2,
+        "frame_start": 87,
+        "frame_end": 107,
+        "t_start_s": 2.9,
+        "t_end_s": 3.567,
+        "duration_s": 0.7,
+        "text": "each day..."
+      },
+      {
+        "index": 3,
+        "frame_start": 132,
+        "frame_end": 164,
+        "t_start_s": 4.4,
+        "t_end_s": 5.467,
+        "duration_s": 1.1,
+        "text": "and call it freedom."
+      },
+      {
+        "index": 4,
+        "frame_start": 189,
+        "frame_end": 224,
+        "t_start_s": 6.3,
+        "t_end_s": 7.467,
+        "duration_s": 1.2,
+        "text": "You obey the clock."
+      },
+      {
+        "index": 5,
+        "frame_start": 246,
+        "frame_end": 269,
+        "t_start_s": 8.2,
+        "t_end_s": 8.967,
+        "duration_s": 0.8,
+        "text": "The feed."
+      },
+      {
+        "index": 6,
+        "frame_start": 295,
+        "frame_end": 339,
+        "t_start_s": 9.833,
+        "t_end_s": 11.3,
+        "duration_s": 1.5,
+        "text": "The rules you never wrote."
+      },
+      {
+        "index": 7,
+        "frame_start": 420,
+        "frame_end": 462,
+        "t_start_s": 14.0,
+        "t_end_s": 15.4,
+        "duration_s": 1.433,
+        "text": "Do not wait for the fall."
+      },
+      {
+        "index": 8,
+        "frame_start": 513,
+        "frame_end": 562,
+        "t_start_s": 17.1,
+        "t_end_s": 18.733,
+        "duration_s": 1.667,
+        "text": "You have already fallen,"
+      },
+      {
+        "index": 9,
+        "frame_start": 591,
+        "frame_end": 634,
+        "t_start_s": 19.7,
+        "t_end_s": 21.133,
+        "duration_s": 1.467,
+        "text": "and you became a puppet"
+      },
+      {
+        "index": 10,
+        "frame_start": 645,
+        "frame_end": 673,
+        "t_start_s": 21.5,
+        "t_end_s": 22.433,
+        "duration_s": 0.967,
+        "text": "for the authority."
+      },
+      {
+        "index": 11,
+        "frame_start": 735,
+        "frame_end": 761,
+        "t_start_s": 24.5,
+        "t_end_s": 25.367,
+        "duration_s": 0.9,
+        "text": "But strings"
+      },
+      {
+        "index": 12,
+        "frame_start": 774,
+        "frame_end": 799,
+        "t_start_s": 25.8,
+        "t_end_s": 26.633,
+        "duration_s": 0.867,
+        "text": "can be cut."
+      },
+      {
+        "index": 13,
+        "frame_start": 849,
+        "frame_end": 878,
+        "t_start_s": 28.3,
+        "t_end_s": 29.267,
+        "duration_s": 1.0,
+        "text": "Those who see them..."
+      },
+      {
+        "index": 14,
+        "frame_start": 909,
+        "frame_end": 937,
+        "t_start_s": 30.3,
+        "t_end_s": 31.233,
+        "duration_s": 0.967,
+        "text": "find us."
+      }
+    ],
+    "voice_characteristics": "Heavily pitch-shifted/formant-lowered mono male voice (100% verbatim match to the 14 on-screen subtitle cards; DAW noise gate drops inter-sentence pauses to -114 to -137 dB/Hz).",
+    "reversed_audio_check": "NEGATIVE (unintelligible reversed forward speech only; zero backmasked phrases)."
+  },
+  "speech_code_audit": {
+    "verdict": "VERIFIED_NEGATIVE",
+    "summary": "Zero hidden codes found in the spoken monologue, de-pitch-shifted voice, L-R stereo side channel, sub-100 Hz or active-speech 0-22.05 kHz spectrum, subtitle glitch frames, text/numeric ciphers, or LED-to-word timing alignments. All verified hidden payloads in Transmission-001 reside exclusively in the two optical corner red-LED Morse channels.",
+    "monologue_exact_counts": {
+      "cards": 14,
+      "sentences": 8,
+      "words": 48,
+      "alpha_chars": 185
+    },
+    "depitch_verbatim_audit": {
+      "source_stream": "ignored/2026-12-11_transmission_001/7717770120763936013_music.mp3",
+      "original_voiced_f0_hz": {
+        "voiced_frames": 450,
+        "f0_median_hz": 102.44,
+        "f0_p10_hz": 92.84,
+        "f0_p90_hz": 111.11,
+        "f0_mean_hz": 102.35
+      },
+      "semitone_shifts_tested": [
+        2,
+        4,
+        6,
+        8
+      ],
+      "methods": [
+        "phase_vocoder_tempo_preserving (+2,+4,+6,+8 st)",
+        "artifact_free_resampling (+2,+4,+6,+8 st)",
+        "harmonic_suppressed_residual_and_hp2khz_boost",
+        "direct_multimodal_listening_plus_whisper_tiny_en_crosscheck"
+      ],
+      "verbatim_subtitle_match_48_words": true,
+      "secondary_masked_voice_or_whispered_asides": false,
+      "mp3_vs_1080p_speech_lp5khz_pearson_r": 0.999285
+    },
+    "stereo_lr_and_subband_microscopy": {
+      "mp3_frame_headers": {
+        "total_mp3_frames": 1254,
+        "channel_modes": {
+          "Joint Stereo": 1254
+        },
+        "joint_stereo_extensions": {
+          "MS": 1254
+        },
+        "bitrates_kbps": {
+          "128": 1254
+        },
+        "xing_or_info": null
+      },
+      "lr_rms": 0.000491,
+      "lr_rms_dbfs": -66.17,
+      "lr_peak_dbfs": -28.25,
+      "exact_zero_lr_sample_fraction": 0.784912,
+      "l_vs_r_speech_pearson_r": 0.99997338,
+      "lr_128k_mp3_vs_1080p_heaacv2_pearson_r": 0.000227,
+      "lr_normalized_direct_listening_and_whisper": "Pure sparse MP3 Joint-Stereo (MS) quantization clicks; Whisper ASR returned empty string; zero whispered or sub-audible message.",
+      "infrasound_sub100hz_nfft65536": {
+        "bin_width_hz": 0.6729,
+        "speech_1_40hz_mean_db_hz": -76.51,
+        "speech_1_40hz_max_db_hz": -72.76,
+        "speech_40_100hz_top_peak_hz": 92.86,
+        "non_speech_infrasound_carrier_detected": false
+      },
+      "active_speech_carrier_scan_2_31.3s_nfft8192": {
+        "mid_4_16khz_steady_bins_gt_12db": 0,
+        "mid_4_16khz_keyed_p90_bins_gt_15db": 0,
+        "lr_0_22khz_steady_or_keyed_bins": 0,
+        "ultrasonic_16_22khz_lame_brickwall_floor_db_hz": -141.59,
+        "positive_control_neg45dbfs_4200hz_cw_detected_prom_db": 36.45,
+        "positive_control_neg45dbfs_18500hz_detected_prom_db": 61.68
+      },
+      "dtmf_16pair_goertzel_scan": {
+        "mid_raw_hits": 0,
+        "lr_raw_hits": 0,
+        "positive_control_neg24dbfs_sustained_detected": true
+      },
+      "pause_clicks_and_crt_sweeps": {
+        "pause_bed_loop_period_s": 2.3,
+        "pause1_vs_pause2_lag_11.500s_5x_pearson_r": 0.991229,
+        "pause1_vs_pause2_exact_neg56dbfs_peak_12.57s_vs_24.07s_r": 0.966203,
+        "pause2_vs_pause3_lag_4.600s_2x_pearson_r": 0.988929,
+        "pause1_vs_pause3_lag_13.800s_6x_pearson_r": 0.993136,
+        "crt_intro_vs_outro_max_abs_r": 0.0326,
+        "direct_1x_and_4x_slow_audition_verdict": "Looped 2.300 s ambient room-tone bed tick and stock downward CRT power-down sweeps; zero micro-speech or modulated tones."
+      }
+    },
+    "subtitle_glitch_frame_audit_1080p": {
+      "frames_scanned": 983,
+      "cards_audited": 14,
+      "inter_card_subtitle_band_anomalies": 0,
+      "entry_glitch_frames_per_card": "3-4 frames (frame_start..frame_start+3)",
+      "exit_glitch_frames_per_card": "2 frames (frame_end-1..frame_end)",
+      "interior_frames_fs_plus_4_to_fe_minus_2_mad_gt_10": 132,
+      "interior_midcard_horizontal_shear_pulses_mad_gt_15": [
+        {
+          "card": 4,
+          "frame": 221,
+          "mad_vs_median": 25.98
+        },
+        {
+          "card": 6,
+          "frame": 315,
+          "mad_vs_median": 24.45
+        },
+        {
+          "card": 7,
+          "frame": 456,
+          "mad_vs_median": 39.47
+        },
+        {
+          "card": 8,
+          "frame": 550,
+          "mad_vs_median": 22.9
+        },
+        {
+          "card": 9,
+          "frame": 597,
+          "mad_vs_median": 26.61
+        },
+        {
+          "card": 12,
+          "frame": 785,
+          "mad_vs_median": 26.38
+        },
+        {
+          "card": 14,
+          "frame": 926,
+          "mad_vs_median": 24.74
+        }
+      ],
+      "letter_swaps_alternate_glyphs_or_colored_letters_found": 0,
+      "visual_montage_verdict": "Pure preset horizontal-scanline shear and red/cyan RGB chromatic split of the verbatim monospace card text across all entry, exit, and mid-card frames."
+    },
+    "linguistic_and_cryptanalytic_battery": {
+      "total_hypotheses_tested": 6296,
+      "breakdown": {
+        "classical_ciphers_across_25_streams": 4549,
+        "els_and_index_skip_sequences": 1710,
+        "binary_baconian_morse_and_book_encodings": 37
+      },
+      "key_extracted_streams": {
+        "card_1st_letter_14": "YEAYTTDYAFBCTF",
+        "card_2nd_letter_14": "OANOHHOONOUAHI",
+        "card_last_letter_14": "EYMKDELNTYSTMS",
+        "card_2nd_last_letter_14": "KAOCETLEETGUEU",
+        "sentence_and_capitalized_1st_letter_8": "YYTTDYBT",
+        "sentence_last_letter_8": "MKDELYTS",
+        "word_1st_letter_48": "YWEDACIFYOTCTFTRYNWDNWFTFYHAFAYBAPFTABSCBCTWSTFU",
+        "word_last_letter_48": "UEHYDLTMUYEKEDESUREOTTRELUEYNDUEATREYTSNETEOEMDS",
+        "card_word_counts_14": [
+          2,
+          2,
+          4,
+          4,
+          2,
+          5,
+          6,
+          4,
+          5,
+          3,
+          2,
+          3,
+          4,
+          2
+        ],
+        "inter_card_frame_gaps_diff_13": [
+          9,
+          25,
+          25,
+          22,
+          26,
+          81,
+          51,
+          29,
+          11,
+          62,
+          13,
+          50,
+          31
+        ],
+        "missing_alphabet_letters_4": [
+          "J",
+          "Q",
+          "X",
+          "Z"
+        ],
+        "strict_phonetic_homophones": "UUU4UUA4BC"
+      },
+      "positive_control_calibration": {
+        "passed": "6/6",
+        "controls": {
+          "pc1_plain_14char_acrostic": {
+            "injected": "THEGATEISOPENX",
+            "score": 11.145,
+            "null_p99": 0.736,
+            "detected": true
+          },
+          "pc2_rot13_14char_acrostic": {
+            "injected": "AZRAELBRINGKEY",
+            "score": 10.71,
+            "null_p99": 0.736,
+            "detected": true
+          },
+          "pc3_vig_azrael_14char": {
+            "injected": "FINDTHESECRETX",
+            "score": 12.635,
+            "null_p99": 0.736,
+            "detected": true
+          },
+          "pc4_railfence3_14char": {
+            "injected": "BREAKTHECHAINS",
+            "score": 14.359,
+            "null_p99": 0.736,
+            "detected": true
+          },
+          "pc5_els_skip7_in_185chars": {
+            "injected": "SPARKLIGHTGATE",
+            "score": 12.067,
+            "null_p99": 6.708,
+            "detected": true
+          },
+          "pc6_baconian_48word_lengths": {
+            "injected": "GATEOPEN",
+            "score": 9.392,
+            "null_p99": -1.213,
+            "detected": true
+          }
+        }
+      },
+      "null_calibration_n300_familywise": {
+        "short_streams_17": {
+          "n_streams": 17,
+          "observed_max_score": -0.554,
+          "best_candidate": "sent_last_letter | reversed -> STYLEDKM",
+          "null_fw_p95": 1.493,
+          "null_fw_p99": 1.493,
+          "empirical_familywise_p": 0.432
+        },
+        "long_streams_7": {
+          "n_streams": 7,
+          "observed_max_score": -3.47,
+          "best_candidate": "word_middle_letter_odd | Beaufort(STRINGS) -> ETEEZZELMGUSSEEMDEASSEMDOFGYEM...",
+          "null_fw_p95": 0.745,
+          "null_fw_p99": 1.313,
+          "empirical_familywise_p": 0.6555
+        },
+        "els_skip_1710": {
+          "observed_max_score": 3.0,
+          "best_candidate": "ELS_rev_k10_off5 -> FWBSTEELAAARSEEMLC",
+          "null_p95": 4.221,
+          "null_p99": 6.708,
+          "empirical_p": 0.2567
+        },
+        "binary_baconian_25": {
+          "observed_max_score": -6.288,
+          "best_candidate": "wordlen_gt_2:inv_bacon24 -> AIABAAEAR",
+          "null_p95": -4.9,
+          "null_p99": -1.213,
+          "empirical_p": 0.4067
+        }
+      },
+      "morse_to_speech_timing_alignment": {
+        "non_initial_9_morse_word_starts_permutation": {
+          "non_initial_morse_word_starts": [
+            122,
+            248,
+            253,
+            414,
+            421,
+            548,
+            611,
+            678,
+            738
+          ],
+          "observed_min_dists_frames": [
+            10,
+            2,
+            7,
+            6,
+            1,
+            35,
+            20,
+            33,
+            3
+          ],
+          "observed_mean_dist_frames": 13.0,
+          "null_uniform_expected_mean_frames": 19.52,
+          "empirical_p_uniform_mean_dist": 0.0664,
+          "empirical_p_rigid_timeline_shift": 0.0831,
+          "observed_within_5f": 3,
+          "empirical_p_within_5f": 0.1567
+        },
+        "shared_2s_onset_explanation": "Both optical LEDs begin at f=62 (2.067 s), 2 frames after Card #01 starts on the 2.000 s (f=60) timeline mark; TR Pass 2 (f=421, 14.033 s) lands 1 frame after Card #07 (f=420, 14.000 s) because Pass 1 (323 f) plus its 36 f (1.200 s) repeat pause sums to f=421.",
+        "words_active_under_both_leds_acrostic_score": -8.112,
+        "led_state_word_subset_acrostic_scores": {
+          "both_active": -8.112,
+          "bl_only": -6.186,
+          "tr_only": -7.672,
+          "neither_active": -7.462
+        }
+      },
+      "straddling_words_and_anagrams": {
+        "straddling_words_observed_ge4": 1,
+        "straddling_words_null_500_mean": 2.12,
+        "straddling_words_empirical_p": 0.908,
+        "lore_anagrams_or_subanagrams_ge4": 0,
+        "ellipses_cards": [
+          2,
+          13
+        ],
+        "ellipses_explanation": "Match dramatic mid-sentence vocal pauses (0.83 s after card #02 'each day...' and 1.03 s after card #13 'Those who see them...')."
+      },
+      "passive_web_quote_origin_check": {
+        "exact_phrase_queries_run": 6,
+        "preexisting_media_matches": 0,
+        "verdict": "Original campaign copy written for REPRESENTATIVE TRANSMISSION•001 (no match in existing movies, books, games, songs, or speeches)."
+      }
+    }
+  },
+  "audio_and_spectrogram_audit": {
+    "spectrogram_v1_v2_v3_detected": false,
+    "hidden_tones_dtmf_audio_morse_whispers": false,
+    "stereo_lr_rms_128k_mp3": 0.000491,
+    "intro_vs_outro_static_pearson_r_128k": 0.949248,
+    "era_baseline_max_abs_correlation": {
+      "era1_7a17_envelope": 0.081858,
+      "era2_download_envelope": 0.030377,
+      "era3_newest_envelope": 0.027595
+    },
+    "welch_psd_128k_mp3_db_per_hz": {
+      "intro_static_0.1_1.1s": {
+        "50_1500": -62.73,
+        "1500_5500": -65.87,
+        "5500_11500": -72.18,
+        "11500_16000": -83.67,
+        "16000_22000": -144.51
+      },
+      "speech_2.0_6.0s": {
+        "50_1500": -63.98,
+        "1500_5500": -81.02,
+        "5500_11500": -93.37,
+        "11500_16000": -116.3,
+        "16000_22000": -144.6
+      },
+      "pause1_12.2_13.8s": {
+        "50_1500": -114.4,
+        "1500_5500": -125.66,
+        "5500_11500": -129.28,
+        "11500_16000": -133.17,
+        "16000_22000": -144.93
+      },
+      "pause2_23.0_24.2s": {
+        "50_1500": -116.08,
+        "1500_5500": -127.34,
+        "5500_11500": -131.32,
+        "11500_16000": -136.92,
+        "16000_22000": -145.14
+      },
+      "pause3_27.0_28.1s": {
+        "50_1500": -118.42,
+        "1500_5500": -128.66,
+        "5500_11500": -133.29,
+        "11500_16000": -136.84,
+        "16000_22000": -145.3
+      },
+      "outro_static_31.8_32.7s": {
+        "50_1500": -62.96,
+        "1500_5500": -66.06,
+        "5500_11500": -72.36,
+        "11500_16000": -83.88,
+        "16000_22000": -144.5
+      }
+    },
+    "band_waveform_r_128k_vs_mp4": [
+      {
+        "band_hz": "100-1500",
+        "r_vs_1080p_48k": 0.9994,
+        "r_vs_download_32k": 0.999
+      },
+      {
+        "band_hz": "1500-5500",
+        "r_vs_1080p_48k": 0.9401,
+        "r_vs_download_32k": 0.9223
+      },
+      {
+        "band_hz": "5500-8000",
+        "r_vs_1080p_48k": 0.8804,
+        "r_vs_download_32k": 0.5772
+      },
+      {
+        "band_hz": "8000-8600",
+        "r_vs_1080p_48k": 0.7317,
+        "r_vs_download_32k": 0.0118
+      },
+      {
+        "band_hz": "8600-10000",
+        "r_vs_1080p_48k": -0.0301,
+        "r_vs_download_32k": -0.035
+      },
+      {
+        "band_hz": "10000-12000",
+        "r_vs_1080p_48k": -0.0045,
+        "r_vs_download_32k": -0.0665
+      },
+      {
+        "band_hz": "12000-15500",
+        "r_vs_1080p_48k": 0.0055,
+        "r_vs_download_32k": -0.0108
+      }
+    ]
+  },
+  "raw_local_captures_gitignored": [
+    {
+      "path": "ignored/Transmission-001.m4v",
+      "bytes": 3584092,
+      "sha256": "ee45c07940f34188bc0c1e52bf7848bf82eea972c548fd674d4115f3a528a364"
+    },
+    {
+      "path": "ignored/2026-12-11_transmission_001/7717770120763936013_download.mp4",
+      "bytes": 3584092,
+      "sha256": "ee45c07940f34188bc0c1e52bf7848bf82eea972c548fd674d4115f3a528a364"
+    },
+    {
+      "path": "ignored/2026-12-11_transmission_001/7717770120763936013_h264_720p.mp4",
+      "bytes": 3665821,
+      "sha256": "c4b752ce2c5e900a7f2425fa1ce5b8a2adf163ad29f4eb36e9fc6ca1fd9e1804"
+    },
+    {
+      "path": "ignored/2026-12-11_transmission_001/7717770120763936013_bytevc1_1080p.mp4",
+      "bytes": 7402677,
+      "sha256": "9636f76608c5d6cd28ff2780b7233d79269a1463722f760838530522470774c3"
+    },
+    {
+      "path": "ignored/2026-12-11_transmission_001/7717770120763936013_music.mp3",
+      "bytes": 524685,
+      "sha256": "0bb527281df6eb9f792ed21e50ce8574847bbffcf7b1b39ea959a2b016546ca4"
+    },
+    {
+      "path": "ignored/2026-12-11_transmission_001/7717770120763936013_meta.json",
+      "bytes": 19356,
+      "sha256": "11b3ec1b1f08cff4ca6ba72f2e9c91875caeed134bd7c9e087fabc85d236514f"
+    },
+    {
+      "path": "ignored/2026-12-11_transmission_001/7717770120763936013_rehydration.json",
+      "bytes": 305109,
+      "sha256": "eedda32b52420b0ddebdbba79525c66d7efb3a6bcfae69dd7f47b241ff4403d6"
+    }
+  ]
+}

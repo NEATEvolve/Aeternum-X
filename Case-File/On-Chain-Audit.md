@@ -1,11 +1,11 @@
 # On-Chain Audit — Unofficial `ARCANA` Solana Token
 
-Snapshot verified: **2026-12-06** (Solana mainnet slot `478250758`); deltas updated **2026-12-07 (`10:09–10:10 UTC`)** (tx #7 at slot `478448806`) and **2026-12-10 (`14:04 UTC`)** (slot `479826500`; tx #8 at slot `479738860`; [2026-12-10 OSINT](../Evidence/OSINT-And-Radar/2026-12-10/README.md))  
+Snapshot verified: **2026-12-06** (Solana mainnet slot `478250758`); deltas updated **2026-12-07 (`10:09–10:10 UTC`)** (tx #7 at slot `478448806`), **2026-12-10 (`14:04 UTC`)** (slot `479826500`; tx #8 at slot `479738860`), and **2026-12-11 (`11:45 UTC`)** (slot `480190379`; `0` new txs; formally disavowed by Telegram Post 4; [2026-12-11 OSINT](../Evidence/OSINT-And-Radar/2026-12-11/README.md))  
 Status: `VERIFIED`
 
 ## Bottom Line
 
-A Solana token named **`Arcana.Aeternum` (`ARCANA`)** exists on-chain, but **live RPC and DEX aggregator forensics strongly indicate it is a tiny, unrelated third-party ticker-squat** created on DEXScreener's Moonshot launchpad rather than an official creator-backed launch. Following nearly 7 days of dormancy, two existing retail holders fully exited — `881,072.301416 ARCANA` (`$4.43` gross curve outflow) on `2026-12-07T04:18:43Z` (tx #7) and **`2,775,411.440918 ARCANA` (`$13.92` gross curve outflow)** on **`2026-12-10T08:51:28Z`** (tx #8) — slashing the real on-chain curve USDC reserve **`-51.1%`** from `27.23` to **`13.31 USDC`** and reducing holders from `6` to **`4`**.
+A Solana token named **`Arcana.Aeternum` (`ARCANA`)** exists on-chain, and **both live RPC forensics and an explicit official Telegram disclaimer confirm it is an unrelated third-party ticker-squat** created on DEXScreener's Moonshot launchpad rather than an official creator-backed launch. On **`2026-12-10T14:23:43Z`**, `t.me/aeternumsecret` published **Post 4 (`id=12`, `OFFICIAL DISCLAIMER`)** formally disavowing all cryptocurrencies, crypto coins, tokens, NFTs, investment schemes, and financial projects. On-chain, following two retail full exits — `$4.43` on Dec 7 (tx #7) and `$13.92` on Dec 10 `08:51:28Z` (tx #8) — the token recorded **`0` new transactions** through `2026-12-11T11:45:29Z` (`8` lifetime txs, **`4` holders**, **`13.308571 USDC`** curve vault), causing both DexScreener (`[]`) and Jupiter (`usdPrice`/`mcap`/`liquidity` = `null`) to clear their stale cached readouts after `>24 h` of inactivity.
 
 Do **not** treat this token as an official puzzle artifact or financial instrument.
 
@@ -23,12 +23,12 @@ Do **not** treat this token as an official puzzle artifact or financial instrume
 | **Created At (UTC)** | `2026-11-29T00:46:24Z` | Solana RPC & Jupiter Lite API |
 | **Deployer (`dev`)** | `14ZmvqkfaLktiWh2S7efeNpzQqQZ5RxxEae3ufepjiyp` | Jupiter Lite API |
 | **Factory History** | `176,975` tokens minted; `92` migrated (**`0.052%`**) *(baseline Dec 6 audit)* | Jupiter Lite API (`audit`) |
-| **Holder Count** | **`4` wallets** *(down from `5` on Dec 7 and `6` on Dec 6; Jupiter cached `topHoldersPercentage`: `0.538%` stale vs. `0.2605%` actual outside-curve balance)* | Jupiter Lite API & Solana RPC (`2026-12-10T14:04Z`) |
-| **Price / FDV / MCap** | `$0.000005039` / `$5,038.95` *(unbonded curve; DexScreener FDV `$5,039.97`; `priceBlockId=479738860`)* | Jupiter Lite API / DexScreener |
-| **Curve USDC Reserve (RPC)** | **`13.308571 USDC`** *(down **`-13.918060 USDC` / `-51.1%`** from `27.226631 USDC` on Dec 7; **Jupiter cached `liquidity` remained stale at `$27.04`**)* | Authoritative Solana RPC (`2026-12-10T14:04Z`) |
+| **Holder Count** | **`4` wallets** *(unchanged on Dec 11 `11:45Z`; down from `5` on Dec 7 and `6` on Dec 6; `0.2605%` actual outside-curve balance)* | Jupiter Lite API & Solana RPC (`2026-12-11T11:45Z`) |
+| **Price / FDV / MCap** | **`null` / cleared after `>24 h` inactivity** *(last trade tx #8 at `$0.000005039` / `$5,038.95` unbonded curve)* | Jupiter Lite API (`2026-12-11T11:45Z`) |
+| **Curve USDC Reserve (RPC)** | **`13.308571 USDC`** *(unchanged since Dec 10 tx #8; Jupiter cleared its stale Dec 10 `$27.04` liquidity readout to `null`)* | Authoritative Solana RPC (`2026-12-11T11:45Z`) |
 | **Organic Score** | `0` (`low`) | Jupiter Lite API |
-| **DexScreener Pairs** | **`1` unbonded curve pair** (`meteoradbc`, `EMtgGErzCbYxBPedzmGG6KWEa4dG2SetzsrPxEtsveZi`; `volume.h24 = $13.98`, `0` buys / `1` sell) | `api.dexscreener.com` (`2026-12-10T14:04Z`) |
-| **24h Activity (Jupiter)** | `sellVolume: $13.99` (`updated_at: 2026-12-10T12:45:31Z`) | Jupiter Lite API (`2026-12-10T14:04Z`) |
+| **DexScreener Pairs** | **`0` active pairs (`[]`)** *(aged out after `>24 h` inactivity; previously `1` unbonded `meteoradbc` pair `EMtgGErzCbYxBPedzmGG6KWEa4dG2SetzsrPxEtsveZi`)* | `api.dexscreener.com` (`2026-12-11T11:45Z`) |
+| **24h Activity (Jupiter)** | `null` / zero trades (`updated_at: 0001-01-01T00:00:00Z`) | Jupiter Lite API (`2026-12-11T11:45Z`) |
 
 ## Complete Mint Transaction History (`8` Lifetime Transactions)
 
@@ -59,26 +59,31 @@ Three days later, in slot **`479738860`**, a **second retail holder executed a f
 - **USDC flow (`EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v`):** Curve USDC vault plunged `27.226631 -> 13.308571 USDC` (**`-13.918060 USDC` gross curve outflow, `-51.1%`**): **`12.928061 USDC` net** to the exiting holder + **`0.989999 USDC`** protocol fee.
 - **Aggregator impact & staleness caveat:** Jupiter Lite API updated `holderCount` **`5 -> 4` (`-1`)**, `usdPrice = $0.000005039`, `mcap = $5,038.95`, and `sellVolume = $13.99` (DexScreener `volume.h24 = $13.98`, `fdv = $5,039.97`, `1` sell), **yet Jupiter's cached `liquidity` field remained stale at `$27.04`** (and `topHoldersPercentage = 0.538%`) despite authoritative Solana RPC confirming only **`13.308571 USDC`** remains in the bonding curve vault.
 
+### `2026-12-11` Dormancy Check & Formal Telegram Post 4 Disavowal (`VERIFIED`)
+
+- **Zero new on-chain activity (`2026-12-11T11:45:29Z`, slot `480190379`):** Authoritative Solana RPC (`getSignaturesForAddress`; verbatim log [solana_token_check_2026-12-11.txt](../Evidence/OSINT-And-Radar/2026-12-11/solana_token_check_2026-12-11.txt)) confirms **`0` new transactions** since tx #8 (`2026-12-10T08:51:28Z`), leaving **`8` lifetime transactions**, **`4` holders**, and **`13.308571 USDC`** in the Meteora DBC vault unchanged. After `>24 h` of zero trades, DexScreener returned an empty array `[]` and Jupiter Lite API cleared its stale cached market metrics (`usdPrice = null`, `mcap = null`, `liquidity = null`, `updated_at = 0001-01-01T00:00:00Z`), resolving Dec 10's stale `$27.04` liquidity display.
+- **Formal written disavowal (`t.me/aeternumsecret` Post 4, `id=12`, `2026-12-10T14:23:43Z`):** Published `9 m 43 s` after our Dec 10 sweep, **`OFFICIAL DISCLAIMER`** ([redacted screenshot](../Evidence/OSINT-And-Radar/2026-12-11/01_telegram_posts_4_and_5_2026-12-10.png)) explicitly states: *"This invitation, and any invitation issued through or connected to this page, is **not affiliated with any cryptocurrency, crypto coin, token, NFT, investment scheme, or financial project.** ... Official communications will never require the purchase or promotion of any cryptocurrency as a condition of entry."*
+
 ## Companion Handle Token Check
 
-Queried `https://lite-api.jup.ag/tokens/v2/search` on `2026-12-06` and re-checked with `@core.aeternum`, `aeternumcouncil`, `7A-15`/`7A-16`, and **`Azrael`** terms on `2026-12-07T10:10Z` and `2026-12-10T14:04–14:14Z` (`0` new DexScreener campaign pairs as well):
+Queried `https://lite-api.jup.ag/tokens/v2/search` on `2026-12-06` and re-checked with `@core.aeternum`, `aeternumcouncil`, `7A-15`/`7A-16`, **`Azrael`**, and **`Transmission 001` / Post 5** terms through `2026-12-11T11:45Z` (`0` new DexScreener campaign pairs as well):
 
 | Query | Matches |
 | --- | --- |
-| `arcana.aeternum` | `1` (`EQZnKtDjDEjPDm98W7cW11mTojv2tiaW21hY35Ktmoon`) |
+| `arcana.aeternum` | `1` (`EQZnKtDjDEjPDm98W7cW11mTojv2tiaW21hY35Ktmoon` — disavowed by Telegram Post 4) |
 | `initium.aeternum` | `0` |
 | `codex.aeternum` | `0` |
-| `core.aeternum` / `coreaeternum` / `core aeternum` / `aeternum core` | `0` *(re-checked `2026-12-10`)* |
+| `core.aeternum` / `coreaeternum` / `core aeternum` / `aeternum core` | `0` *(re-checked `2026-12-11`)* |
 | `aeternumcouncil` | `0` *(re-checked `2026-12-10`)* |
-| `azrael.aeternum` / `azrael aeternum` / `protocol azrael` / `7A-15` / `7A-16` | `0` *(checked `2026-12-10`)* |
-| `aeternumsecret` | `0` |
+| `azrael.aeternum` / `azrael aeternum` / `protocol azrael` / `codename azrael` / `codenameazrael` / `7A-15` / `7A-16` | `0` *(checked `2026-12-10`–`11`)* |
+| `aeternumsecret` / `transmission001` / `lightbringeraeternum` | `0` *(checked `2026-12-11`)* |
 
 ## Why This Looks Unofficial
 
 1. **Shared launchpad factory:** The `...moon` suffix and deployer address `14ZmvqkfaLktiWh2S7efeNpzQqQZ5RxxEae3ufepjiyp` represent the shared Moonshot / Meteora DBC factory (`176,975` unrelated tokens launched at baseline, only `92` migrated). Anyone can create a token there for a nominal fee.
-2. **Inactive & steadily draining:** Minted right as `@arcana.aeternum` gained traction on Nov 29, received only `5` follow-up transactions over ~`28.5` hours, went completely dormant for nearly `7` days, and has since seen only two small retail full exits (`$4.43` on Dec 7 and `$13.92` on Dec 10 — `8` lifetime txs total).
-3. **Near-zero real capital:** Only **`13.31 USDC`** real curve liquidity remains across **`4`** remaining holders (`0.2605%` held outside the bonding curve vault `997,395,122 / 1,000,000,000`); the `~$5,039` FDV simply reflects the unbonded Moonshot starting curve valuation.
-4. **Zero official promotion:** None of the TikTok accounts (`@arcana`, `@initium`, `@codex`, `@core`) nor `t.me/aeternumsecret` Posts 1–3 reference this contract address.
+2. **Inactive & steadily draining:** Minted right as `@arcana.aeternum` gained traction on Nov 29, received only `5` follow-up transactions over ~`28.5` hours, went completely dormant for nearly `7` days, logged only two small retail full exits (`$4.43` on Dec 7 and `$13.92` on Dec 10 — `8` lifetime txs total), and saw `0` trades on Dec 11 (clearing DexScreener & Jupiter caches).
+3. **Near-zero real capital:** Only **`13.308571 USDC`** real curve liquidity remains across **`4`** remaining holders (`0.2605%` held outside the bonding curve vault `997,395,122 / 1,000,000,000`).
+4. **Formally disavowed in writing:** None of the TikTok accounts (`@arcana`, `@initium`, `@codex`, `@core`) reference this contract address, and `t.me/aeternumsecret` **Post 4 (`OFFICIAL DISCLAIMER`, `2026-12-10T14:23:43Z`)** explicitly disavows all cryptocurrencies, tokens, NFTs, investment schemes, and financial projects as fraudulent.
 
 ## Reproduction
 

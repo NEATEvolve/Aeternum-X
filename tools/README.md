@@ -9,6 +9,9 @@ Reproduces:
 - Exhaustive `2^9 = 512` geometric sans-serif `I`/`l` ambiguity uniqueness audit for wrapped 3-line `TRANSMISSION // 7A-15` (`32 + 32 + 56 = 120` chars -> `88` B UTF-8; positions `48` and `56` mathematically forced to `I`)
 - Exhaustive `2^3 = 8` `{I, l}` and `3^3 = 27` `{I, l, 1}` ambiguity uniqueness audit for single-line `TRANSMISSION // 7A-16` (`48` chars -> `34` B UTF-8, `"Protocol: Azrael has been invoked."`; position `12` mathematically forced to `I`)
 - Strict Base64 decode + round-trip check for the complete `TRANSMISSION // 7A-14`, `7A-15`, `7A-16`, and `7A-17` quartet
+- Strict ITU-R M.1677-1 optical Morse decode + round-trip check for `@core.aeternum`'s `REPRESENTATIVE TRANSMISSION•001` dual red-LED channels:
+  - Channel 1 (Bottom-Left): `THE LIGHT BRINGER SHALL BRING THE SPARK`
+  - Channel 2 (Top-Right, ×2 repeat): `CODENAME AZRAEL`
 - Raw hex-to-ASCII inspection for transmission IDs `7A-14` through `7A-17`
 
 Run from the repository root:
